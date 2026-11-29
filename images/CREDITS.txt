@@ -5,6 +5,10 @@ with demonstration data. video-contact-sheet.webp shows an exported overview.
 mac-frame-animation.webp shows the real GIF export panel with selected frames.
 review/*-iphone.webp and review/*-mac.webp show localized two-frame comparisons
 from the running apps. The Mac captures are cropped to the source review panel.
+demo/step-*.webp contains consecutive source frames; demo/seq-*.webp contains
+sample stills for the animation and crop previews. Both sets were extracted
+from the repository's Big Bunny.mp4. See tools/demo-media.json for source
+timestamps, dimensions and file sizes.
 
 The video stills are from Big Buck Bunny:
 Copyright 2008, Blender Foundation / www.bigbuckbunny.org
@@ -12,6 +16,5 @@ Licensed under Creative Commons Attribution 3.0.
 https://peach.blender.org/about/
 https://creativecommons.org/licenses/by/3.0/
 
-The frames were extracted and arranged in Dig It; screenshots and the PNG
-overview were converted to WebP for the website. Keep the attribution next
-to these examples when using them in new pages.
+Product screenshots and the overview exported by Dig It were converted to WebP.
+Keep the attribution next to both sets of examples when using them in new pages.

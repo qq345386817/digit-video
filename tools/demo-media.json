@@ -1,0 +1,111 @@
+{
+  "step": [
+    {
+      "file": "step-01.webp",
+      "ms": 50250,
+      "width": 960,
+      "height": 540,
+      "bytes": 19374
+    },
+    {
+      "file": "step-02.webp",
+      "ms": 50292,
+      "width": 960,
+      "height": 540,
+      "bytes": 19486
+    },
+    {
+      "file": "step-03.webp",
+      "ms": 50333,
+      "width": 960,
+      "height": 540,
+      "bytes": 19326
+    },
+    {
+      "file": "step-04.webp",
+      "ms": 50375,
+      "width": 960,
+      "height": 540,
+      "bytes": 19406
+    },
+    {
+      "file": "step-05.webp",
+      "ms": 50417,
+      "width": 960,
+      "height": 540,
+      "bytes": 19314
+    },
+    {
+      "file": "step-06.webp",
+      "ms": 50458,
+      "width": 960,
+      "height": 540,
+      "bytes": 19448
+    },
+    {
+      "file": "step-07.webp",
+      "ms": 50500,
+      "width": 960,
+      "height": 540,
+      "bytes": 19214
+    },
+    {
+      "file": "step-08.webp",
+      "ms": 50542,
+      "width": 960,
+      "height": 540,
+      "bytes": 19292
+    },
+    {
+      "file": "step-09.webp",
+      "ms": 50583,
+      "width": 960,
+      "height": 540,
+      "bytes": 19338
+    }
+  ],
+  "sequence": [
+    {
+      "file": "seq-01.webp",
+      "ms": 3458,
+      "width": 640,
+      "height": 360,
+      "bytes": 4886
+    },
+    {
+      "file": "seq-02.webp",
+      "ms": 7417,
+      "width": 640,
+      "height": 360,
+      "bytes": 9010
+    },
+    {
+      "file": "seq-03.webp",
+      "ms": 11333,
+      "width": 640,
+      "height": 360,
+      "bytes": 14466
+    },
+    {
+      "file": "seq-04.webp",
+      "ms": 15250,
+      "width": 640,
+      "height": 360,
+      "bytes": 19668
+    },
+    {
+      "file": "seq-05.webp",
+      "ms": 18750,
+      "width": 640,
+      "height": 360,
+      "bytes": 6778
+    },
+    {
+      "file": "seq-06.webp",
+      "ms": 25750,
+      "width": 640,
+      "height": 360,
+      "bytes": 16758
+    }
+  ]
+}
