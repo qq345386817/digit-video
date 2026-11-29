@@ -10,7 +10,7 @@ Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau
 
 [Bantuan](https://digit-video.luopeike.com/id/help)
 
-Diperbarui: 2026-11-23
+Diperbarui: 2026-11-29
 
 ## Mulai
 

@@ -10,5 +10,5 @@
   "assetGroups": {},
   "blobs": {},
   "docs": {"readme": "README.md", "sections": []},
-  "lastChange": {"by": "Codex", "at": "2026-10-25T10:00:00Z", "via": "Codex", "note": "Document native-app colors and reusable website foundations; no component runtime."}
+  "lastChange": {"by": "Codex", "at": "2026-11-29T00:00:00Z", "via": "Codex", "note": "Add Luminous Filmstrip Studio color, depth and motion foundations."}
 }

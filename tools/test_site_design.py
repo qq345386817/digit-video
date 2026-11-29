@@ -1,4 +1,5 @@
 import json
+import gzip
 import re
 import unittest
 
@@ -17,9 +18,17 @@ class WebsiteDesignTests(unittest.TestCase):
                 self.assertEqual(len(content['steps']), 3)
                 self.assertTrue(all(len(step) == 2 for step in content['steps']))
                 self.assertTrue(all(content.values()))
+                demo = content['demo']
+                self.assertEqual(set(demo), set(copy['en']['demo']))
+                self.assertTrue(all(demo.values()))
+                for key, size in {'steps': 3, 'tabs': 4, 'sheetModes': 2,
+                                  'sheetDetails': 2, 'batchViews': 2, 'scenes': 3}.items():
+                    self.assertEqual(len(demo[key]), size)
                 if locale != 'en':
                     for key in ('title', 'intro', 'download', 'skip'):
                         self.assertNotEqual(content[key], copy['en'][key])
+                    for key in ('tryTitle', 'tryIntro', 'openDemo', 'previous', 'next', 'studioIntro', 'scan'):
+                        self.assertNotEqual(demo[key], copy['en']['demo'][key])
 
     def test_design_tokens_current(self):
         self.assertEqual((pages.ROOT / 'style/tokens.css').read_text(), design.stylesheet())
@@ -46,17 +55,21 @@ class WebsiteDesignTests(unittest.TestCase):
         colors = {item['name']: item['value'] for item in tokens['color']['tokens']}
 
         def luminance(value):
+            if isinstance(value, dict):
+                value = value[theme]
             channels = [int(value[index:index + 2], 16) / 255 for index in (1, 3, 5)]
             channels = [v / 12.92 if v <= .04045 else ((v + .055) / 1.055) ** 2.4 for v in channels]
             return sum(v * weight for v, weight in zip(channels, (.2126, .7152, .0722)))
 
         for theme in ('light', 'dark'):
             pairs = [(text, surface) for text in ('text', 'muted', 'primary', 'primary-dark', 'accent')
-                     for surface in ('bg', 'surface', 'surface-strong')]
+                     for surface in ('bg', 'surface', 'surface-strong', 'bg-tint')]
             pairs += [('on-primary', 'primary'), ('on-primary', 'primary-dark')]
+            pairs += [(text, surface) for text in ('stage-text', 'stage-muted', 'stage-focus')
+                      for surface in ('stage', 'stage-surface')]
             for foreground, background in pairs:
                 with self.subTest(theme=theme, pair=(foreground, background)):
-                    high, low = sorted([luminance(colors[name][theme]) for name in (foreground, background)], reverse=True)
+                    high, low = sorted([luminance(colors[name]) for name in (foreground, background)], reverse=True)
                     self.assertGreaterEqual((high + .05) / (low + .05), 4.5)
 
     def test_generation_is_repeatable_and_all_pages_share_shell(self):
@@ -72,6 +85,7 @@ class WebsiteDesignTests(unittest.TestCase):
                     self.assertEqual(len(re.findall(r'<link[^>]*rel="stylesheet"', value)), 2)
                     self.assertIn('/style/tokens.css?v=', value)
                     self.assertIn('/style/base.css?v=', value)
+                    self.assertEqual(value.count('/scripts/home.js?v='), int(path.name == 'index.html'))
         for locale in pages.LOCALES:
             home = pages.local_path(locale).read_text()
             self.assertIn('class="hero-screenshot"', home)
@@ -79,6 +93,34 @@ class WebsiteDesignTests(unittest.TestCase):
             self.assertNotIn('class="still-grid"', home)
             self.assertIn('https://creativecommons.org/licenses/by/3.0/', home)
             self.assertIn('href="https://apps.apple.com/app/id6508171056"', home)
+            for anchor in ('try-it', 'workflow', 'output-studio', 'use-cases', 'mac-workflow', 'platforms',
+                           'frame-sampling', 'frame-delivery', 'workflow-guides', 'faq', 'frame-animation'):
+                self.assertEqual(home.count(f'id="{anchor}"'), 1)
+            self.assertIn(f'/images/review/{locale}-mac.webp', home)
+            self.assertIn(f'/images/review/{locale}-iphone.webp', home)
+            self.assertEqual(home.count('loading="eager"'), 1)
+            self.assertEqual(len(re.findall(r'<img[^>]+/images/demo/[^>]+loading="lazy"', home)), 10)
+            self.assertNotRegex(home, r'<section class="studio-panel"[^>]+ hidden')
+
+    def test_demo_payload_and_timestamps(self):
+        manifest = json.loads((pages.ROOT / 'tools/demo-media.json').read_text())
+        self.assertEqual([frame['ms'] for frame in manifest['step']],
+                         [50250, 50292, 50333, 50375, 50417, 50458, 50500, 50542, 50583])
+        self.assertEqual(len(manifest['sequence']), 6)
+        total = 0
+        for group, dimensions, budget in (('step', (960, 540), 180_000), ('sequence', (640, 360), 80_000)):
+            size = 0
+            for frame in manifest[group]:
+                self.assertEqual((frame['width'], frame['height']), dimensions)
+                path = pages.ROOT / 'images/demo' / frame['file']
+                self.assertEqual(path.stat().st_size, frame['bytes'])
+                size += frame['bytes']
+            self.assertLess(size, budget)
+            total += size
+        qr = pages.ROOT / 'images/app-store-qr.svg'
+        self.assertLess(qr.stat().st_size, 3000)
+        self.assertLess(total + qr.stat().st_size, 280_000)
+        self.assertLess(len(gzip.compress((pages.ROOT / 'scripts/home.js').read_bytes())), 6000)
 
 
 if __name__ == '__main__':

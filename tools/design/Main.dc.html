@@ -7,34 +7,63 @@
 </head>
 <body>
 <x-dc>
-<helmet><style>body{margin:0}a{color:#5c2e7d}a:hover{color:#472161}@media(max-width:800px){.hero-layout{grid-template-columns:1fr!important}.steps-layout{grid-template-columns:1fr!important}.headline{font-size:42px!important}.draft-nav{flex-wrap:wrap}}</style></helmet>
-<div style="background:#fbf8f4;color:#1f1733;font-family:'Avenir Next',Avenir,'Trebuchet MS',sans-serif;padding:0 32px 64px;min-height:1080px">
-<div style="max-width:1248px;margin:0 auto">
-<header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px;padding:28px 0;border-bottom:1px solid #dfd5e4">
-<a href="Main.dc.html" style="font-size:24px;font-weight:750;text-decoration:none">Dig It</a>
-<nav class="draft-nav" aria-label="Primary" style="display:flex;gap:24px;align-items:center"><a href="#workflow" style="min-height:44px;display:inline-flex;align-items:center">Workflow</a><a href="#export" style="min-height:44px;display:inline-flex;align-items:center">Export</a><span style="font-size:13px;color:#625979">Mac · iPhone · iPad</span></nav>
+<helmet><style>
+body{margin:0}a{color:inherit}*{box-sizing:border-box}img{display:block;max-width:100%;height:auto}
+.draft-wrap{max-width:1248px;margin-inline:auto;padding-inline:32px}
+.draft-band{padding-block:70px}
+.draft-layout{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.draft-dark{background:#21182c;color:#f8effc}
+.draft-rim{border:1px solid #edccbd55;border-radius:28px;padding:24px;background:#2b2039;box-shadow:0 24px 60px #271b3440}
+.draft-cta{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;border-radius:99px;background:#5c2e7d;color:white;text-decoration:none;font-weight:700}
+.draft-bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.draft-bento article{background:#f3e8db;border-radius:16px;padding:24px;min-height:94px}
+@media(max-width:800px){.draft-layout,.draft-bento{grid-template-columns:1fr}.draft-wrap{padding-inline:20px}.draft-bento article{grid-column:auto!important}.draft-headline{font-size:44px!important}}
+</style></helmet>
+<div style="background:#fbf8f4;color:#1f1733;font-family:'Avenir Next',-apple-system,Avenir,'Trebuchet MS',sans-serif;line-height:1.6">
+<header class="draft-wrap" style="min-height:68px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #dfd5e4">
+<a href="#main" style="display:flex;align-items:center;gap:10px;text-decoration:none;font-size:24px;font-weight:750"><img src="../../images/app-icon.png" alt="" width="36" height="36" style="border-radius:8px">Dig It</a>
+<nav aria-label="Primary" style="display:flex;flex-wrap:wrap;gap:20px"><a href="#try-it">Try frame review</a><a href="#workflow">Workflow</a><a href="#output">Output Studio</a></nav>
 </header>
-<main>
-<section class="hero-layout" style="display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);align-items:center;gap:56px;padding:72px 0 80px">
-<div style="min-width:0"><p style="font-size:11px;letter-spacing:.13em;font-weight:750;color:#8f5780;margin:0 0 20px">VIDEO TO IMAGES · ON YOUR DEVICE</p>
-<h1 class="headline" style="font-size:64px;line-height:1.08;letter-spacing:-.045em;font-weight:700;margin:0 0 24px">Your video.<br><span style="color:#5c2e7d">The frames<br>worth keeping.</span></h1>
-<p style="color:#625979;font-size:19px;line-height:1.65;margin:0">Find the stills that tell the story. Extract video frames, pick a cover and turn a clip into useful images, without uploading it.</p>
-<div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:28px"><a href="https://apps.apple.com/app/id6508171056" style="display:inline-flex;min-height:48px;padding:12px 24px;border-radius:999px;background:#5c2e7d;color:#ffffff;font-size:14px;font-weight:700;text-decoration:none">Download on the App Store</a><a href="#workflow" style="min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:650">Explore the workflow ↗</a></div>
-<p style="font-size:12px;color:#625979;margin:20px 0 0">Mac, iPhone and iPad. Local video processing.</p></div>
-<figure style="margin:0;background:#21182c;color:#f3e8fa;border-radius:32px;padding:24px;display:flex;flex-direction:column;gap:20px;min-width:0">
-<figcaption style="font-size:12px">Batch extract video frames on Mac</figcaption>
-<div style="height:350px;border:1px dashed #b9a6c5;border-radius:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center;color:#d6cde0"><svg aria-hidden="true" width="64" height="48" viewBox="0 0 64 48" fill="none"><rect x="2" y="2" width="60" height="44" rx="8" stroke="#d6cde0" stroke-width="2"></rect><path d="M3 32L20 18L36 32L46 24L61 38" stroke="#d6cde0" stroke-width="2"></path><circle cx="45" cy="14" r="4" stroke="#d6cde0" stroke-width="2"></circle></svg><span style="font-size:15px">Real Mac workspace screenshot</span><span style="font-size:12px;max-width:300px">Image import is unavailable in this design draft. The published website uses the existing real product screenshot.</span></div>
-<p style="font-size:11px;line-height:1.6;color:#d6cde0;margin:0">English interface shown. Sample video: Big Buck Bunny.<br>© 2008 Blender Foundation · CC BY 3.0</p></figure>
+<main id="main">
+<section class="draft-wrap draft-band draft-layout">
+<div><h1 class="draft-headline" style="font-size:72px;line-height:1.04;letter-spacing:-.06em;margin:0">Your video.<br><span style="color:#5c2e7d">The frames worth keeping.</span></h1>
+<svg width="275" height="17" viewBox="0 0 275 17" aria-hidden="true"><path fill="none" stroke="#ac693d" stroke-width="2" d="M2 14Q125 0 271 10"></path></svg>
+<p style="max-width:37ch;color:#625979;font-size:19px">A blink can make the difference between two covers. Extract stills, compare nearby moments, and export the frame you want.</p>
+<a class="draft-cta" href="https://apps.apple.com/app/id6508171056">Download on the App Store</a>
+<p style="font-size:13px;color:#625979">Mac · iPhone · iPad<br>Local processing, no upload<br>Free on the App Store · No FFmpeg needed</p></div>
+<figure class="draft-rim draft-dark" style="margin:0"><figcaption style="margin-block-end:12px">Mac workspace</figcaption><img src="../../images/mac-batch-workspace.webp" alt="Real Dig It batch workspace on Mac" width="1208" height="948" style="border-radius:12px"><p style="font-size:12px">Big Buck Bunny · © 2008 Blender Foundation · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p></figure>
 </section>
-<section id="workflow" style="padding:56px 0;border-top:1px solid #dfd5e4"><h2 style="font-size:40px;line-height:1.2;letter-spacing:-.04em;margin:0 0 16px">From a clip to something useful.</h2><p style="color:#625979;margin:0 0 32px">Less scrubbing. More creating.</p>
-<ol class="steps-layout" style="list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;padding:0;margin:0">
-<li><span style="display:block;font-size:13px;color:#5c2e7d;border-bottom:2px solid #dfd5e4;padding-bottom:16px;margin-bottom:20px">01</span><h3 style="font-size:22px;margin:0 0 12px">Bring your video</h3><p style="color:#625979;line-height:1.7;margin:0">Choose a clip on any device, or queue files and folders on Mac.</p></li>
-<li><span style="display:block;font-size:13px;color:#5c2e7d;border-bottom:2px solid #dfd5e4;padding-bottom:16px;margin-bottom:20px">02</span><h3 style="font-size:22px;margin:0 0 12px">Find your moments</h3><p style="color:#625979;line-height:1.7;margin:0">Extract a focused set of frames. Review, select and fine-tune on Mac.</p></li>
-<li id="export"><span style="display:block;font-size:13px;color:#5c2e7d;border-bottom:2px solid #dfd5e4;padding-bottom:16px;margin-bottom:20px">03</span><h3 style="font-size:22px;margin:0 0 12px">Make them yours</h3><p style="color:#625979;line-height:1.7;margin:0">Export stills, crop a cover or share a contact sheet. Save a result to revisit it.</p></li>
-</ol></section>
-</main></div></div>
+<section id="try-it" class="draft-wrap draft-band draft-layout">
+<div><h2 style="font-size:48px;line-height:1.1;margin:0">Catch the blink.</h2><p>Move through nine consecutive source frames, compare the timecodes, then pick your cover candidate.</p><ol><li>Scrub the filmstrip.</li><li>Step a frame in either direction.</li><li>Pick your cover candidate.</li></ol></div>
+<figure class="draft-rim draft-dark" style="margin:0"><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+<div><img src="../../images/demo/step-04.webp" width="960" height="540" alt="Selected source frame" style="border:1px solid #ffcf99;border-radius:8px"><span>Selected · <time style="font-family:monospace">00:50.375</time></span></div>
+<div><img src="../../images/demo/step-05.webp" width="960" height="540" alt="Candidate source frame" style="border-radius:8px"><span>Candidate · <time style="font-family:monospace">00:50.417</time></span></div></div>
+<figcaption style="font-size:12px;margin-top:12px">+42 ms · Big Buck Bunny · © 2008 Blender Foundation · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
+</section>
+<section id="workflow" class="draft-band" style="background:#f5efe7"><div class="draft-wrap">
+<h2 style="font-size:38px;margin-block-start:0">From a clip to something useful.</h2>
+<div class="draft-bento"><article><strong>01 / Bring</strong><p>Choose a video, or queue files and folders on Mac.</p></article><article><strong>02 / Find</strong><p>Review nearby moments and select the stills you want.</p></article><article style="grid-column:span 2"><strong>03 / Export</strong><p>Crop a cover, share a contact sheet, or animate selected frames.</p></article></div></div>
+</section>
+<section id="output" class="draft-dark draft-band"><div class="draft-wrap">
+<h2 style="font-size:56px;line-height:1.1;margin-block-start:0">The Output Studio</h2>
+<p style="padding:14px;border:1px solid #edccbd55;border-radius:16px;color:#ffcf99">Cover crop · Contact sheet · GIF / MP4 · Mac workflow</p>
+<div class="draft-rim draft-layout"><figure style="margin:0"><img src="../../images/demo/seq-05.webp" width="640" height="360" alt="Big Buck Bunny source frame for cropping" style="border-radius:10px"><figcaption style="font-size:12px;margin-block-start:8px">© 2008 Blender Foundation · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
+<div><h3 style="font-size:30px">Create a PNG or JPEG cover</h3><p>Original · 16:9 · 9:16 · 1:1 · 4:3</p><p>Optional 2 MB JPEG cap. No upscaling.</p></div></div></div>
+</section>
+<section class="draft-wrap draft-band"><h2 style="font-size:38px">Images you can put to work</h2>
+<div class="draft-bento"><article style="grid-column:span 2">Mac batch workspace</article><article style="grid-column:span 2">Original frame review</article><article style="grid-column:span 2">Printable contact sheets</article><article>Local privacy</article><article>Single-step undo</article><article style="grid-column:1/-1">Explicitly saved History</article></div>
+</section>
+<section class="draft-band" style="background:#f5efe7"><div class="draft-wrap"><h2 style="font-size:38px">Mac and iPhone, side by side</h2><div class="draft-layout">
+<figure style="margin:0"><img src="../../images/review/en-mac.webp" width="1280" height="384" alt="Exact Frame Review on Mac"><figcaption>Mac · Original source frames · © 2008 Blender Foundation · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure>
+<figure style="margin:0"><img src="../../images/review/en-iphone.webp" width="170" height="369" alt="Compare Two Frames on iPhone"><figcaption>iPhone · Two extracted frames · © 2008 Blender Foundation · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></figcaption></figure></div></div>
+</section>
+<section class="draft-wrap draft-band"><h2 style="font-size:38px">Workflow guides</h2><div class="draft-bento"><article style="grid-column:1/-1"><a href="../../video-cover-image-from-video">Choose and crop a cover from video</a></article><article>Batch extraction</article><article>Contact sheets</article><article>Tutorial stills</article><article>Selected-frame GIF and MP4</article></div></section>
+<section class="draft-band" style="background:#f5efe7"><div class="draft-wrap draft-layout"><h2 style="font-size:38px">Good questions.</h2><div><details><summary>Does Dig It upload my videos?</summary><p>No. Extraction runs on your device.</p></details><details><summary>Does GIF keep original audio?</summary><p>No. GIF and selected-frame MP4 play still images without audio.</p></details></div></div></section>
+<section class="draft-wrap draft-band"><div class="draft-dark draft-rim draft-layout"><div><img src="../../images/app-icon.png" alt="" width="64" height="64" style="border-radius:15px;box-shadow:0 0 30px #ffcf9944"><h2 style="font-size:36px;line-height:1.1">Your next still is already in your video.</h2><a class="draft-cta" href="https://apps.apple.com/app/id6508171056">Download on the App Store</a></div><figure style="margin:0"><img src="../../images/app-store-qr.svg" width="120" height="120" alt=""><figcaption>Scan to get Dig It on iPhone or iPad</figcaption></figure></div></section>
+</main>
+</div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1080}}'>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3800}}'>
 class Component extends DCLogic { renderVals() { return {}; } }
 </script>
 </body>

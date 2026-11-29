@@ -10,7 +10,7 @@ Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son 
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 
-Mis à jour: 2026-11-23
+Mis à jour: 2026-11-29
 
 L'export MP4 et GIF depuis les images sélectionnées nécessite Dig It 1.4.5 ou ultérieur sur Mac, iPhone ou iPad. Vérifiez la version disponible sur votre App Store avant de télécharger pour cette fonction.
 

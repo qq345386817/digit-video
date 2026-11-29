@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/batch-extract-video-frame
 
 [المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 
-آخر تحديث: 2026-11-23
+آخر تحديث: 2026-11-29
 
 ## البدء
 

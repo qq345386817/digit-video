@@ -10,7 +10,7 @@ Organiza imágenes del vídeo con marcas de tiempo en un resumen PNG o una hoja 
 
 [Ayuda](https://digit-video.luopeike.com/es-ES/help)
 
-Actualizado: 2026-11-23
+Actualizado: 2026-11-29
 
 ## Primeros pasos
 

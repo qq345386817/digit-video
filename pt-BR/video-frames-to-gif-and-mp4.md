@@ -10,7 +10,7 @@ Extraia os quadros, escolha de 2 a 60 imagens e crie um vídeo curto sem som ou 
 
 [Ajuda](https://digit-video.luopeike.com/pt-BR/help)
 
-Atualizado: 2026-11-23
+Atualizado: 2026-11-29
 
 A exportação de MP4 e GIF de quadros selecionados requer Dig It 1.4.5 ou posterior no Mac, iPhone ou iPad. Confira a versão disponível na App Store antes de baixar por esta função.
 

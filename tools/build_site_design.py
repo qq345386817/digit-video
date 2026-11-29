@@ -6,14 +6,16 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+TOKENS = ROOT / 'tools/design-system/tokens.json'
+EMBEDDED = ROOT / 'tools/design/ds/digit/tokens.json'
 
 
 def stylesheet():
-    tokens = json.loads((ROOT / 'tools/design-system/tokens.json').read_text())
+    tokens = json.loads(TOKENS.read_text())
     themes = tokens['color']['themes']
     names = set()
     values = {theme['id']: [] for theme in themes}
-    for family in ('color', 'spacing', 'radius', 'shadow'):
+    for family in ('color', 'spacing', 'radius', 'shadow', 'motion'):
         for token in tokens[family]['tokens']:
             name = token['name']
             if name in names or not token.get('usage'):
@@ -50,9 +52,12 @@ def main():
     if args.check:
         if not target.exists() or target.read_text() != expected:
             raise SystemExit('Outdated style/tokens.css; run tools/build_site_design.py')
+        if not EMBEDDED.exists() or EMBEDDED.read_text() != TOKENS.read_text():
+            raise SystemExit('Outdated design canvas tokens; run tools/build_site_design.py')
         print('Design tokens are current.')
     else:
         target.write_text(expected)
+        EMBEDDED.write_text(TOKENS.read_text())
         print('Generated style/tokens.css from the Dig It design system.')
 
 

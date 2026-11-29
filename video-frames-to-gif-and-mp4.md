@@ -10,7 +10,7 @@ Extract frames, choose 2–60 useful stills, then turn them into a silent short 
 
 [Help](https://digit-video.luopeike.com/help)
 
-Updated: 2026-11-23
+Updated: 2026-11-29
 
 Selected-frame MP4 and GIF export requires Dig It 1.4.5 or later on Mac, iPhone or iPad. Check the version available in your App Store before downloading for this feature.
 

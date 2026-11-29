@@ -108,15 +108,18 @@ def figure(content, filename, caption, width=1208, height=948):
     )
 
 
-def guide_cards(locale, content, exclude=None):
+def guide_cards(locale, content, exclude=None, featured=False):
     cards = []
-    for path, title, intro in (
+    guides = [
         (BATCH, "batchTitle", "batchIntro"),
         (CONTACT, "contactTitle", "contactIntro"),
         (COVER, "coverTitle", "coverIntro"),
         (STEPS, "stepsGuideTitle", "stepsGuideIntro"),
         (ANIMATION, "animationTitle", "animationIntro"),
-    ):
+    ]
+    if featured:
+        guides.insert(0, guides.pop(2))
+    for path, title, intro in guides:
         if path == exclude:
             continue
         cards.append(
@@ -160,6 +163,157 @@ def download_action(copy):
     )
 
 
+def icon(name, class_name=''):
+    paths = {
+        'import': 'M2 6h7l2 2h11v12H2z M12 10v7m-3-3 3 3 3-3',
+        'frames': 'M3 5h18v14H3z M8 5v14m8-14v14 M3 9h5m8 0h5M3 15h5m8 0h5',
+        'export': 'M4 13v7h16v-7M12 16V3m-4 4 4-4 4 4',
+        'devices': 'M2 4h16v11H2z M6 18h5 M17 9h5v12h-5z',
+        'lock': 'M6 10h12v11H6z M8 10V7a4 4 0 0 1 8 0v3 M12 14v3',
+        'check': 'M4 12l5 5L20 6',
+        'arrow': 'M4 12h15m-6-6 6 6-6 6',
+        'previous': 'M15 5l-7 7 7 7',
+        'next': 'M9 5l7 7-7 7',
+        'cover': 'M8 2v14a1 1 0 0 0 1 1h13 M2 7h13a1 1 0 0 1 1 1v14',
+        'sheet': 'M3 4h18v16H3z M3 9h18 M9 9v11m6-11v11M3 14h18',
+        'undo': 'M3 11h11a5 5 0 0 1 0 10h-3M3 11l5 5m-5-5 5-5',
+        'history': 'M3 4h18v16H3z M7 4v7h9V4 M7 16h10',
+    }
+    return (f'<svg class="ui-icon {class_name}" width="24" height="24" viewBox="0 0 24 24" '
+            f'fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" '
+            f'stroke-linejoin="round" aria-hidden="true"><path d="{paths[name]}"/></svg>')
+
+
+def timecode(ms):
+    return f'{ms // 60_000:02}:{ms // 1000 % 60:02}.{ms % 1000:03}'
+
+
+def demo_image(frame, label, extra=''):
+    return (f'<img src="/images/demo/{frame["file"]}" width="{frame["width"]}" height="{frame["height"]}" '
+            f'alt="{escape(label, quote=True)}" loading="lazy" decoding="async"{extra}>')
+
+
+def demo_credit(demo):
+    return (escape(demo['demoCredit']) + '<span class="image-credit"><bdi dir="ltr">© 2008 Blender Foundation · '
+            '<a href="https://peach.blender.org/about/">Big Buck Bunny</a> · '
+            '<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></bdi></span>')
+
+
+def compare_stage(demo, frames):
+    timestamp = lambda i: timecode(frames[i]['ms'])
+    frames_data = ','.join(str(frame['ms']) for frame in frames)
+    figures = ''.join(
+        f'<figure class="compare-frame {key}">{demo_image(frames[i], demo[key] + " · " + timestamp(i))}'
+        f'<figcaption><span>{escape(demo[key])}</span><time dir="ltr">{timestamp(i)}</time></figcaption></figure>'
+        for key, i in (('selected', 3), ('candidate', 4))
+    )
+    def step_button(key, step):
+        return (f'<button type="button" data-step="{step}" aria-label="{escape(demo[key], quote=True)}">'
+                + icon(key, 'directional') + '</button>')
+
+    return (
+        f'<section class="product-stage stage-try dark-surface" aria-labelledby="try-title" data-frames="{frames_data}">'
+        f'<div class="stage-heading"><span>{escape(demo["openDemo"])}</span><span class="stage-device" dir="ltr">01 / 02</span></div>'
+        f'<div class="compare-frames">{figures}</div>'
+        '<div class="compare-controls js-only"><div class="range-row">' + step_button('previous', -1)
+        + f'<input type="range" id="frame-range" min="0" max="8" value="4" '
+        f'aria-label="{escape(demo["timeline"], quote=True)}" aria-valuetext="{timestamp(4)}">'
+        + step_button('next', 1) + '</div>'
+        '<div class="candidate-action">'
+        f'<button class="studio-button" type="button" data-pick aria-pressed="false" '
+        f'data-done="{escape(demo["chosen"], quote=True)}">{escape(demo["choose"])}</button>'
+        '<output class="delta" dir="ltr" for="frame-range">+42 ms</output></div></div>'
+        f'<p class="demo-caption">{demo_credit(demo)}</p></section>'
+    )
+
+
+def control_buttons(labels, attr):
+    return ''.join(
+        f'<button type="button" class="studio-button" data-{attr}="{index}" '
+        f'aria-pressed="{str(index == 0).lower()}">{escape(label)}</button>'
+        for index, label in enumerate(labels)
+    )
+
+
+def output_studio(locale, content, copy, sequence):
+    demo = copy['demo']
+    panels = []
+    tabs = demo['tabs']
+
+    def panel(index, identifier, media, title, body):
+        panels.append(
+            f'<section class="studio-panel" id="{identifier}" aria-labelledby="output-heading-{index}">'
+            f'<div class="studio-media">{media}</div><div class="studio-copy"><h3 id="output-heading-{index}">'
+            f'{escape(title)}</h3>{body}</div></section>'
+        )
+
+    cover = (
+        '<figure class="crop-sample"><div class="crop-viewport">'
+        + demo_image(sequence[4], demo['tabs'][0] + ' · Big Buck Bunny')
+        + '<span class="crop-mask" aria-hidden="true"></span><span class="crop-line" aria-hidden="true"></span></div>'
+        f'<figcaption>{demo_credit(demo)}</figcaption></figure>'
+    )
+    panel(0, 'cover-crop', cover, content['coverTitle'],
+          paragraph(content['coverIntro']) + '<div class="control-group js-only">'
+          + control_buttons([demo['original'], '16:9', '9:16', '1:1', '4:3'], 'crop')
+          + '</div><p class="studio-spec">' + escape(demo['coverSpecs']) + '</p>')
+
+    contact = figure(content, 'video-contact-sheet.webp', content['contactCaption'], 1550, 554)
+    panel(1, 'contact-sheet', contact, copy['showcaseTitle'],
+          paragraph(copy['showcaseBody']) + '<div class="control-group js-only">'
+          + control_buttons(demo['sheetModes'], 'sheet') + '</div>'
+          + ''.join(f'<p class="studio-spec" data-sheet-detail="{i}">{escape(detail)}</p>'
+                    for i, detail in enumerate(demo['sheetDetails']))
+          + f'<a href="{url(locale, CONTACT)}">{escape(content["readGuide"])}</a>')
+
+    sequence_frames = ''.join(
+        f'<button type="button" data-sequence="{index}" aria-pressed="{str(index == 0).lower()}" '
+        f'aria-label="{escape(demo["timeline"], quote=True)} {timecode(frame["ms"])}">'
+        + demo_image(frame, '', f' data-time="{timecode(frame["ms"])}"') + '</button>'
+        for index, frame in enumerate(sequence)
+    )
+    playback = (
+        '<figure class="animation-demo"><div class="sequence-preview">'
+        + demo_image(sequence[0], demo['tabs'][2] + ' · Big Buck Bunny')
+        + f'<time dir="ltr">{timecode(sequence[0]["ms"])}</time></div>'
+        f'<div class="sequence-frames js-only">{sequence_frames}</div>'
+        f'<figcaption>{demo_credit(demo)}</figcaption></figure>'
+        + figure(content, 'mac-frame-animation.webp', content['animationCaption'], 1208, 896)
+    )
+    panel(2, 'frame-animation', playback, content['animationTitle'],
+          paragraph(content['animationIntro'])
+          + '<div class="control-group animation-controls js-only">'
+          f'<button type="button" class="studio-button" data-play data-pause="{escape(demo["pause"], quote=True)}">'
+          f'{escape(demo["play"])}</button>'
+          f'<button type="button" class="studio-button" data-reverse aria-pressed="false">{escape(demo["reverse"])}</button>'
+          f'<label>{escape(demo["duration"])} <select data-duration>'
+          '<option value="250" dir="ltr">0.25 s</option><option value="500" selected dir="ltr">0.5 s</option>'
+          '<option value="1000" dir="ltr">1 s</option></select></label></div>'
+          + paragraph(content['animationMotionAnswer'])
+          + f'<p class="studio-spec">{escape(content["animationAvailability"])}</p>'
+          f'<a href="{url(locale, ANIMATION)}">{escape(content["readGuide"])}</a>')
+
+    mac_examples = (
+        '<div class="control-group js-only">' + control_buttons(demo['batchViews'], 'mac') + '</div>'
+        f'<div data-mac-detail="0">{figure(content, "mac-batch-workspace.webp", content["workspaceCaption"])}</div>'
+        f'<div data-mac-detail="1">{figure(content, "mac-frame-review.webp", content["reviewCaption"])}</div>'
+    )
+    panel(3, 'mac-output', mac_examples, content['batchTitle'],
+          paragraph(content['samplingBody']) + paragraph(content['faq'][4][1])
+          + f'<a href="{url(locale, BATCH)}">{escape(content["readGuide"])}</a>')
+    tab_buttons = ''.join(
+        f'<button type="button" id="output-tab-{index}" aria-controls="{identifier}">{escape(tab)}</button>'
+        for index, (tab, identifier) in enumerate(zip(tabs, ('cover-crop', 'contact-sheet', 'frame-animation', 'mac-output')))
+    )
+    return (
+        '<section class="home-band dark-surface" id="output-studio"><div class="home-inner">'
+        '<div class="section-heading" data-reveal>'
+        f'<h2 id="studio-title">{escape(demo["studio"])}</h2>{paragraph(demo["studioIntro"])}</div>'
+        f'<div class="studio-tabs js-only" aria-labelledby="studio-title">{tab_buttons}</div>'
+        + ''.join(panels) + '</div></section>'
+    )
+
+
 def image_credit(content):
     return (
         '<span class="image-credit">' + escape(content['credits'])
@@ -180,62 +334,102 @@ def compare_frames(locale, content, examples=False):
     return section(content['compareTitle'], '<div class="comparison-examples">' + ''.join(panels) + '</div>', 'compare-frames')
 
 
-def home_main(locale, content, copy):
-    title = ''.join('<span>' + escape(line) + '</span>' for line in copy['title'])
-    steps = ''.join(
-        f'<li><span class="step-number" aria-hidden="true">0{index}</span>'
-        f'<h3>{escape(title)}</h3>{paragraph(body)}</li>'
-        for index, (title, body) in enumerate(copy['steps'], 1)
+def home_main(locale, content, copy, media):
+    demo = copy['demo']
+    first, second = map(escape, copy['title'])
+    underline = ('<svg class="title-mark" viewBox="0 0 320 12" preserveAspectRatio="none" aria-hidden="true">'
+                 '<path d="M3 9Q153-3 310 6M146 9Q221 4 282 9" pathLength="1"/></svg>')
+    trust = ''.join(f'<li>{icon(symbol)}<span>{escape(label)}</span></li>' for symbol, label in (
+        ('devices', 'Mac · iPhone · iPad'), ('lock', demo['local']), ('check', demo['free'])
+    ))
+    try_steps = ''.join(
+        f'<li data-try-step="{index}"><span class="try-number" aria-hidden="true">0{index + 1}</span>'
+        f'{escape(label)}</li>' for index, label in enumerate(demo['steps'])
     )
-    features = ''.join(
-        f'<article class="feature"><span class="feature-index" aria-hidden="true">0{index}</span>'
-        f'<h3>{escape(content[title])}</h3>{paragraph(content[body])}</article>'
-        for index, (title, body) in enumerate((
-            ('batchTitle', 'batchIntro'), ('reviewTitle', 'reviewBody'), ('contactTitle', 'contactIntro')
-        ), 1)
+    steps = ''.join(
+        f'<li data-reveal style="--stagger:{index - 1}">'
+        f'<div class="step-art">{icon(symbol)}<span class="step-number" aria-hidden="true">0{index}</span></div>'
+        f'<h3>{escape(title)}</h3>{paragraph(body)}</li>'
+        for index, (symbol, (title, body)) in enumerate(zip(('import', 'frames', 'export'), copy['steps']), 1)
+    )
+    scenarios = ''.join(
+        f'<a href="{url(locale, path)}">{icon(symbol)}{escape(label)}{icon("arrow", "directional")}</a>'
+        for symbol, label, path in zip(('cover', 'frames', 'sheet'), demo['scenes'], (COVER, STEPS, CONTACT))
+    )
+    capabilities = ''.join(
+        f'<article class="feature bento-card" data-reveal style="--stagger:{index % 3}">'
+        f'<div class="bento-art">{icon(symbol)}</div><h3>{escape(title)}</h3>{paragraph(body)}</article>'
+        for index, (symbol, title, body) in enumerate((
+            ('import', content['batchTitle'], content['batchIntro']),
+            ('frames', content['reviewTitle'], content['macReview']),
+            ('sheet', content['contactTitle'], content['contactIntro']),
+            ('lock', demo['local'], content['faq'][0][1]),
+            ('undo', content['undoQuestion'], content['undoAnswer']),
+            ('history', content['saveTitle'], content['saveBody']),
+        ))
+    )
+    platforms = ''.join(
+        f'<article data-reveal class="device-proof proof-{device}"><header><h3>{name}</h3>'
+        f'{paragraph(content[review])}{paragraph(content[body])}</header>'
+        + figure(content, f'review/{locale}-{device}.webp', f'{content[label]} · {times}', width, height)
+        + '</article>'
+        for device, name, review, body, label, width, height, times in (
+            ('mac', 'Mac', 'macReview', 'macBody', 'macLabel', 1280, 384, '00:50.375 / 00:50.417'),
+            ('iphone', 'iPhone / iPad', 'mobileReview', 'iosBody', 'mobileLabel', 396, 860, '00:50.375 / 00:51.125'),
+        )
     )
     return (
-        '<section class="hero"><div class="hero-copy">'
-        f'<p class="kicker">{escape(copy["eyebrow"])}</p><h1>{title}</h1>'
+        '<section class="home-duo home-inner"><div class="hero-copy">'
+        f'<h1><span>{first}</span><span>{second}{underline}</span></h1>'
         f'<p class="lead">{escape(content["heroIntro"])}</p><div class="actions">'
         + download_action(copy)
-        + f'<a class="text-action" href="#workflow">{escape(copy["secondary"])} <span aria-hidden="true">↗</span></a></div>'
-        + f'<p class="device-note">{escape(copy["note"])}</p></div>'
-        '<figure class="product-stage"><div class="stage-heading">'
-        f'<span>{escape(content["batchTitle"])}</span><span class="stage-device" dir="ltr">macOS</span></div>'
+        + f'<a class="text-action" href="#try-it">{escape(demo["openDemo"])}{icon("arrow", "directional")}</a></div>'
+        f'<ul class="trust-bar">{trust}</ul></div>'
+        '<section class="try-copy" id="try-it" aria-labelledby="try-title">'
+        '<div class="try-inner">'
+        f'<p class="kicker">{escape(demo["openDemo"])}</p><h2 id="try-title" tabindex="-1">{escape(demo["tryTitle"])}</h2>'
+        f'{paragraph(demo["tryIntro"])}<ol class="try-steps">{try_steps}</ol>'
+        f'<a class="text-action" href="{url(locale, COVER)}#compare-frames">{escape(content["compareTitle"])}'
+        + icon('arrow', 'directional') + '</a></div></section>'
+        '<div class="duo-stage"><div class="stage-sticky">'
+        '<figure class="product-stage stage-workspace dark-surface">'
+        f'<div class="stage-heading"><span class="status-lights" aria-hidden="true"></span>'
+        f'<span>{escape(demo["workspace"])}</span><span class="stage-device" dir="ltr">macOS</span></div>'
         '<img class="hero-screenshot" src="/images/mac-batch-workspace.webp" width="1208" height="948" '
-        f'alt="{escape(content["workspaceCaption"], quote=True)}" fetchpriority="high" decoding="async">'
-        f'<figcaption>{escape(content["workspaceCaption"])}{image_credit(content)}</figcaption></figure></section>'
-        '<section class="landing-section" id="workflow"><div class="section-heading">'
+        f'alt="{escape(content["workspaceCaption"], quote=True)}" fetchpriority="high" decoding="async" loading="eager">'
+        f'<figcaption>{escape(content["workspaceCaption"])}{image_credit(content)}'
+        f'<a class="stage-jump js-only" href="#try-it">{escape(demo["openDemo"])}'
+        + icon('arrow', 'directional') + '</a></figcaption></figure>'
+        + compare_stage(demo, media['step'])
+        + '</div></div></section>'
+        '<section class="home-band tint-band" id="workflow"><div class="home-inner"><div class="section-heading" data-reveal>'
         f'<h2>{escape(copy["stepsTitle"])}</h2>{paragraph(copy["stepsIntro"])}</div>'
         f'<ol class="step-grid">{steps}</ol>'
-        f'<p><a href="{url(locale, COVER)}#compare-frames">{escape(content["compareTitle"])}</a></p></section>'
-        '<section class="landing-section" id="frame-animation"><div class="section-heading">'
-        f'<h2>{escape(content["animationTitle"])}</h2>{paragraph(content["animationIntro"])}</div>'
-        f'<p class="availability-note">{escape(content["animationAvailability"])}</p>'
-        f'<a class="button" href="{url(locale, ANIMATION)}">{escape(content["readGuide"])}</a></section>'
-        '<section class="landing-section" id="use-cases"><div class="section-heading">'
-        f'<h2>{escape(content["useTitle"])}</h2>{paragraph(content["useBody"])}</div></section>'
-        '<section class="landing-section" id="mac-workflow"><div class="section-heading">'
+        f'<p class="workflow-link"><a class="text-action" href="{url(locale, COVER)}#compare-frames">'
+        f'{escape(content["compareTitle"])}{icon("arrow", "directional")}</a></p></div></section>'
+        + output_studio(locale, content, copy, media['sequence'])
+        + '<div class="home-inner use-matrix home-band">'
+        '<section id="use-cases"><div class="section-heading" data-reveal>'
+        f'<h2>{escape(content["useTitle"])}</h2>{paragraph(content["useBody"])}</div>'
+        f'<div class="scene-links">{scenarios}</div></section>'
+        '<section id="mac-workflow"><div class="section-heading" data-reveal>'
         f'<p class="kicker">{escape(copy["platformKicker"])}</p>'
         f'<h2>{escape(content["workflowTitle"])}</h2>{paragraph(content["workflowIntro"])}</div>'
-        f'<div class="feature-grid">{features}</div></section>'
-        '<section class="landing-section contact-showcase"><div class="section-heading">'
-        f'<h2>{escape(copy["showcaseTitle"])}</h2>{paragraph(copy["showcaseBody"])}</div>'
-        '<figure class="contact-example"><a href="/images/video-contact-sheet.webp">'
-        '<img src="/images/video-contact-sheet.webp" width="1550" height="554" '
-        f'alt="{escape(content["contactCaption"], quote=True)}" loading="lazy" decoding="async"></a>'
-        f'<figcaption>{escape(content["contactCaption"])}{image_credit(content)}</figcaption></figure></section>'
-        + platform(content)
-        + '<section class="landing-section technical"><details><summary>'
-        + escape(copy['detailsLabel']) + '</summary>' + delivery_workflows(content) + '</details></section>'
-        + '<section class="landing-section" id="workflow-guides"><div class="section-heading">'
+        f'<div class="bento">{capabilities}</div></section></div>'
+        '<section class="home-band tint-band" id="platforms"><div class="home-inner">'
+        f'<div class="section-heading" data-reveal><h2>{escape(content["platformTitle"])}</h2></div>'
+        f'<div class="platform-proof">{platforms}</div><div class="technical"><details>'
+        f'<summary>{escape(copy["detailsLabel"])}</summary>{delivery_workflows(content)}</details></div></div></section>'
+        '<section class="home-inner home-band" id="workflow-guides"><div class="section-heading" data-reveal>'
         f'<p class="kicker">{escape(copy["guideKicker"])}</p><h2>{escape(content["guidesTitle"])}</h2></div>'
-        + guide_cards(locale, content) + '</section>'
-        + faq(content, copy['faqTitle'])
-        + '<section class="download-section"><img src="/images/app-icon.png" width="64" height="64" alt="">'
+        + guide_cards(locale, content, featured=True) + '</section>'
+        '<div class="home-band tint-band"><div class="home-inner">' + faq(content, copy['faqTitle']) + '</div></div>'
+        '<div class="home-inner home-band closing-band"><section class="download-section dark-surface">'
+        '<div class="download-copy"><img class="download-icon" src="/images/app-icon.png" width="72" height="72" alt="" loading="lazy">'
         f'<h2>{escape(copy["ctaTitle"])}</h2>{paragraph(copy["ctaBody"])}'
-        + download_action(copy) + '</section>'
+        + download_action(copy) + '</div>'
+        f'<figure class="store-qr"><img src="/images/app-store-qr.svg" width="132" height="132" alt="" loading="lazy">'
+        f'<figcaption>{escape(demo["scan"])}</figcaption></figure></section></div>'
     )
 
 
@@ -271,6 +465,19 @@ def site_shell(html, locale, landing):
     if canonical is None:
         raise ValueError('Cannot style a page without its canonical URL')
     page_path = canonical.removeprefix(BASE)
+
+    html = re.sub(r'<script src="/scripts/home\.js\?v=[a-f0-9]+" defer></script>\s*', '', html)
+    if canonical == url(locale):
+        digest = hashlib.sha256((ROOT / 'scripts/home.js').read_bytes()).hexdigest()[:12]
+        html = html.replace('</head>', f'  <script src="/scripts/home.js?v={digest}" defer></script>\n</head>')
+        html = re.sub(r'<a class="topbar-store"[^>]*>.*?</a>', '', html)
+        html = html.replace('<span class="topbar-sentinel" aria-hidden="true"></span>', '')
+        html = html.replace('<header class="topbar">', '<span class="topbar-sentinel" aria-hidden="true"></span>'
+                            '<header class="topbar">', 1)
+        label = escape(landing[locale]['download'], quote=True)
+        html = html.replace('</header>', f'<a class="topbar-store" href="{STORE}" aria-label="{label}">'
+                            '<img src="/images/app-store-icon.svg" width="18" height="18" alt="" loading="lazy">App Store</a></header>', 1)
+
     def navigation(match):
         def active(link):
             href = link.group(1)
@@ -570,6 +777,7 @@ class Markdown(HTMLParser):
 def build(date):
     content = product_content()
     landing = json.loads((ROOT / 'tools/landing-copy.json').read_text(encoding='utf-8'))
+    media = json.loads((ROOT / 'tools/demo-media.json').read_text())
     assert set(content) == set(LOCALES), 'Every locale needs translated content'
     assert set(landing) == set(LOCALES), 'Every locale needs landing-page translations'
     expected = set(content['en'])
@@ -577,7 +785,7 @@ def build(date):
         assert set(copy) == expected, f'Incomplete translations: {locale}'
         home_path = local_path(locale)
         home = home_path.read_text(encoding='utf-8')
-        body = home_main(locale, copy, landing[locale])
+        body = home_main(locale, copy, landing[locale], media)
         home = MAIN_RE.sub(lambda _: '<main>' + body + '</main>', home)
         home = home.replace('<body>', '<body class="home">')
         home = metadata(home, copy['homeTitle'], copy['homeDescription'])

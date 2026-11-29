@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-frames-to-gif-and-m
 
 [المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 
-آخر تحديث: 2026-11-23
+آخر تحديث: 2026-11-29
 
 يتطلب تصدير MP4 وGIF من الإطارات المحددة Dig It 1.4.5 أو أحدث على Mac أو iPhone أو iPad. تحقق من الإصدار المتاح في App Store قبل التنزيل لهذه الميزة.
 

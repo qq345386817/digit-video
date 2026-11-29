@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ko/video-contact-sheet
 
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2026-11-23
+업데이트: 2026-11-29
 
 ## 시작하기
 

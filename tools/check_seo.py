@@ -33,6 +33,7 @@ class Page(HTMLParser):
         self.robots = ''
         self.ids = []
         self.meta = {}
+        self.language_select = False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
@@ -48,17 +49,25 @@ class Page(HTMLParser):
             if a.get('rel') == 'canonical': self.canonicals.append(a['href'])
             elif a.get('rel') == 'alternate' and 'hreflang' in a: self.alternates.append((a['hreflang'], a['href']))
             elif a.get('href'): self.resources.append(a['href'])
-        if tag in ('a', 'option') and a.get('href', a.get('value')):
-            self.resources.append(a.get('href', a.get('value')))
+        if tag == 'select':
+            self.language_select = 'window.location' in a.get('onchange', '')
+        if tag == 'a' and a.get('href'):
+            self.resources.append(a['href'])
+        if tag == 'option' and self.language_select and a.get('value'):
+            self.resources.append(a['value'])
         if tag == 'img':
             self.resources.append(a.get('src', ''))
             if 'alt' not in a: self.fail('Image has no alt attribute')
             if a.get('src', '').endswith('.webp') and not (a.get('width') and a.get('height')):
                 self.fail('Workflow image has no intrinsic dimensions')
-        if tag == 'script' and a.get('type') == 'application/ld+json':
-            self.in_schema, self.buffer = True, []
+        if tag == 'script':
+            if a.get('src'):
+                self.resources.append(a['src'])
+            if a.get('type') == 'application/ld+json':
+                self.in_schema, self.buffer = True, []
 
     def handle_endtag(self, tag):
+        if tag == 'select': self.language_select = False
         if tag == 'title': self.in_title = False
         if tag == 'script' and self.in_schema:
             try:

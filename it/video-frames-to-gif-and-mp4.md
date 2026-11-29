@@ -10,7 +10,7 @@ Estrai i fotogrammi, scegli da 2 a 60 immagini e crea un breve video senza audio
 
 [Aiuto](https://digit-video.luopeike.com/it/help)
 
-Aggiornato: 2026-11-23
+Aggiornato: 2026-11-29
 
 L'esportazione MP4 e GIF dai fotogrammi richiede Dig It 1.4.5 o successivo su Mac, iPhone o iPad. Controlla la versione disponibile nell'App Store prima di scaricare per questa funzione.
 
