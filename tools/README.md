@@ -16,13 +16,27 @@ python3 -m unittest discover -s tools -p 'test_site_design.py' -v
 python3 -m unittest discover -s tools -p 'test_product_content.py' -v
 ```
 
-Use the actual content-update date. Existing guide publication dates are preserved. The generator renders the homepage and retains existing guide text; regenerated sections should be edited in the JSON source. It fingerprints both stylesheets, keeps localized navigation and adds a keyboard skip link. `design-system/README.md` documents the brand; `style/tokens.css` is generated, not edited by hand.
+Use the actual content-update date. Existing guide publication dates are preserved. The generator renders the homepage and retains existing guide text; regenerated sections should be edited in the JSON source. It fingerprints both stylesheets and the homepage-only script, keeps localized navigation and adds a keyboard skip link. `design-system/README.md` documents the brand; `style/tokens.css` and the canvas token snapshot are generated, not edited by hand.
 
 Product descriptions follow the App's actual platform boundaries, not a copy of the hidden App Store keywords. Selected stills export as PNG; single cover crops support PNG/JPEG; Mac batch automatic export supports PNG/JPEG and optional JSON. The 40-frame PNG overview and 120-frame paginated PDF limits describe individual exports. Use approachable Chinese product names such as “PDF 缩略图索引页” / “PDF 縮圖總覽”, but keep literal App menu labels “PDF 联系表” / “PDF 聯絡表” in instructions. Keep the English `contact sheet` and Japanese `コンタクトシート` terminology.
 
 The existing cover and tutorial-step URLs are maintained alongside batch/contact-sheet guides. Their introductions, export details, metadata and Markdown companions share `workflow-content.json`; local advice is retained. `llms.txt` groups the same public facts under explicit headings. Keep CLI distribution limitations visible, do not present sampling as an iOS feature, and do not imply that source-resolution export upscales video. Version requirements are minimum versions, not a claim that a pending App Store update has been published.
 
-For a browser preview with production-style extensionless links, run `python3 tools/serve_preview.py` and open `http://127.0.0.1:8765`. The editable design draft is `design/canvas.json`; its embedded token snapshot should be refreshed whenever the design system changes. Design tools inject the draft's `support.js` runtime; it is not a public website entry point. Keep browser screenshots and run reports outside this repository.
+For a browser preview with production-style extensionless links, run `python3 tools/serve_preview.py` and open `http://127.0.0.1:8765`. The editable design draft is `design/canvas.json`. Design tools inject the draft's `support.js` runtime; it is not a public website entry point.
+
+## Homepage demos
+
+`scripts/home.js` enhances static HTML for the filmstrip comparison, crop overlay and silent selected-frame player. Without JavaScript all four output panels remain readable. Respect reduced motion, keep real screenshots separate from demo controls, and never label a web preview as an actual app export.
+
+The demo media is checked in so ordinary builds do not need FFmpeg. To regenerate it, make `ffmpeg` (with libwebp), `ffprobe` and Python's `qrcode` module available, then run `python3 tools/build_demo_media.py "../Big Bunny.mp4"`. The generated manifest records actual presentation timestamps and byte counts.
+
+With the preview server running, install Playwright and its Chromium outside the site, then run:
+
+```sh
+NODE_PATH=/path/to/qa/node_modules node tools/check_home_browser.cjs
+```
+
+Set `DIGIT_CHROME_PATH` to use an existing Chrome, `DIGIT_PREVIEW_URL` for a different local port, or `DIGIT_QA_CAPTURES` to save screenshots outside this repository. The suite checks localized viewports, dark and reduced-motion modes, RTL, native FAQ, deep links, no-JS content, document pages and local LCP/CLS.
 
 The CLI is a separate tool with no public distribution at present. Update its availability consistently here before adding a public download link. Do not imply that it is included in the App Store app.
 
