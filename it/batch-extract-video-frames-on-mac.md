@@ -10,7 +10,7 @@ Aggiungi file video o una cartella, scegli un preset e rivedi ogni risultato o e
 
 [Aiuto](https://digit-video.luopeike.com/it/help)
 
-Aggiornato: 2026-11-29
+Aggiornato: 2026-11-30
 
 ## Per iniziare
 

@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/batch-extract-video-fra
 
 [帮助](https://digit-video.luopeike.com/zh-Hans/help)
 
-更新日期: 2026-11-29
+更新日期: 2026-11-30
 
 ## 快速开始
 

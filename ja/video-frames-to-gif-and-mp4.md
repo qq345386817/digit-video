@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4
 
 [ヘルプ](https://digit-video.luopeike.com/ja/help)
 
-更新日: 2026-11-29
+更新日: 2026-11-30
 
 選択フレームからのMP4・GIF作成には、Mac・iPhone・iPad版Dig It 1.4.5以降が必要です。この機能を目的にダウンロードする前に、App Storeで利用可能なバージョンをご確認ください。
 

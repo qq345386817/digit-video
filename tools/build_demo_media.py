@@ -46,7 +46,7 @@ def extract(video, pts, name, targets, width, height, quality, budget):
     select = '+'.join(f'eq(n,{index})' for index in indexes)
     subprocess.run([
         'ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', str(video),
-        '-vf', f"select='{select}',scale={width}:{height}:flags=bicubic,gblur=sigma=0.55",
+        '-vf', f"select='{select}',scale={width}:{height}:flags=lanczos",
         '-fps_mode', 'passthrough', '-frames:v', str(len(indexes)), '-c:v', 'libwebp',
         '-compression_level', '6', '-quality', str(quality), str(images / f'{name}-%02d.webp'),
     ], check=True)
@@ -62,6 +62,7 @@ def extract(video, pts, name, targets, width, height, quality, budget):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('video', type=Path, nargs='?', default=ROOT.parent / 'Big Bunny.mp4')
+    parser.add_argument('--skip-qr', action='store_true', help='Keep the existing App Store QR SVG')
     args = parser.parse_args()
     probe = subprocess.check_output([
         'ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries',
@@ -70,12 +71,16 @@ def main():
     pts = [round(float(frame['best_effort_timestamp_time']) * 1000)
            for frame in json.loads(probe)['frames']]
     manifest = {
-        'step': extract(args.video, pts, 'step', STEP_TIMES, 960, 540, 22, 180_000),
-        'sequence': extract(args.video, pts, 'seq', SEQUENCE_TARGETS, 640, 360, 39, 80_000),
+        'step': extract(args.video, pts, 'step', STEP_TIMES, 640, 360, 60, 240_000),
+        'sequence': extract(args.video, pts, 'seq', SEQUENCE_TARGETS, 640, 360, 60, 140_000),
     }
-    qr = qr_svg()
+    qr_path = ROOT / 'images/app-store-qr.svg'
+    if args.skip_qr:
+        qr = qr_path.read_text()
+    else:
+        qr = qr_svg()
+        qr_path.write_text(qr)
     assert len(qr) < 3000
-    (ROOT / 'images/app-store-qr.svg').write_text(qr)
     (ROOT / 'tools/demo-media.json').write_text(json.dumps(manifest, indent=2) + '\n')
     print({name: sum(frame['bytes'] for frame in frames) for name, frames in manifest.items()},
           f'QR: {len(qr)} bytes')

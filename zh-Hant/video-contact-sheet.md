@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/video-contact-sheet
 
 [幫助](https://digit-video.luopeike.com/zh-Hant/help)
 
-更新日期: 2026-11-29
+更新日期: 2026-11-30
 
 ## 快速開始
 

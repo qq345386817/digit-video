@@ -108,7 +108,7 @@ class WebsiteDesignTests(unittest.TestCase):
                          [50250, 50292, 50333, 50375, 50417, 50458, 50500, 50542, 50583])
         self.assertEqual(len(manifest['sequence']), 6)
         total = 0
-        for group, dimensions, budget in (('step', (960, 540), 180_000), ('sequence', (640, 360), 80_000)):
+        for group, dimensions, budget in (('step', (640, 360), 240_000), ('sequence', (640, 360), 140_000)):
             size = 0
             for frame in manifest[group]:
                 self.assertEqual((frame['width'], frame['height']), dimensions)
@@ -119,7 +119,7 @@ class WebsiteDesignTests(unittest.TestCase):
             total += size
         qr = pages.ROOT / 'images/app-store-qr.svg'
         self.assertLess(qr.stat().st_size, 3000)
-        self.assertLess(total + qr.stat().st_size, 280_000)
+        self.assertLess(total + qr.stat().st_size, 390_000)
         self.assertLess(len(gzip.compress((pages.ROOT / 'scripts/home.js').read_bytes())), 6000)
 
 

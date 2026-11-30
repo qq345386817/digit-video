@@ -10,7 +10,7 @@ Arrange video stills with timestamps in a PNG overview or an automatically pagin
 
 [Help](https://digit-video.luopeike.com/help)
 
-Updated: 2026-11-29
+Updated: 2026-11-30
 
 ## Getting started
 

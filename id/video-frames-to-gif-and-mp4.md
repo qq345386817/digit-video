@@ -10,7 +10,7 @@ Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF 
 
 [Bantuan](https://digit-video.luopeike.com/id/help)
 
-Diperbarui: 2026-11-29
+Diperbarui: 2026-11-30
 
 Ekspor MP4 dan GIF dari frame pilihan memerlukan Dig It 1.4.5 atau lebih baru di Mac, iPhone, atau iPad. Periksa versi di App Store sebelum mengunduh untuk fitur ini.
 

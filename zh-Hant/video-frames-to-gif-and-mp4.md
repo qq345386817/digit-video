@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and
 
 [幫助](https://digit-video.luopeike.com/zh-Hant/help)
 
-更新日期: 2026-11-29
+更新日期: 2026-11-30
 
 Mac、iPhone 與 iPad 的選格製作 MP4 / GIF 需要 Dig It 1.4.5 或更新版本。為此功能下載前，請先確認 App Store 中可下載的版本。
 

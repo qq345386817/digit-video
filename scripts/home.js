@@ -12,7 +12,7 @@
     element.scrollIntoView({ behavior: smooth && !motion.matches ? 'smooth' : 'auto' });
   };
   const clamp = (value, max) => Math.max(0, Math.min(max, value));
-  const tc = ms => `00:${String(Math.floor(ms / 1000)).padStart(2, '0')}.${String(ms % 1000).padStart(3, '0')}`;
+  const tc = ms => `${String(Math.floor(ms / 60000)).padStart(2, '0')}:${String(Math.floor(ms / 1000) % 60).padStart(2, '0')}.${String(ms % 1000).padStart(3, '0')}`;
 
   const duo = $('.home-duo');
   const stage = $('.duo-stage', duo);
@@ -80,7 +80,7 @@
     scheduled = false;
     const h = document.documentElement.clientHeight;
     const p = clamp((h * .94 - tryCopy.getBoundingClientRect().top) / (h * .64), 1);
-    const showTry = p >= .45 || review.contains(document.activeElement);
+    const showTry = p >= .45 || review.contains(document.activeElement) || tryCopy.contains(document.activeElement);
     stage.style.setProperty('--duo-p', motion.matches ? 0 : p.toFixed(3));
     stage.dataset.mode = showTry ? 'try' : 'hero';
     workspace.inert = sticky.matches && showTry;
@@ -173,17 +173,16 @@
     panels[index].setAttribute('aria-labelledby', tab.id);
     panels[index].tabIndex = 0;
   });
-  function activate(index, interact = false) {
+  function activate(index) {
     tabs.forEach((tab, i) => {
       tab.setAttribute('aria-selected', i === index);
       tab.tabIndex = i === index ? 0 : -1;
       panels[i].hidden = i !== index;
     });
     if (panels[index] !== animation) setPlaying(false);
-    else if (interact && !motion.matches) setPlaying(true);
   }
   tabs.forEach((tab, index) => {
-    tab.addEventListener('click', () => activate(index, true));
+    tab.addEventListener('click', () => activate(index));
     tab.addEventListener('keydown', event => {
       const direction = { ArrowRight: rtl, ArrowLeft: -rtl }[event.key];
       let next = (index + direction + tabs.length) % tabs.length;
@@ -191,7 +190,7 @@
       else if (event.key === 'End') next = tabs.length - 1;
       else if (!direction) return;
       event.preventDefault();
-      activate(next, true);
+      activate(next);
       tabs[next].focus();
     });
   });
@@ -238,9 +237,11 @@
   } else {
     window.addEventListener('scroll', scheduleStage, { passive: true });
   }
+  duo.addEventListener('focusin', scheduleStage);
   duo.addEventListener('focusout', scheduleStage);
   window.addEventListener('resize', scheduleStage, { passive: true });
   root.classList.add('js-ready');
   updateStage();
   updateHash(true);
+  requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('stage-animated')));
 })();

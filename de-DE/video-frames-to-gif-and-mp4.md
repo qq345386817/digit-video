@@ -10,7 +10,7 @@ Extrahiere Frames, wähle 2–60 Standbilder und erstelle auf Mac, iPhone oder i
 
 [Hilfe](https://digit-video.luopeike.com/de-DE/help)
 
-Aktualisiert: 2026-11-29
+Aktualisiert: 2026-11-30
 
 MP4- und GIF-Export aus ausgewählten Frames erfordert Dig It 1.4.5 oder neuer auf Mac, iPhone oder iPad. Prüfe vor dem Download für diese Funktion die verfügbare App-Store-Version.
 

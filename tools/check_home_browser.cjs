@@ -136,8 +136,10 @@ async function main() {
     for (const [index, ratio] of [16 / 9, 16 / 9, 9 / 16, 1, 4 / 3].entries()) {
       await page.locator(`[data-crop="${index}"]`).click();
       assert.equal(await page.getAttribute(`[data-crop="${index}"]`, 'aria-pressed'), 'true');
-      const crop = await page.locator('.crop-line').boundingBox();
-      assert(Math.abs(crop.width / crop.height - ratio) < .015, JSON.stringify(crop));
+      await page.waitForFunction(expected => {
+        const { width, height } = document.querySelector('.crop-line').getBoundingClientRect();
+        return Math.abs(width / height - expected) < .015;
+      }, ratio);
       if (index === 2) await capture(page, 'cover-vertical-en');
     }
 

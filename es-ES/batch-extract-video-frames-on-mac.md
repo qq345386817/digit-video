@@ -10,7 +10,7 @@ Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resu
 
 [Ayuda](https://digit-video.luopeike.com/es-ES/help)
 
-Actualizado: 2026-11-29
+Actualizado: 2026-11-30
 
 ## Primeros pasos
 

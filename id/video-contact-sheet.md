@@ -10,7 +10,7 @@ Susun gambar video dengan penanda waktu dalam ringkasan PNG atau lembar kontak P
 
 [Bantuan](https://digit-video.luopeike.com/id/help)
 
-Diperbarui: 2026-11-29
+Diperbarui: 2026-11-30
 
 ## Mulai
 

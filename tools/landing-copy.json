@@ -58,7 +58,7 @@
       "chosen": "已选为封面候选",
       "studio": "导出工作室",
       "studioIntro": "一段视频可以变成封面、缩略图索引或静帧序列。试试不同的导出效果。",
-      "tabs": ["裁切封面","缩略图联系表","GIF / MP4","Mac 工作流"],
+      "tabs": ["裁切封面","缩略图索引页","GIF / MP4","Mac 工作流"],
       "original": "原始比例",
       "coverSpecs": "PNG / JPEG · JPEG 可限 2 MB · 不放大原图",
       "sheetModes": ["PNG 总览","分页 PDF"],

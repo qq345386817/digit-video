@@ -380,6 +380,7 @@ def home_main(locale, content, copy, media):
     )
     return (
         '<section class="home-duo home-inner"><div class="hero-copy">'
+        f'<p class="kicker">{escape(copy["eyebrow"])}</p>'
         f'<h1><span>{first}</span><span>{second}{underline}</span></h1>'
         f'<p class="lead">{escape(content["heroIntro"])}</p><div class="actions">'
         + download_action(copy)
@@ -393,7 +394,7 @@ def home_main(locale, content, copy, media):
         + icon('arrow', 'directional') + '</a></div></section>'
         '<div class="duo-stage"><div class="stage-sticky">'
         '<figure class="product-stage stage-workspace dark-surface">'
-        f'<div class="stage-heading"><span class="status-lights" aria-hidden="true"></span>'
+        f'<div class="stage-heading">{icon("frames")}'
         f'<span>{escape(demo["workspace"])}</span><span class="stage-device" dir="ltr">macOS</span></div>'
         '<img class="hero-screenshot" src="/images/mac-batch-workspace.webp" width="1208" height="948" '
         f'alt="{escape(content["workspaceCaption"], quote=True)}" fetchpriority="high" decoding="async" loading="eager">'
