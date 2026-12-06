@@ -80,7 +80,7 @@
     scheduled = false;
     const h = document.documentElement.clientHeight;
     const p = clamp((h * .94 - tryCopy.getBoundingClientRect().top) / (h * .64), 1);
-    const showTry = p >= .45 || review.contains(document.activeElement) || tryCopy.contains(document.activeElement);
+    const showTry = (p >= .38 && !workspace.contains(document.activeElement)) || review.contains(document.activeElement);
     stage.style.setProperty('--duo-p', motion.matches ? 0 : p.toFixed(3));
     stage.dataset.mode = showTry ? 'try' : 'hero';
     workspace.inert = sticky.matches && showTry;
@@ -128,10 +128,12 @@
   let playing = false;
   let timer;
 
+  const sequenceTitle = sequenceImage.alt;
   function showStill(index) {
     current = (index + stills.length) % stills.length;
     const still = $('img', stills[current]);
     sequenceImage.src = still.getAttribute('src');
+    sequenceImage.alt = `${sequenceTitle} · ${still.dataset.time}`;
     sequenceTime.textContent = still.dataset.time;
     stills.forEach((button, i) => button.setAttribute('aria-pressed', current === i));
   }
