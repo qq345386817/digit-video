@@ -18,7 +18,7 @@ Nutze Ausgewogen, Cover oder Schritte je nach Ziel.
 
 Ausgewogen: ein sauberes mittelgroßes Set für die meisten Videos. Cover: weniger, stärkere Frames für Thumbnails und Cover. Schritte: mehr Änderungspunkte für Tutorials und Workflows.
 
-## Support
+## Auswahl vor dem Export prüfen
 
 Schließe den Vergleich und lasse nur ein Bild ausgewählt, um ein PNG- oder JPEG-Cover zuzuschneiden. Prüfe vor dem PDF-Export Anzahl und Zeitspanne: Der Kontaktbogen enthält die Auswahl, ohne Auswahl alle übrigen Ergebnisse (bis zu 120 pro PDF).
 
@@ -58,12 +58,12 @@ Ausgewählte Standbilder werden als einzelne PNGs exportiert. Cover exportieren 
 
 ## Verwandte Anleitungen
 
-[Videobilder auf dem Mac im Stapel extrahieren Füge Videodateien oder einen Ordner hinzu, wähle eine Extraktionsvorlage und prüfe die Ergebnisse oder exportiere PNG/JPEG automatisch. Die Verarbeitung bleibt auf deinem Mac. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/batch-extract-video-frames-on-mac)
+[Videobilder auf dem Mac im Stapel extrahieren Füge Videodateien oder einen Ordner hinzu, wähle eine Extraktionsvorlage und prüfe die Ergebnisse oder exportiere PNG/JPEG automatisch. Die Verarbeitung bleibt auf deinem Mac. Anleitung lesen](https://digit-video.luopeike.com/de-DE/batch-extract-video-frames-on-mac)
 
-[Einen Kontaktbogen aus einem Video erstellen Ordne Videobilder mit Zeitangaben als PNG-Übersicht oder PDF-Kontaktabzug mit automatischen Seitenumbrüchen an. Vergleiche Cover, teile Szenen oder sammle Anleitungsschritte, ohne das Originalvideo zu versenden. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/video-contact-sheet)
+[Einen Kontaktbogen aus einem Video erstellen Ordne Videobilder mit Zeitangaben als PNG-Übersicht oder PDF-Kontaktabzug mit automatischen Seitenumbrüchen an. Vergleiche Cover, teile Szenen oder sammle Anleitungsschritte, ohne das Originalvideo zu versenden. Anleitung lesen](https://digit-video.luopeike.com/de-DE/video-contact-sheet)
 
-[Ein Video in Bilder für eine Anleitung umwandeln Nutze den Schritte-Modus für Änderungen in Tutorials oder Bildschirmaufnahmen. Prüfe und exportiere ausgewählte PNGs für Notizen, Dokumentation oder Präsentationen; ein PDF-Kontaktabzug mit Zeitangaben bietet die Übersicht. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/turn-video-into-step-images)
+[Ein Video in Bilder für eine Anleitung umwandeln Nutze den Schritte-Modus für Änderungen in Tutorials oder Bildschirmaufnahmen. Prüfe und exportiere ausgewählte PNGs für Notizen, Dokumentation oder Präsentationen; ein PDF-Kontaktabzug mit Zeitangaben bietet die Übersicht. Anleitung lesen](https://digit-video.luopeike.com/de-DE/turn-video-into-step-images)
 
-[GIF oder MP4 aus ausgewählten Videoframes erstellen Extrahiere Frames, wähle 2–60 Standbilder und erstelle auf Mac, iPhone oder iPad ein stummes Kurzvideo oder animiertes GIF. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/video-frames-to-gif-and-mp4)
+[GIF oder MP4 aus ausgewählten Videoframes erstellen Extrahiere Frames, wähle 2–60 Standbilder und erstelle auf Mac, iPhone oder iPad ein stummes Kurzvideo oder animiertes GIF. Anleitung lesen](https://digit-video.luopeike.com/de-DE/video-frames-to-gif-and-mp4)
 
 [Hilfe So vergleichst du Standbilder, prüfst Videos mit variabler Bildrate auf dem Mac, nimmst Änderungen zurück und exportierst Cover, Kontaktbögen, GIFs oder stumme MP4s.](https://digit-video.luopeike.com/de-DE/help)

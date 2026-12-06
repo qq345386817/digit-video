@@ -18,9 +18,9 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/turn-video-into-step-im
 
 均衡：适合多数视频的中等数量干净结果。 封面：更少但更强的封面、缩略图和主视觉候选。 步骤：保留更多变化点，适合教程、流程和操作内容。
 
-## 支持
+## 保存以后还能继续编辑的结果集
 
-使用步骤模式提取教程或录屏中的关键变化，查看并导出所选 PNG 图片，用于笔记、文档或演示文稿；也可制作带时间戳的 PDF 缩略图索引页，方便总览。
+点击“保存”，才会把当前完整结果集及可用的时间戳保存在本机历史记录中。重新打开后可查看、删除、导出，再覆盖保存到同一记录。历史记录不保存源视频；较旧的仅元数据记录无法重建缺失图片。
 
 ## 把视频画面，用到你的作品中
 
@@ -36,12 +36,12 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/turn-video-into-step-im
 
 ## 相关指南
 
-[在 Mac 上批量提取视频图片 添加多个视频或整个文件夹，选好提取预设，然后逐个查看结果或自动导出 PNG/JPEG 图片。处理过程在 Mac 本地完成。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/batch-extract-video-frames-on-mac)
+[在 Mac 上批量提取视频图片 添加多个视频或整个文件夹，选好提取预设，然后逐个查看结果或自动导出 PNG/JPEG 图片。处理过程在 Mac 本地完成。 查看指南](https://digit-video.luopeike.com/zh-Hans/batch-extract-video-frames-on-mac)
 
-[从视频制作缩略图索引图与 PDF 总览 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-contact-sheet)
+[从视频制作缩略图索引图与 PDF 总览 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-contact-sheet)
 
-[从视频制作 PNG 或 JPEG 封面 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-video)
+[从视频制作 PNG 或 JPEG 封面 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-video)
 
-[将选中的视频帧合成 GIF 或短视频 从视频提取画面，再挑选 2–60 张静态图，在 Mac、iPhone 或 iPad 上合成无声 MP4 或 GIF 动图。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-frames-to-gif-and-mp4)
+[将选中的视频帧合成 GIF 或短视频 从视频提取画面，再挑选 2–60 张静态图，在 Mac、iPhone 或 iPad 上合成无声 MP4 或 GIF 动图。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-frames-to-gif-and-mp4)
 
 [帮助 了解如何对比两帧、在 Mac 上核对可变帧率原片、撤销编辑，并导出封面、联系表、GIF 或无声 MP4。](https://digit-video.luopeike.com/zh-Hans/help)

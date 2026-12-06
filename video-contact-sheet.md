@@ -10,7 +10,7 @@ Arrange video stills with timestamps in a PNG overview or an automatically pagin
 
 [Help](https://digit-video.luopeike.com/help)
 
-Updated: 2026-11-30
+Updated: 2026-12-06
 
 ## Getting started
 
@@ -20,7 +20,7 @@ Updated: 2026-11-30
 
 3. Open Export and choose Contact Sheet. The result-page sheet includes frame numbers and timestamps, helping you find the corresponding moment in the source video.
 
-4. Save or share the generated PNG. Export Selected creates separate PNG files instead; choose that option when each still needs further editing.
+4. Choose Export > Contact Sheet for a PNG overview (up to 40 frames), or Export > PDF Contact Sheet for an A4/Letter paginated PDF with timestamps (up to 120 frames).
 
 ## PNG contact sheets: up to 40 frames
 
@@ -52,7 +52,7 @@ Mac adds a batch queue, folder import, extraction presets, automatic PNG/JPEG ex
 
 ### iPhone / iPad
 
-On iPhone and iPad, choose one video from Photos or Files, review the extracted images, export selected PNGs or a contact sheet, and explicitly save results to History.
+Import a local video from Photos or Files, choose Balanced, Cover, or Steps mode, compare two frames side by side, and export selected PNG stills, cropped PNG/JPEG covers, PNG or paginated A4/Letter PDF contact sheets, or silent MP4 and GIF clips.
 
 ## Save a frame set you can return to
 
@@ -60,13 +60,13 @@ Use Save to keep the full current result set and available timestamps in local H
 
 ## Related guides
 
-[Batch extract video frames on Mac Queue video files or a folder, choose a reusable extraction preset, and review each result or export PNG/JPEG images automatically. Processing stays on your Mac. Read the guide →](https://digit-video.luopeike.com/batch-extract-video-frames-on-mac)
+[Batch extract video frames on Mac Queue video files or a folder, choose a reusable extraction preset, and review each result or export PNG/JPEG images automatically. Processing stays on your Mac. Read the guide](https://digit-video.luopeike.com/batch-extract-video-frames-on-mac)
 
-[Create a PNG or JPEG cover from video Compare cover candidates on iPhone or iPad, or step through the original video on Mac. Choose one still, crop it and export a PNG or JPEG thumbnail. Read the guide →](https://digit-video.luopeike.com/video-cover-image-from-video)
+[Create a PNG or JPEG cover from video Compare cover candidates on iPhone or iPad, or step through the original video on Mac. Choose one still, crop it and export a PNG or JPEG thumbnail. Read the guide](https://digit-video.luopeike.com/video-cover-image-from-video)
 
-[Turn a video into tutorial step images Use Steps mode to collect useful changes from a tutorial or screen recording. Review and export selected PNG images for your notes, documentation or presentations; use a PDF contact sheet for a timestamped overview. Read the guide →](https://digit-video.luopeike.com/turn-video-into-step-images)
+[Turn a video into tutorial step images Use Steps mode to collect useful changes from a tutorial or screen recording. Review and export selected PNG images for your notes, documentation or presentations; use a PDF contact sheet for a timestamped overview. Read the guide](https://digit-video.luopeike.com/turn-video-into-step-images)
 
-[Make a GIF or MP4 from selected video frames Extract frames, choose 2–60 useful stills, then turn them into a silent short video or animated GIF on Mac, iPhone or iPad. Read the guide →](https://digit-video.luopeike.com/video-frames-to-gif-and-mp4)
+[Make a GIF or MP4 from selected video frames Extract frames, choose 2–60 useful stills, then turn them into a silent short video or animated GIF on Mac, iPhone or iPad. Read the guide](https://digit-video.luopeike.com/video-frames-to-gif-and-mp4)
 
 [Help Learn to compare two frames, review variable-frame-rate video on Mac, undo an edit and export covers, contact sheets, GIFs or silent MP4s.](https://digit-video.luopeike.com/help)
 

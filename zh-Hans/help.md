@@ -38,15 +38,15 @@ Mac 提供批量队列、文件夹导入、提取预设、自动 PNG/JPEG 导出
 
 ## 实用的视频抽帧工作流
 
-[在 Mac 上批量提取视频图片 添加多个视频或整个文件夹，选好提取预设，然后逐个查看结果或自动导出 PNG/JPEG 图片。处理过程在 Mac 本地完成。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/batch-extract-video-frames-on-mac)
+[在 Mac 上批量提取视频图片 添加多个视频或整个文件夹，选好提取预设，然后逐个查看结果或自动导出 PNG/JPEG 图片。处理过程在 Mac 本地完成。 查看指南](https://digit-video.luopeike.com/zh-Hans/batch-extract-video-frames-on-mac)
 
-[从视频制作缩略图索引图与 PDF 总览 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-contact-sheet)
+[从视频制作缩略图索引图与 PDF 总览 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-contact-sheet)
 
-[从视频制作 PNG 或 JPEG 封面 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-video)
+[从视频制作 PNG 或 JPEG 封面 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-video)
 
-[把视频整理成教程步骤图片 使用步骤模式提取教程或录屏中的关键变化，查看并导出所选 PNG 图片，用于笔记、文档或演示文稿；也可制作带时间戳的 PDF 缩略图索引页，方便总览。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/turn-video-into-step-images)
+[把视频整理成教程步骤图片 使用步骤模式提取教程或录屏中的关键变化，查看并导出所选 PNG 图片，用于笔记、文档或演示文稿；也可制作带时间戳的 PDF 缩略图索引页，方便总览。 查看指南](https://digit-video.luopeike.com/zh-Hans/turn-video-into-step-images)
 
-[将选中的视频帧合成 GIF 或短视频 从视频提取画面，再挑选 2–60 张静态图，在 Mac、iPhone 或 iPad 上合成无声 MP4 或 GIF 动图。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-frames-to-gif-and-mp4)
+[将选中的视频帧合成 GIF 或短视频 从视频提取画面，再挑选 2–60 张静态图，在 Mac、iPhone 或 iPad 上合成无声 MP4 或 GIF 动图。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-frames-to-gif-and-mp4)
 
 ## 在 Mac 上按间隔或时间点提取视频图片
 
@@ -72,7 +72,7 @@ Mac、iPhone 与 iPad 上的选帧合成 MP4 / GIF 需要 Dig It 1.4.5 或更新
 
 每帧可停留 0.1、0.25、0.5、1 或 2 秒。MP4 最大边长可选 720、1280、1920 像素，GIF 可选 320、480、640 像素。保持画面比例，在统一画布中展示，不放大原图。每次可合成 2–60 帧。此功能位于 App 图形界面，不属于独立 CLI 工具。
 
-不会。成品按设定时长依次展示所选静态图，MP4 为无声视频，GIF 也不含音频。它不会恢复原视频连续动作、补间或生成 AI 动画，适合分享关键画面与过程摘要，不是完整动态视频转换。
+合成的 GIF 或 MP4 会保留原视频动作和声音吗？ 不会。成品按设定时长依次展示所选静态图，MP4 为无声视频，GIF 也不含音频。它不会恢复原视频连续动作、补间或生成 AI 动画，适合分享关键画面与过程摘要，不是完整动态视频转换。
 
 ## 哪一帧更适合做封面？
 

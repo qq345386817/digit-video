@@ -16,7 +16,7 @@ Mac menambahkan antrean batch, impor folder, preset ekstraksi, ekspor otomatis P
 
 ### iPhone / iPad
 
-Di iPhone dan iPad, pilih satu video dari Foto atau File, tinjau gambar, ekspor PNG terpilih atau lembar kontak, dan simpan hasil ke Riwayat secara eksplisit.
+Impor video lokal dari Foto atau File, pilih mode Seimbang, Sampul, atau Langkah, bandingkan dua bingkai, lalu ekspor PNG, sampul PNG/JPEG terpotong, lembar kontak PNG atau PDF A4/Letter, maupun klip MP4 dan GIF.
 
 ## Mulai
 
@@ -38,15 +38,15 @@ Di iPhone dan iPad, pilih satu video dari Foto atau File, tinjau gambar, ekspor 
 
 ## Alur kerja praktis untuk frame video
 
-[Ekstrak frame video secara batch di Mac Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda. Baca panduan →](https://digit-video.luopeike.com/id/batch-extract-video-frames-on-mac)
+[Ekstrak frame video secara batch di Mac Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda. Baca panduan](https://digit-video.luopeike.com/id/batch-extract-video-frames-on-mac)
 
-[Buat lembar kontak video Susun gambar video dengan penanda waktu dalam ringkasan PNG atau lembar kontak PDF berhalaman otomatis. Bandingkan sampul, bagikan ringkasan adegan, atau kumpulkan langkah tutorial tanpa mengirim video asli. Baca panduan →](https://digit-video.luopeike.com/id/video-contact-sheet)
+[Buat lembar kontak video Susun gambar video dengan penanda waktu dalam ringkasan PNG atau lembar kontak PDF berhalaman otomatis. Bandingkan sampul, bagikan ringkasan adegan, atau kumpulkan langkah tutorial tanpa mengirim video asli. Baca panduan](https://digit-video.luopeike.com/id/video-contact-sheet)
 
-[Buat sampul PNG atau JPEG dari video Bandingkan dua calon sampul di iPhone atau iPad, atau telusuri video asli di Mac. Pilih satu bingkai, potong, lalu ekspor sampul PNG atau JPEG. Baca panduan →](https://digit-video.luopeike.com/id/video-cover-image-from-video)
+[Buat sampul PNG atau JPEG dari video Bandingkan dua calon sampul di iPhone atau iPad, atau telusuri video asli di Mac. Pilih satu bingkai, potong, lalu ekspor sampul PNG atau JPEG. Baca panduan](https://digit-video.luopeike.com/id/video-cover-image-from-video)
 
-[Ubah video menjadi gambar langkah tutorial Gunakan mode Langkah untuk mengambil perubahan dari tutorial atau rekaman layar. Tinjau dan ekspor gambar PNG untuk catatan, dokumentasi, atau presentasi; buat lembar kontak PDF dengan penanda waktu untuk melihat keseluruhan. Baca panduan →](https://digit-video.luopeike.com/id/turn-video-into-step-images)
+[Ubah video menjadi gambar langkah tutorial Gunakan mode Langkah untuk mengambil perubahan dari tutorial atau rekaman layar. Tinjau dan ekspor gambar PNG untuk catatan, dokumentasi, atau presentasi; buat lembar kontak PDF dengan penanda waktu untuk melihat keseluruhan. Baca panduan](https://digit-video.luopeike.com/id/turn-video-into-step-images)
 
-[Buat GIF atau MP4 dari frame video pilihan Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF animasi di Mac, iPhone, atau iPad. Baca panduan →](https://digit-video.luopeike.com/id/video-frames-to-gif-and-mp4)
+[Buat GIF atau MP4 dari frame video pilihan Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF animasi di Mac, iPhone, atau iPad. Baca panduan](https://digit-video.luopeike.com/id/video-frames-to-gif-and-mp4)
 
 ## Ekstrak frame berdasarkan interval atau waktu di Mac
 
@@ -72,7 +72,7 @@ Ekspor MP4 dan GIF dari frame pilihan memerlukan Dig It 1.4.5 atau lebih baru di
 
 Pilih 0,1, 0,25, 0,5, 1, atau 2 detik per frame. Sisi maksimum MP4: 720, 1280, atau 1920 piksel; GIF: 320, 480, atau 640. Rasio gambar dipertahankan pada kanvas yang sama tanpa memperbesar gambar. Setiap ekspor menggunakan 2–60 frame. Fitur ini ada di antarmuka app, bukan CLI terpisah.
 
-Tidak. Gambar diam ditampilkan selama durasi yang dipilih. MP4 tanpa suara dan GIF tidak memiliki audio. App tidak memulihkan gerakan asli, membuat frame perantara, atau menghasilkan gerakan AI. Gunakan untuk momen penting atau ringkasan proses, bukan konversi video dengan gerakan penuh.
+Apakah GIF atau MP4 mempertahankan gerakan dan audio asli? Tidak. Gambar diam ditampilkan selama durasi yang dipilih. MP4 tanpa suara dan GIF tidak memiliki audio. App tidak memulihkan gerakan asli, membuat frame perantara, atau menghasilkan gerakan AI. Gunakan untuk momen penting atau ringkasan proses, bukan konversi video dengan gerakan penuh.
 
 ## Bingkai mana yang cocok untuk sampul?
 

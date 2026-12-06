@@ -18,7 +18,7 @@ Gunakan Seimbang, Cover, atau Langkah sesuai kebutuhan gambar umum, thumbnail, a
 
 Seimbang: kumpulan bersih berukuran sedang untuk sebagian besar video. Cover: frame lebih sedikit namun lebih kuat untuk thumbnail dan cover. Langkah: lebih banyak titik perubahan untuk tutorial dan alur kerja.
 
-## Dukungan
+## Periksa cakupan sebelum mengekspor
 
 Tutup perbandingan dan sisakan satu bingkai terpilih untuk memotong sampul PNG atau JPEG. Sebelum mengekspor lembar kontak PDF, periksa jumlah bingkai dan rentang waktunya. PDF memakai bingkai terpilih, atau semua hasil yang tersisa jika tidak ada pilihan (maksimal 120 per PDF).
 
@@ -58,12 +58,12 @@ Gambar terpilih diekspor sebagai file PNG terpisah. Ekspor Sampul memotong satu 
 
 ## Panduan terkait
 
-[Ekstrak frame video secara batch di Mac Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda. Baca panduan →](https://digit-video.luopeike.com/id/batch-extract-video-frames-on-mac)
+[Ekstrak frame video secara batch di Mac Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda. Baca panduan](https://digit-video.luopeike.com/id/batch-extract-video-frames-on-mac)
 
-[Buat lembar kontak video Susun gambar video dengan penanda waktu dalam ringkasan PNG atau lembar kontak PDF berhalaman otomatis. Bandingkan sampul, bagikan ringkasan adegan, atau kumpulkan langkah tutorial tanpa mengirim video asli. Baca panduan →](https://digit-video.luopeike.com/id/video-contact-sheet)
+[Buat lembar kontak video Susun gambar video dengan penanda waktu dalam ringkasan PNG atau lembar kontak PDF berhalaman otomatis. Bandingkan sampul, bagikan ringkasan adegan, atau kumpulkan langkah tutorial tanpa mengirim video asli. Baca panduan](https://digit-video.luopeike.com/id/video-contact-sheet)
 
-[Ubah video menjadi gambar langkah tutorial Gunakan mode Langkah untuk mengambil perubahan dari tutorial atau rekaman layar. Tinjau dan ekspor gambar PNG untuk catatan, dokumentasi, atau presentasi; buat lembar kontak PDF dengan penanda waktu untuk melihat keseluruhan. Baca panduan →](https://digit-video.luopeike.com/id/turn-video-into-step-images)
+[Ubah video menjadi gambar langkah tutorial Gunakan mode Langkah untuk mengambil perubahan dari tutorial atau rekaman layar. Tinjau dan ekspor gambar PNG untuk catatan, dokumentasi, atau presentasi; buat lembar kontak PDF dengan penanda waktu untuk melihat keseluruhan. Baca panduan](https://digit-video.luopeike.com/id/turn-video-into-step-images)
 
-[Buat GIF atau MP4 dari frame video pilihan Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF animasi di Mac, iPhone, atau iPad. Baca panduan →](https://digit-video.luopeike.com/id/video-frames-to-gif-and-mp4)
+[Buat GIF atau MP4 dari frame video pilihan Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF animasi di Mac, iPhone, atau iPad. Baca panduan](https://digit-video.luopeike.com/id/video-frames-to-gif-and-mp4)
 
 [Bantuan Pelajari cara membandingkan dua bingkai, meninjau video berlaju bingkai variabel di Mac, membatalkan edit, serta mengekspor sampul, lembar kontak, GIF, atau MP4 tanpa suara.](https://digit-video.luopeike.com/id/help)

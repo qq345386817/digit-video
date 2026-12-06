@@ -10,7 +10,7 @@ Turn a product clip into listing images, keep tutorial steps in your notes, or c
 Mac adds a batch queue, folder import, extraction presets, automatic PNG/JPEG export and nearby source-frame review. Choose an output folder before enabling automatic export.
 Before adding videos to the Mac workspace, choose Frame Selection: Automatic Keyframes, Fixed Interval, Specific Timestamps or Evenly Spaced. Set a limit of 1–120 frames. Fixed Interval stops at that limit; Evenly Spaced covers the full timeline. Timestamps accept seconds or HH:MM:SS, for example 5, 00:12.5, 01:30. Enable Source Resolution for automatic export, or select results and use Export → Export Source Resolution → PNG/JPEG. Original-size frames are decoded and saved one at a time, without upscaling; 4K output requires a 4K source. Source export requires the original video to remain available in the workspace.
 ### iPhone and iPad
-On iPhone and iPad, choose one video from Photos or Files, review the extracted images, export selected PNGs or a contact sheet, and explicitly save results to History.
+Import a local video from Photos or Files, choose Balanced, Cover, or Steps mode, compare two frames side by side, and export selected PNG stills, cropped PNG/JPEG covers, PNG or paginated A4/Letter PDF contact sheets, or silent MP4 and GIF clips.
 
 ## Choosing a video cover
 ### Compare two extracted images on iPhone or iPad
@@ -38,7 +38,7 @@ Previews fit within 720 × 720 pixels. On Mac, Source Resolution exports decode 
 Use Save to keep the full current result set and available timestamps in local History. Reopen a saved project to review, delete, export and save changes to the same record. The source video is not stored with the history record; older metadata-only records cannot recreate missing images.
 
 ## Local video processing
-No. Video analysis and frame extraction run on your device. You choose whether to share exported files; an internet connection is not required for local extraction.
+Video analysis and frame extraction run on your device. You choose whether to share exported files; an internet connection is not required for local extraction.
 
 ## Pricing and version requirements
 Dig It is currently free on the App Store. Follow the official download link for current pricing and device compatibility.
@@ -46,6 +46,7 @@ Frame sampling, source-resolution export, cropped covers and PDF contact sheets 
 
 ## Separate CLI and automation
 The digit CLI is separate from the App Store app and is not currently distributed publicly. Contact support about access. The examples below are for users who already have the standalone tool installed.
+See https://digit-video.luopeike.com/help.md#cli for command examples.
 MCP integration is not provided.
 
 ## Official documentation

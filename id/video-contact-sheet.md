@@ -10,7 +10,7 @@ Susun gambar video dengan penanda waktu dalam ringkasan PNG atau lembar kontak P
 
 [Bantuan](https://digit-video.luopeike.com/id/help)
 
-Diperbarui: 2026-11-30
+Diperbarui: 2026-12-06
 
 ## Mulai
 
@@ -20,7 +20,7 @@ Diperbarui: 2026-11-30
 
 3. Buka Ekspor dan pilih Lembar Kontak. Lembar dari halaman hasil menyertakan nomor frame dan stempel waktu agar momen yang sama mudah ditemukan di video sumber.
 
-4. Simpan atau bagikan PNG yang dibuat. Ekspor Terpilih menghasilkan file PNG terpisah; gunakan pilihan itu jika setiap gambar perlu diedit sendiri.
+4. Pilih Ekspor → Lembar Kontak untuk ringkasan PNG (hingga 40 frame), atau Ekspor → Contact Sheet PDF untuk PDF A4/Letter berhalaman dengan stempel waktu (hingga 120 frame).
 
 ## Contact sheet PNG: maksimal 40 frame
 
@@ -52,7 +52,7 @@ Mac menambahkan antrean batch, impor folder, preset ekstraksi, ekspor otomatis P
 
 ### iPhone / iPad
 
-Di iPhone dan iPad, pilih satu video dari Foto atau File, tinjau gambar, ekspor PNG terpilih atau lembar kontak, dan simpan hasil ke Riwayat secara eksplisit.
+Impor video lokal dari Foto atau File, pilih mode Seimbang, Sampul, atau Langkah, bandingkan dua bingkai, lalu ekspor PNG, sampul PNG/JPEG terpotong, lembar kontak PNG atau PDF A4/Letter, maupun klip MP4 dan GIF.
 
 ## Simpan kumpulan frame untuk diedit kembali
 
@@ -60,13 +60,13 @@ Gunakan Simpan untuk menyimpan seluruh kumpulan hasil saat ini beserta penanda w
 
 ## Panduan terkait
 
-[Ekstrak frame video secara batch di Mac Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda. Baca panduan →](https://digit-video.luopeike.com/id/batch-extract-video-frames-on-mac)
+[Ekstrak frame video secara batch di Mac Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda. Baca panduan](https://digit-video.luopeike.com/id/batch-extract-video-frames-on-mac)
 
-[Buat sampul PNG atau JPEG dari video Bandingkan dua calon sampul di iPhone atau iPad, atau telusuri video asli di Mac. Pilih satu bingkai, potong, lalu ekspor sampul PNG atau JPEG. Baca panduan →](https://digit-video.luopeike.com/id/video-cover-image-from-video)
+[Buat sampul PNG atau JPEG dari video Bandingkan dua calon sampul di iPhone atau iPad, atau telusuri video asli di Mac. Pilih satu bingkai, potong, lalu ekspor sampul PNG atau JPEG. Baca panduan](https://digit-video.luopeike.com/id/video-cover-image-from-video)
 
-[Ubah video menjadi gambar langkah tutorial Gunakan mode Langkah untuk mengambil perubahan dari tutorial atau rekaman layar. Tinjau dan ekspor gambar PNG untuk catatan, dokumentasi, atau presentasi; buat lembar kontak PDF dengan penanda waktu untuk melihat keseluruhan. Baca panduan →](https://digit-video.luopeike.com/id/turn-video-into-step-images)
+[Ubah video menjadi gambar langkah tutorial Gunakan mode Langkah untuk mengambil perubahan dari tutorial atau rekaman layar. Tinjau dan ekspor gambar PNG untuk catatan, dokumentasi, atau presentasi; buat lembar kontak PDF dengan penanda waktu untuk melihat keseluruhan. Baca panduan](https://digit-video.luopeike.com/id/turn-video-into-step-images)
 
-[Buat GIF atau MP4 dari frame video pilihan Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF animasi di Mac, iPhone, atau iPad. Baca panduan →](https://digit-video.luopeike.com/id/video-frames-to-gif-and-mp4)
+[Buat GIF atau MP4 dari frame video pilihan Ekstrak frame, pilih 2–60 gambar, lalu buat video pendek tanpa suara atau GIF animasi di Mac, iPhone, atau iPad. Baca panduan](https://digit-video.luopeike.com/id/video-frames-to-gif-and-mp4)
 
 [Bantuan Pelajari cara membandingkan dua bingkai, meninjau video berlaju bingkai variabel di Mac, membatalkan edit, serta mengekspor sampul, lembar kontak, GIF, atau MP4 tanpa suara.](https://digit-video.luopeike.com/id/help)
 

@@ -10,7 +10,7 @@ Ajoutez des vidéos ou un dossier, choisissez un préréglage, puis examinez cha
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 
-Mis à jour: 2026-11-30
+Mis à jour: 2026-12-06
 
 ## Premiers pas
 
@@ -60,7 +60,7 @@ Mac ajoute une file de lots, l'import de dossiers, des préréglages, l'export a
 
 ### iPhone / iPad
 
-Sur iPhone et iPad, choisissez une vidéo dans Photos ou Fichiers, examinez les images, exportez les PNG sélectionnés ou une planche-contact et enregistrez les résultats dans l'historique.
+Importez une vidéo locale depuis Photos ou Fichiers, choisissez Équilibré, Couverture ou Étapes, comparez deux images et exportez des PNG, des couvertures PNG/JPEG recadrées, des planches contact PNG ou PDF A4/Lettre US, ainsi que des clips MP4 ou GIF.
 
 ## Enregistrez un ensemble d'images à rééditer
 
@@ -68,13 +68,13 @@ Utilisez Enregistrer pour conserver tous les résultats actuels et les horodatag
 
 ## Guides associés
 
-[Créer une planche-contact à partir d'une vidéo Rassemblez les images vidéo avec leurs horodatages dans un aperçu PNG ou une planche PDF à pagination automatique. Comparez des couvertures, partagez des scènes ou réunissez les étapes d'un tutoriel sans envoyer la vidéo originale. Lire le guide →](https://digit-video.luopeike.com/fr-FR/video-contact-sheet)
+[Créer une planche-contact à partir d'une vidéo Rassemblez les images vidéo avec leurs horodatages dans un aperçu PNG ou une planche PDF à pagination automatique. Comparez des couvertures, partagez des scènes ou réunissez les étapes d'un tutoriel sans envoyer la vidéo originale. Lire le guide](https://digit-video.luopeike.com/fr-FR/video-contact-sheet)
 
-[Créer une couverture PNG ou JPEG à partir d'une vidéo Comparez deux images sur iPhone ou iPad ou parcourez la vidéo originale sur Mac. Choisissez une image, recadrez-la et exportez la couverture en PNG ou JPEG. Lire le guide →](https://digit-video.luopeike.com/fr-FR/video-cover-image-from-video)
+[Créer une couverture PNG ou JPEG à partir d'une vidéo Comparez deux images sur iPhone ou iPad ou parcourez la vidéo originale sur Mac. Choisissez une image, recadrez-la et exportez la couverture en PNG ou JPEG. Lire le guide](https://digit-video.luopeike.com/fr-FR/video-cover-image-from-video)
 
-[Transformer une vidéo en images d'étapes Utilisez le mode Étapes pour extraire les changements d'un tutoriel ou d'une capture d'écran vidéo. Examinez et exportez des PNG pour vos notes, documents ou présentations, ou créez une planche PDF horodatée pour une vue d'ensemble. Lire le guide →](https://digit-video.luopeike.com/fr-FR/turn-video-into-step-images)
+[Transformer une vidéo en images d'étapes Utilisez le mode Étapes pour extraire les changements d'un tutoriel ou d'une capture d'écran vidéo. Examinez et exportez des PNG pour vos notes, documents ou présentations, ou créez une planche PDF horodatée pour une vue d'ensemble. Lire le guide](https://digit-video.luopeike.com/fr-FR/turn-video-into-step-images)
 
-[Créer un GIF ou MP4 avec les images sélectionnées Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son ou un GIF animé sur Mac, iPhone ou iPad. Lire le guide →](https://digit-video.luopeike.com/fr-FR/video-frames-to-gif-and-mp4)
+[Créer un GIF ou MP4 avec les images sélectionnées Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son ou un GIF animé sur Mac, iPhone ou iPad. Lire le guide](https://digit-video.luopeike.com/fr-FR/video-frames-to-gif-and-mp4)
 
 [Aide Comparez deux images, vérifiez une vidéo à fréquence variable sur Mac, annulez une modification et exportez couvertures, planches-contact, GIF ou MP4 muets.](https://digit-video.luopeike.com/fr-FR/help)
 

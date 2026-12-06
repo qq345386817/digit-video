@@ -18,9 +18,9 @@ Passaggi: più punti di cambiamento per tutorial e flussi di lavoro.
 
 Bilanciata: un set pulito di dimensione media per la maggior parte dei video. Copertina: meno fotogrammi ma più forti per miniature e copertine. Passaggi: più punti di cambiamento per tutorial e flussi di lavoro.
 
-## Supporto
+## Salva un insieme di fotogrammi da modificare ancora
 
-Usa la modalità Passaggi per raccogliere i cambiamenti di un tutorial o di una registrazione dello schermo. Esamina ed esporta PNG per appunti, documenti o presentazioni; crea un provino PDF con tempi per una panoramica.
+Usa Salva per conservare tutti i risultati attuali e i tempi disponibili nella cronologia locale. Riapri un progetto per rivedere, eliminare, esportare e salvare modifiche nella stessa voce. Il video originale non viene salvato; le vecchie voci con soli metadati non possono ricreare immagini mancanti.
 
 ## Immagini da usare nei tuoi progetti
 
@@ -36,12 +36,12 @@ Le immagini selezionate vengono esportate come PNG separati. Esporta copertina r
 
 ## Guide correlate
 
-[Estrarre fotogrammi video in batch su Mac Aggiungi file video o una cartella, scegli un preset e rivedi ogni risultato o esporta immagini PNG/JPEG automaticamente. L'elaborazione rimane sul Mac. Leggi la guida →](https://digit-video.luopeike.com/it/batch-extract-video-frames-on-mac)
+[Estrarre fotogrammi video in batch su Mac Aggiungi file video o una cartella, scegli un preset e rivedi ogni risultato o esporta immagini PNG/JPEG automaticamente. L'elaborazione rimane sul Mac. Leggi la guida](https://digit-video.luopeike.com/it/batch-extract-video-frames-on-mac)
 
-[Creare un provino a contatto da un video Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pagine automatiche. Confronta copertine, condividi scene o raccogli passaggi di un tutorial senza inviare il video originale. Leggi la guida →](https://digit-video.luopeike.com/it/video-contact-sheet)
+[Creare un provino a contatto da un video Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pagine automatiche. Confronta copertine, condividi scene o raccogli passaggi di un tutorial senza inviare il video originale. Leggi la guida](https://digit-video.luopeike.com/it/video-contact-sheet)
 
-[Crea una copertina PNG o JPEG da un video Confronta due possibili copertine su iPhone o iPad o scorri il video originale su Mac. Scegli un fotogramma, ritaglialo ed esporta la miniatura in PNG o JPEG. Leggi la guida →](https://digit-video.luopeike.com/it/video-cover-image-from-video)
+[Crea una copertina PNG o JPEG da un video Confronta due possibili copertine su iPhone o iPad o scorri il video originale su Mac. Scegli un fotogramma, ritaglialo ed esporta la miniatura in PNG o JPEG. Leggi la guida](https://digit-video.luopeike.com/it/video-cover-image-from-video)
 
-[Crea GIF o MP4 dai fotogrammi selezionati Estrai i fotogrammi, scegli da 2 a 60 immagini e crea un breve video senza audio o una GIF animata su Mac, iPhone o iPad. Leggi la guida →](https://digit-video.luopeike.com/it/video-frames-to-gif-and-mp4)
+[Crea GIF o MP4 dai fotogrammi selezionati Estrai i fotogrammi, scegli da 2 a 60 immagini e crea un breve video senza audio o una GIF animata su Mac, iPhone o iPad. Leggi la guida](https://digit-video.luopeike.com/it/video-frames-to-gif-and-mp4)
 
 [Aiuto Scopri come confrontare due fotogrammi, verificare video con frequenza variabile su Mac, annullare una modifica ed esportare copertine, provini, GIF o MP4 senza audio.](https://digit-video.luopeike.com/it/help)

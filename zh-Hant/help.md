@@ -38,15 +38,15 @@ Mac 提供批次佇列、資料夾匯入、擷取預設、自動 PNG/JPEG 匯出
 
 ## 實用的影片影格工作流程
 
-[在 Mac 上批次擷取影片圖片 加入多個影片或整個資料夾，選好擷取預設，再逐一查看結果或自動匯出 PNG/JPEG 圖片。處理在 Mac 本機完成。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/batch-extract-video-frames-on-mac)
+[在 Mac 上批次擷取影片圖片 加入多個影片或整個資料夾，選好擷取預設，再逐一查看結果或自動匯出 PNG/JPEG 圖片。處理在 Mac 本機完成。 查看指南](https://digit-video.luopeike.com/zh-Hant/batch-extract-video-frames-on-mac)
 
-[從影片製作 PNG 與 PDF 縮圖總覽 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-contact-sheet)
+[從影片製作 PNG 與 PDF 縮圖總覽 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-contact-sheet)
 
-[從影片製作 PNG 或 JPEG 封面 在 iPhone 或 iPad 比對兩張封面候選圖，或在 Mac 上逐格查看原始影片。選定一格後裁切，輸出 PNG 或 JPEG 封面。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-cover-image-from-video)
+[從影片製作 PNG 或 JPEG 封面 在 iPhone 或 iPad 比對兩張封面候選圖，或在 Mac 上逐格查看原始影片。選定一格後裁切，輸出 PNG 或 JPEG 封面。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-cover-image-from-video)
 
-[把影片整理成教學步驟圖片 使用步驟模式擷取教學或螢幕錄影中的關鍵變化，檢視並匯出所選 PNG 圖片，用於筆記、文件或簡報；也可製作附時間戳記的 PDF 縮圖總覽。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-images)
+[把影片整理成教學步驟圖片 使用步驟模式擷取教學或螢幕錄影中的關鍵變化，檢視並匯出所選 PNG 圖片，用於筆記、文件或簡報；也可製作附時間戳記的 PDF 縮圖總覽。 查看指南](https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-images)
 
-[將選取的影片影格製作成 GIF 或短片 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and-mp4)
+[將選取的影片影格製作成 GIF 或短片 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and-mp4)
 
 ## 在 Mac 上按間隔或時間點擷取影片圖片
 
@@ -72,7 +72,7 @@ Mac、iPhone 與 iPad 的選格製作 MP4 / GIF 需要 Dig It 1.4.5 或更新版
 
 每格可停留 0.1、0.25、0.5、1 或 2 秒。MP4 最大邊長可選 720、1280、1920 像素，GIF 可選 320、480、640 像素。保持畫面比例，在統一畫布中顯示，不放大原圖。每次可製作 2–60 格。此功能位於 App 圖形介面，不屬於獨立 CLI 工具。
 
-不會。成品按設定時長依序顯示所選靜態圖，MP4 為無聲影片，GIF 也不含音訊。它不會恢復原影片連續動作、補間或產生 AI 動畫，適合分享關鍵畫面與過程摘要，並非完整動態影片轉換。
+製作的 GIF 或 MP4 會保留原影片動作與聲音嗎？ 不會。成品按設定時長依序顯示所選靜態圖，MP4 為無聲影片，GIF 也不含音訊。它不會恢復原影片連續動作、補間或產生 AI 動畫，適合分享關鍵畫面與過程摘要，並非完整動態影片轉換。
 
 ## 哪個影格最適合當封面？
 

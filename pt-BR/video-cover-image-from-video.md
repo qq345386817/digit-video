@@ -18,7 +18,7 @@ Use Equilibrado, Capa ou Passos conforme precisar.
 
 Equilibrado: conjunto médio e limpo para a maioria dos vídeos. Capa: menos quadros, mais fortes, para miniaturas e capas. Passos: mais pontos de mudança para tutoriais e fluxos de trabalho.
 
-## Suporte
+## Confira o escopo antes de exportar
 
 Feche a comparação e deixe só um quadro selecionado para recortar a capa em PNG ou JPEG. Antes de exportar a folha de contato em PDF, confira a quantidade e o intervalo de tempo. Ela usa a seleção ou, se não houver seleção, todos os resultados restantes (até 120 por PDF).
 
@@ -58,12 +58,12 @@ As imagens selecionadas são exportadas como PNGs separados. Exportar capa recor
 
 ## Guias relacionados
 
-[Extrair quadros de vídeo em lote no Mac Adicione vídeos ou uma pasta, escolha uma predefinição e revise cada resultado ou exporte PNG/JPEG automaticamente. Todo o processamento acontece no Mac. Ler o guia →](https://digit-video.luopeike.com/pt-BR/batch-extract-video-frames-on-mac)
+[Extrair quadros de vídeo em lote no Mac Adicione vídeos ou uma pasta, escolha uma predefinição e revise cada resultado ou exporte PNG/JPEG automaticamente. Todo o processamento acontece no Mac. Ler o guia](https://digit-video.luopeike.com/pt-BR/batch-extract-video-frames-on-mac)
 
-[Criar uma folha de contato de vídeo Organize imagens do vídeo com horários em um resumo PNG ou folha PDF com paginação automática. Compare capas, compartilhe cenas ou reúna etapas de um tutorial sem enviar o vídeo original. Ler o guia →](https://digit-video.luopeike.com/pt-BR/video-contact-sheet)
+[Criar uma folha de contato de vídeo Organize imagens do vídeo com horários em um resumo PNG ou folha PDF com paginação automática. Compare capas, compartilhe cenas ou reúna etapas de um tutorial sem enviar o vídeo original. Ler o guia](https://digit-video.luopeike.com/pt-BR/video-contact-sheet)
 
-[Transforme um vídeo em imagens de etapas Use o modo Etapas para capturar mudanças de um tutorial ou gravação de tela. Revise e exporte PNGs para notas, documentos ou apresentações; use uma folha de contato PDF com horários para ver o conjunto. Ler o guia →](https://digit-video.luopeike.com/pt-BR/turn-video-into-step-images)
+[Transforme um vídeo em imagens de etapas Use o modo Etapas para capturar mudanças de um tutorial ou gravação de tela. Revise e exporte PNGs para notas, documentos ou apresentações; use uma folha de contato PDF com horários para ver o conjunto. Ler o guia](https://digit-video.luopeike.com/pt-BR/turn-video-into-step-images)
 
-[Crie GIF ou MP4 com quadros selecionados do vídeo Extraia os quadros, escolha de 2 a 60 imagens e crie um vídeo curto sem som ou GIF animado no Mac, iPhone ou iPad. Ler o guia →](https://digit-video.luopeike.com/pt-BR/video-frames-to-gif-and-mp4)
+[Crie GIF ou MP4 com quadros selecionados do vídeo Extraia os quadros, escolha de 2 a 60 imagens e crie um vídeo curto sem som ou GIF animado no Mac, iPhone ou iPad. Ler o guia](https://digit-video.luopeike.com/pt-BR/video-frames-to-gif-and-mp4)
 
 [Ajuda Aprenda a comparar quadros, revisar vídeos com taxa de quadros variável no Mac, desfazer uma edição e exportar capas, folhas de contato, GIFs ou MP4 sem som.](https://digit-video.luopeike.com/pt-BR/help)

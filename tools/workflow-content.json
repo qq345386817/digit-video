@@ -32,7 +32,7 @@
       "Import a video, choose an extraction mode and wait for the full result set. Contact sheets are available on Mac, iPhone and iPad.",
       "Select the frames you want in the overview. With nothing selected, Contact Sheet uses all remaining frames; deleting a frame removes it from that result set.",
       "Open Export and choose Contact Sheet. The result-page sheet includes frame numbers and timestamps, helping you find the corresponding moment in the source video.",
-      "Save or share the generated PNG. Export Selected creates separate PNG files instead; choose that option when each still needs further editing."
+      "Choose Export > Contact Sheet for a PNG overview (up to 40 frames), or Export > PDF Contact Sheet for an A4/Letter paginated PDF with timestamps (up to 120 frames)."
     ],
     "contactLimitTitle": "PNG contact sheets: up to 40 frames",
     "contactLimit": "A PNG contact sheet accepts up to 40 frames. For a larger printable overview, use PDF Contact Sheet: up to 120 frames with automatic pagination. The Mac batch workspace can also export PNG sheets and PDFs.",
@@ -40,7 +40,7 @@
     "contactUse": "For a product video, compare cover candidates before exporting one still. For a tutorial, share the overview with a collaborator, then export the chosen step images separately. Save the project explicitly if you want to revisit and edit the same frame set later; exporting a sheet does not save a history record.",
     "platformTitle": "What is different on Mac, iPhone and iPad?",
     "macBody": "Mac adds a batch queue, folder import, extraction presets, automatic PNG/JPEG export and nearby source-frame review. Choose an output folder before enabling automatic export.",
-    "iosBody": "On iPhone and iPad, choose one video from Photos or Files, review the extracted images, export selected PNGs or a contact sheet, and explicitly save results to History.",
+    "iosBody": "Import a local video from Photos or Files, choose Balanced, Cover, or Steps mode, compare two frames side by side, and export selected PNG stills, cropped PNG/JPEG covers, PNG or paginated A4/Letter PDF contact sheets, or silent MP4 and GIF clips.",
     "saveTitle": "Save a frame set you can return to",
     "saveBody": "Use Save to keep the full current result set and available timestamps in local History. Reopen a saved project to review, delete, export and save changes to the same record. The source video is not stored with the history record; older metadata-only records cannot recreate missing images.",
     "faq": [
@@ -356,7 +356,7 @@
       "Importa un vídeo, elige un modo y espera los resultados completos. Las hojas de contacto están disponibles en Mac, iPhone y iPad.",
       "Selecciona las imágenes que quieras incluir. Si no seleccionas ninguna, se usan todas las imágenes restantes; eliminar un fotograma lo quita del conjunto de resultados.",
       "Abre Exportar y elige Hoja de contacto. La hoja de la página de resultados incluye números de fotograma y marcas de tiempo para localizar cada momento en el vídeo original.",
-      "Guarda o comparte el PNG. Exportar seleccionados crea PNG independientes; elige esa opción si necesitas editar cada imagen por separado."
+      "Elige Exportar → Hoja de contacto para una vista general en PNG (hasta 40 fotogramas) o Exportar → Hoja de contacto PDF para un PDF A4/Carta paginado con marcas de tiempo (hasta 120 fotogramas)."
     ],
     "contactLimitTitle": "Hojas PNG: hasta 40 fotogramas",
     "contactLimit": "Una hoja PNG admite hasta 40 fotogramas. Para una vista imprimible más amplia, elige PDF: hasta 120 fotogramas con paginación automática. El espacio de Mac también puede exportar hojas PNG y PDF.",
@@ -364,7 +364,7 @@
     "contactUse": "En un vídeo de producto, compara las portadas antes de exportar una imagen. En un tutorial, comparte la hoja con un colaborador y después exporta los pasos elegidos. Guarda el proyecto explícitamente para volver a editar el mismo conjunto; exportar una hoja no crea un registro en el historial.",
     "platformTitle": "¿Qué cambia entre Mac, iPhone y iPad?",
     "macBody": "Mac añade una cola por lotes, importación de carpetas, ajustes de extracción, exportación automática PNG/JPEG y revisión de fotogramas cercanos del vídeo original. Elige una carpeta de salida antes de exportar automáticamente.",
-    "iosBody": "En iPhone y iPad, selecciona un vídeo de Fotos o Archivos, revisa las imágenes, exporta los PNG seleccionados o una hoja de contacto y guarda los resultados en el historial.",
+    "iosBody": "Importa un vídeo local desde Fotos o Archivos, elige el modo Equilibrado, Portada o Pasos, compara dos fotogramas y exporta imágenes PNG, portadas PNG/JPEG recortadas, hojas de contacto PNG o PDF (A4/Letter) y clips MP4 o GIF.",
     "saveTitle": "Guarda un conjunto que puedas seguir editando",
     "saveBody": "Pulsa Guardar para conservar el conjunto completo de resultados y sus marcas de tiempo disponibles en el historial local. Reabre un proyecto para revisar, eliminar, exportar y guardar cambios en el mismo registro. No se guarda el vídeo original; los registros antiguos que solo contienen metadatos no pueden reconstruir imágenes ausentes.",
     "faq": [
@@ -464,7 +464,7 @@
       "Impor video, pilih mode ekstraksi, dan tunggu seluruh hasil. Lembar kontak tersedia di Mac, iPhone, dan iPad.",
       "Pilih frame untuk ikhtisar. Jika tidak ada yang dipilih, semua frame yang tersisa akan digunakan; menghapus frame menghilangkannya dari kumpulan hasil.",
       "Buka Ekspor dan pilih Lembar Kontak. Lembar dari halaman hasil menyertakan nomor frame dan stempel waktu agar momen yang sama mudah ditemukan di video sumber.",
-      "Simpan atau bagikan PNG yang dibuat. Ekspor Terpilih menghasilkan file PNG terpisah; gunakan pilihan itu jika setiap gambar perlu diedit sendiri."
+      "Pilih Ekspor → Lembar Kontak untuk ringkasan PNG (hingga 40 frame), atau Ekspor → Contact Sheet PDF untuk PDF A4/Letter berhalaman dengan stempel waktu (hingga 120 frame)."
     ],
     "contactLimitTitle": "Contact sheet PNG: maksimal 40 frame",
     "contactLimit": "Contact sheet PNG menerima hingga 40 frame. Untuk tampilan cetak lebih besar, pilih PDF: hingga 120 frame dengan halaman otomatis. Ruang kerja Mac juga dapat mengekspor contact sheet PNG dan PDF.",
@@ -472,7 +472,7 @@
     "contactUse": "Untuk video produk, bandingkan kandidat sampul sebelum mengekspor satu gambar. Untuk tutorial, bagikan ikhtisar kepada rekan lalu ekspor langkah yang dipilih secara terpisah. Simpan proyek secara eksplisit untuk meninjau dan mengeditnya lagi; mengekspor lembar tidak menyimpan catatan riwayat.",
     "platformTitle": "Apa perbedaan Mac, iPhone, dan iPad?",
     "macBody": "Mac menambahkan antrean batch, impor folder, preset ekstraksi, ekspor otomatis PNG/JPEG, dan tinjauan frame sumber terdekat. Pilih folder keluaran sebelum mengaktifkan ekspor otomatis.",
-    "iosBody": "Di iPhone dan iPad, pilih satu video dari Foto atau File, tinjau gambar, ekspor PNG terpilih atau lembar kontak, dan simpan hasil ke Riwayat secara eksplisit.",
+    "iosBody": "Impor video lokal dari Foto atau File, pilih mode Seimbang, Sampul, atau Langkah, bandingkan dua bingkai, lalu ekspor PNG, sampul PNG/JPEG terpotong, lembar kontak PNG atau PDF A4/Letter, maupun klip MP4 dan GIF.",
     "saveTitle": "Simpan kumpulan frame untuk diedit kembali",
     "saveBody": "Gunakan Simpan untuk menyimpan seluruh kumpulan hasil saat ini beserta penanda waktu yang tersedia di Riwayat lokal. Buka kembali proyek untuk meninjau, menghapus, mengekspor, dan menyimpan perubahan pada catatan yang sama. Video sumber tidak disimpan; catatan lama yang hanya berisi metadata tidak dapat membuat ulang gambar yang hilang.",
     "faq": [
@@ -572,7 +572,7 @@
       "Importa un video, scegli una modalità e attendi il risultato completo. I provini a contatto sono disponibili su Mac, iPhone e iPad.",
       "Seleziona le immagini da includere. Se non selezioni nulla, vengono usati tutti i fotogrammi rimasti; eliminare un fotogramma lo rimuove dai risultati.",
       "Apri Esporta e scegli Provino a contatto. Il provino della pagina dei risultati include numeri dei fotogrammi e timestamp per ritrovare i momenti nel video originale.",
-      "Salva o condividi il PNG. Esporta selezionati crea PNG separati: scegli questa opzione quando ogni immagine richiede ulteriori modifiche."
+      "Scegli Esporta → Provino a contatto per una panoramica PNG (fino a 40 fotogrammi) o Esporta → Provino PDF per un PDF A4/Letter impaginato con codici temporali (fino a 120 fotogrammi)."
     ],
     "contactLimitTitle": "Provini PNG: fino a 40 fotogrammi",
     "contactLimit": "Un provino PNG accetta fino a 40 fotogrammi. Per una panoramica stampabile più ampia scegli PDF: fino a 120 fotogrammi con paginazione automatica. Lo spazio Mac può anche esportare provini PNG e PDF.",
@@ -580,7 +580,7 @@
     "contactUse": "Per un video prodotto, confronta le copertine prima di esportare un'immagine. Per un tutorial, condividi il provino con un collaboratore e poi esporta i passaggi scelti. Salva esplicitamente il progetto per rivedere e modificare lo stesso insieme; esportare un provino non crea una voce nella cronologia.",
     "platformTitle": "Cosa cambia tra Mac, iPhone e iPad?",
     "macBody": "Mac aggiunge una coda batch, importazione di cartelle, preset, esportazione automatica PNG/JPEG e revisione dei fotogrammi sorgente vicini. Scegli una cartella di destinazione prima di attivare l'esportazione automatica.",
-    "iosBody": "Su iPhone e iPad, scegli un video da Foto o File, rivedi le immagini, esporta PNG selezionati o un provino a contatto e salva esplicitamente i risultati nella cronologia.",
+    "iosBody": "Importa un video locale da Foto o File, scegli la modalità Bilanciata, Copertina o Passaggi, confronta due fotogrammi ed esporta PNG, copertine PNG/JPEG ritagliate, provini PNG o PDF A4/Letter e clip MP4 o GIF.",
     "saveTitle": "Salva un insieme di fotogrammi da modificare ancora",
     "saveBody": "Usa Salva per conservare tutti i risultati attuali e i tempi disponibili nella cronologia locale. Riapri un progetto per rivedere, eliminare, esportare e salvare modifiche nella stessa voce. Il video originale non viene salvato; le vecchie voci con soli metadati non possono ricreare immagini mancanti.",
     "faq": [
@@ -680,7 +680,7 @@
       "استورد فيديو واختر وضع الاستخراج وانتظر النتائج الكاملة. تتوفر أوراق الصور على Mac وiPhone وiPad.",
       "حدد الإطارات التي تريد تضمينها. إذا لم تحدد أي إطار، تُستخدم جميع الإطارات المتبقية؛ حذف إطار يزيله من مجموعة النتائج.",
       "افتح قائمة التصدير واختر ورقة الصور. تتضمن الورقة من صفحة النتائج أرقام الإطارات والطوابع الزمنية لتسهيل العثور على اللحظة المقابلة في المصدر.",
-      "احفظ صورة PNG أو شاركها. ينشئ تصدير المحدد ملفات PNG منفصلة؛ استخدمه عندما تحتاج إلى تعديل كل صورة على حدة."
+      "اختر تصدير ← ورقة معاينة لصورة PNG شاملة (حتى 40 إطارًا)، أو تصدير ← ورقة معاينة PDF لملف PDF متعدد الصفحات بحجم A4 أو Letter مع الطوابع الزمنية (حتى 120 إطارًا)."
     ],
     "contactLimitTitle": "أوراق PNG: حتى 40 إطارًا",
     "contactLimit": "تقبل ورقة PNG حتى 40 إطارًا. لعرض أكبر للطباعة اختر PDF: حتى 120 إطارًا مع تقسيم تلقائي للصفحات. يمكن لمساحة Mac أيضًا تصدير أوراق PNG وPDF.",
@@ -688,7 +688,7 @@
     "contactUse": "لفيديو منتج، قارن صور الغلاف قبل تصدير صورة واحدة. ولشرح، شارك الورقة مع متعاون ثم صدّر صور الخطوات المختارة منفصلة. احفظ المشروع صراحةً للعودة إلى مجموعة الإطارات وتعديلها لاحقًا؛ تصدير الورقة لا ينشئ سجلًا في المحفوظات.",
     "platformTitle": "ما الفرق بين Mac وiPhone وiPad؟",
     "macBody": "يضيف Mac طابور دفعات واستيراد المجلدات وإعدادات استخراج وتصدير PNG/JPEG تلقائيًا ومراجعة إطارات المصدر القريبة. اختر مجلد إخراج قبل تفعيل التصدير التلقائي.",
-    "iosBody": "على iPhone وiPad، اختر فيديو واحدًا من الصور أو الملفات وراجع الصور وصدّر PNG المحددة أو ورقة صور، ثم احفظ النتائج صراحةً في المحفوظات.",
+    "iosBody": "استورد فيديو محليًا من الصور أو الملفات، واختر وضع متوازن أو غلاف أو خطوات، وقارن إطارين جنبًا إلى جنب، ثم صدّر صور PNG أو أغلفة PNG/JPEG مقصوصة أو أوراق معاينة PNG أو PDF (A4/Letter) أو مقاطع MP4 وGIF.",
     "saveTitle": "احفظ مجموعة إطارات يمكنك تعديلها لاحقًا",
     "saveBody": "استخدم زر الحفظ للاحتفاظ بمجموعة النتائج الحالية كاملةً والطوابع الزمنية المتاحة في المحفوظات المحلية. أعد فتح المشروع للمراجعة والحذف والتصدير وحفظ التعديلات في السجل نفسه. لا يُحفظ الفيديو المصدر، ولا تستطيع السجلات القديمة التي تحتوي بيانات فقط إعادة إنشاء الصور المفقودة.",
     "faq": [
@@ -788,7 +788,7 @@
       "動画を読み込み、抽出モードを選び、すべての結果を待ちます。コンタクトシートはMac、iPhone、iPadで利用できます。",
       "まとめたいフレームを選択します。未選択なら残っている全画像が対象です。フレームを削除すると現在の結果セットから除かれます。",
       "書き出しメニューからコンタクトシートを選びます。結果画面のシートにはフレーム番号と時刻が付き、元動画の同じ瞬間を探せます。",
-      "生成したPNGを保存または共有します。選択画像の書き出しは個別のPNGを作るため、画像を別々に編集したい場合はこちらを使います。"
+      "「書き出す → コンタクトシート」で PNG 一覧（最大 40 枚）を、「書き出す → PDF コンタクトシート」でタイムスタンプ付きの A4/レター自動改ページ PDF（最大 120 枚）を作成します。"
     ],
     "contactLimitTitle": "PNG シート：最大 40 フレーム",
     "contactLimit": "PNG シートは最大 40 フレームです。より多くの画像を印刷する場合は、最大 120 フレームを自動ページ分けする PDF コンタクトシートを使ってください。Mac のバッチ処理でも PNG シートと PDF を出力できます。",
@@ -796,7 +796,7 @@
     "contactUse": "商品動画ではカバー候補を比較してから1枚を出力します。チュートリアルでは共同作業者にシートを送り、選んだ手順画像を個別に出力します。後から同じセットを確認・編集するにはプロジェクトを明示的に保存してください。シートの出力だけでは履歴に保存されません。",
     "platformTitle": "MacとiPhone・iPadの違いは？",
     "macBody": "Macには一括キュー、フォルダ読み込み、抽出プリセット、自動PNG/JPEG出力、近くの元動画フレームの確認があります。自動出力を有効にする前に出力先を選択してください。",
-    "iosBody": "iPhone・iPadでは写真やファイルから動画を1本選び、結果を確認して選択PNGやコンタクトシートを出力し、必要な結果を履歴に保存します。",
+    "iosBody": "写真やファイルからローカル動画を読み込み、バランス・カバー・手順モードから選択。2枚を比較し、PNG静止画、PNG/JPEGカバー、PNGまたはA4/レターのPDFコンタクトシート、GIF・無音MP4を書き出せます。",
     "saveTitle": "後から編集できるフレームセットを保存",
     "saveBody": "保存ボタンで現在の結果全体と利用可能な時刻をローカル履歴に保持します。再度開いて確認、削除、出力し、同じ記録に変更を保存できます。元動画は履歴に保存されません。メタデータのみの古い記録から失われた画像は再作成できません。",
     "faq": [
@@ -825,8 +825,8 @@
         "含まれません。digit CLIは独立したMacツールで、現在は公開ダウンロードがありません。例を使う前にサポートへ入手方法を確認してください。MCP連携は提供していません。"
       ],
       [
-        "Why does it ask for Photos access?",
-        "Dig It uses Photos access only so you can choose source media and save exported results when you ask it to."
+        "写真へのアクセス許可を求めるのはなぜですか？",
+        "Dig It が写真ライブラリへアクセスするのは、元のメディアを選ぶときと、書き出した結果を保存すると指定したときだけです。"
       ]
     ],
     "cliTitle": "任意のMacコマンドラインツール",
@@ -896,7 +896,7 @@
       "동영상을 가져오고 모드를 선택한 뒤 전체 결과를 기다리세요. 콘택트 시트는 Mac, iPhone과 iPad에서 사용할 수 있습니다.",
       "포함할 프레임을 선택하세요. 선택하지 않으면 남아 있는 모든 이미지가 포함되며 프레임을 삭제하면 현재 결과에서 제외됩니다.",
       "내보내기 메뉴에서 콘택트 시트를 선택하세요. 결과 페이지의 시트에는 프레임 번호와 타임스탬프가 있어 원본의 해당 순간을 찾기 쉽습니다.",
-      "만들어진 PNG를 저장하거나 공유하세요. 선택 항목 내보내기는 개별 PNG 파일을 만드므로 각각 편집해야 할 때 사용하세요."
+      "내보내기 → 콘택트 시트로 PNG 요약본(최대 40장)을, 내보내기 → PDF 콘택트 시트로 타임스탬프가 포함된 A4/Letter 자동 페이지 분할 PDF(최대 120장)를 저장하세요."
     ],
     "contactLimitTitle": "PNG 시트: 최대 40개 프레임",
     "contactLimit": "PNG 시트는 최대 40개 프레임입니다. 더 큰 인쇄용 개요는 최대 120개를 자동 분할하는 PDF 콘택트 시트를 사용하세요. Mac 일괄 작업 공간에서도 PNG 시트와 PDF를 내보낼 수 있습니다.",
@@ -904,7 +904,7 @@
     "contactUse": "상품 동영상은 표지 후보를 비교한 뒤 한 장을 내보내세요. 튜토리얼은 협업자에게 시트를 공유한 뒤 필요한 단계 이미지를 개별로 내보내세요. 나중에 같은 결과를 다시 검토하고 편집하려면 프로젝트를 직접 저장해야 합니다. 시트 내보내기만으로는 기록이 저장되지 않습니다.",
     "platformTitle": "Mac과 iPhone·iPad의 차이는 무엇인가요?",
     "macBody": "Mac에는 일괄 큐, 폴더 가져오기, 추출 프리셋, PNG/JPEG 자동 내보내기와 주변 원본 프레임 검토가 추가됩니다. 자동 내보내기 전에 출력 폴더를 선택하세요.",
-    "iosBody": "iPhone·iPad에서는 사진이나 파일에서 하나의 동영상을 선택하고 이미지를 검토한 뒤 PNG 또는 콘택트 시트를 내보내고 결과를 기록에 직접 저장하세요.",
+    "iosBody": "사진이나 파일에서 로컬 영상을 불러와 균형·커버·단계 모드를 선택하고, 두 프레임을 비교한 뒤 PNG 정지 이미지, 잘라낸 PNG/JPEG 커버, PNG 또는 A4/Letter PDF 콘택트 시트, GIF·무음 MP4를 내보낼 수 있습니다.",
     "saveTitle": "다시 편집할 수 있는 프레임 모음 저장",
     "saveBody": "저장 버튼으로 현재 전체 결과와 사용 가능한 시간 정보를 로컬 기록에 보관합니다. 프로젝트를 다시 열어 검토, 삭제, 내보내기를 하고 같은 기록에 변경 사항을 저장할 수 있습니다. 원본 동영상은 저장하지 않으며 메타데이터만 있는 오래된 기록은 사라진 이미지를 다시 만들 수 없습니다.",
     "faq": [
@@ -933,8 +933,8 @@
         "아니요. digit CLI는 별도 Mac 도구이며 현재 공개 다운로드가 없습니다. 명령 예제를 쓰기 전에 지원팀에 이용 방법을 문의하세요. MCP 통합은 제공되지 않습니다."
       ],
       [
-        "Why does it ask for Photos access?",
-        "Dig It uses Photos access only so you can choose source media and save exported results when you ask it to."
+        "사진 접근 권한을 요청하는 이유는 무엇인가요?",
+        "Dig It은 원본 미디어를 선택하거나 내보낸 결과를 저장하도록 요청할 때만 사진 접근 권한을 사용합니다."
       ]
     ],
     "cliTitle": "선택적 Mac 명령줄 도구",
@@ -1004,7 +1004,7 @@
       "Importiere ein Video, wähle einen Modus und warte auf das vollständige Ergebnis. Kontaktbögen stehen auf Mac, iPhone und iPad zur Verfügung.",
       "Wähle die Bilder für die Übersicht. Ohne Auswahl werden alle verbleibenden Frames verwendet; ein gelöschtes Bild verschwindet aus diesem Ergebnis.",
       "Öffne Exportieren und wähle Kontaktbogen. Der Kontaktbogen der Ergebnisseite enthält Bildnummern und Zeitstempel zum Wiederfinden im Quellvideo.",
-      "Speichere oder teile die PNG. Auswahl exportieren erstellt einzelne PNG-Dateien; nutze dies, wenn jedes Bild weiter bearbeitet werden soll."
+      "Wähle Exportieren → Kontaktbogen für eine PNG-Übersicht (bis zu 40 Bilder) oder Exportieren → PDF-Kontaktbogen für ein mehrseitiges A4/US-Letter-PDF mit Zeitstempeln (bis zu 120 Bilder)."
     ],
     "contactLimitTitle": "PNG-Kontaktbögen: bis zu 40 Frames",
     "contactLimit": "Ein PNG-Kontaktbogen umfasst bis zu 40 Frames. Für größere druckbare Übersichten bietet PDF bis zu 120 Frames mit automatischer Seitenaufteilung. Der Mac-Arbeitsbereich kann auch PNG-Kontaktbögen und PDFs exportieren.",
@@ -1012,7 +1012,7 @@
     "contactUse": "Vergleiche bei Produktvideos die Titelbild-Kandidaten vor dem Export eines Bildes. Teile bei Tutorials die Übersicht mit anderen und exportiere gewählte Schritte einzeln. Speichere das Projekt ausdrücklich, um dieselben Ergebnisse später zu bearbeiten; der Kontaktbogenexport speichert keinen Verlaufseintrag.",
     "platformTitle": "Was unterscheidet Mac, iPhone und iPad?",
     "macBody": "Mac ergänzt Stapelaufträge, Ordnerimport, Extraktionsvorlagen, automatischen PNG/JPEG-Export und Prüfung benachbarter Quellframes. Wähle vor dem automatischen Export einen Ausgabeordner.",
-    "iosBody": "Wähle auf iPhone und iPad ein Video aus Fotos oder Dateien, prüfe Bilder, exportiere ausgewählte PNGs oder einen Kontaktbogen und speichere Ergebnisse ausdrücklich im Verlauf.",
+    "iosBody": "Importiere ein lokales Video aus Fotos oder Dateien, wähle Ausgewogen, Titelbild oder Schritte, vergleiche zwei Bilder und exportiere PNG-Einzelbilder, zugeschnittene PNG/JPEG-Cover, PNG- oder A4/US-Letter-PDF-Kontaktbögen sowie MP4- oder GIF-Clips.",
     "saveTitle": "Ein Bildset zum späteren Bearbeiten speichern",
     "saveBody": "Verwende Speichern, um das vollständige aktuelle Ergebnis und verfügbare Zeitstempel im lokalen Verlauf zu behalten. Öffne ein Projekt erneut, um Bilder zu prüfen, zu löschen, zu exportieren und Änderungen im selben Eintrag zu speichern. Das Quellvideo wird nicht gespeichert; alte reine Metadateneinträge können fehlende Bilder nicht wiederherstellen.",
     "faq": [
@@ -1041,8 +1041,8 @@
         "Nein. digit ist ein eigenständiges Mac-Werkzeug ohne derzeitigen öffentlichen Download. Frage den Support nach Zugang, bevor du die Beispiele nutzt. MCP-Integration wird nicht angeboten."
       ],
       [
-        "Why does it ask for Photos access?",
-        "Dig It uses Photos access only so you can choose source media and save exported results when you ask it to."
+        "Warum fragt die App nach Zugriff auf Fotos?",
+        "Dig It nutzt den Fotozugriff nur, damit du Quellmedien auswählen und exportierte Ergebnisse auf Wunsch sichern kannst."
       ]
     ],
     "cliTitle": "Optionale Mac-Kommandozeilenwerkzeuge",
@@ -1112,7 +1112,7 @@
       "Importez une vidéo, choisissez un mode et attendez les résultats complets. Les planches-contact sont disponibles sur Mac, iPhone et iPad.",
       "Sélectionnez les images à inclure. Sans sélection, toutes les images restantes sont utilisées ; supprimer une image la retire de l'ensemble des résultats.",
       "Ouvrez Exporter et choisissez Planche-contact. La planche de la page des résultats comprend numéros d'images et horodatages pour retrouver les moments dans la source.",
-      "Enregistrez ou partagez le PNG. Exporter la sélection crée des PNG séparés : choisissez cette option pour modifier chaque image indépendamment."
+      "Choisissez Exporter → Planche contact pour un aperçu PNG (jusqu’à 40 images), ou Exporter → Planche contact PDF pour un PDF A4/Lettre US paginé avec horodatages (jusqu’à 120 images)."
     ],
     "contactLimitTitle": "Planches PNG : jusqu’à 40 images",
     "contactLimit": "Une planche PNG accepte jusqu’à 40 images. Pour une vue imprimable plus grande, choisissez PDF : jusqu’à 120 images avec pagination automatique. L’espace Mac peut aussi exporter des planches PNG et des PDF.",
@@ -1120,7 +1120,7 @@
     "contactUse": "Pour une vidéo produit, comparez les couvertures avant d'exporter une image. Pour un tutoriel, partagez la planche avec un collaborateur puis exportez les étapes choisies séparément. Enregistrez explicitement le projet pour revenir au même ensemble et le modifier ; exporter une planche ne crée pas d'entrée dans l'historique.",
     "platformTitle": "Quelles différences entre Mac, iPhone et iPad ?",
     "macBody": "Mac ajoute une file de lots, l'import de dossiers, des préréglages, l'export automatique PNG/JPEG et la révision des images sources voisines. Choisissez un dossier de sortie avant d'activer l'export automatique.",
-    "iosBody": "Sur iPhone et iPad, choisissez une vidéo dans Photos ou Fichiers, examinez les images, exportez les PNG sélectionnés ou une planche-contact et enregistrez les résultats dans l'historique.",
+    "iosBody": "Importez une vidéo locale depuis Photos ou Fichiers, choisissez Équilibré, Couverture ou Étapes, comparez deux images et exportez des PNG, des couvertures PNG/JPEG recadrées, des planches contact PNG ou PDF A4/Lettre US, ainsi que des clips MP4 ou GIF.",
     "saveTitle": "Enregistrez un ensemble d'images à rééditer",
     "saveBody": "Utilisez Enregistrer pour conserver tous les résultats actuels et les horodatages disponibles dans l'historique local. Rouvrez un projet pour examiner, supprimer, exporter et enregistrer les changements dans la même entrée. La vidéo source n'est pas conservée ; les anciennes entrées contenant uniquement des métadonnées ne peuvent pas recréer les images manquantes.",
     "faq": [
@@ -1149,8 +1149,8 @@
         "Non. digit est un outil Mac séparé sans téléchargement public actuellement. Contactez l'assistance avant d'utiliser les exemples. L'intégration MCP n'est pas proposée."
       ],
       [
-        "Why does it ask for Photos access?",
-        "Dig It uses Photos access only so you can choose source media and save exported results when you ask it to."
+        "Pourquoi l’app demande-t-elle l’accès à Photos ?",
+        "Dig It utilise l’accès à Photos uniquement pour choisir vos médias sources et enregistrer les résultats exportés à votre demande."
       ]
     ],
     "cliTitle": "Outils de ligne de commande facultatifs pour Mac",
@@ -1220,7 +1220,7 @@
       "Importe um vídeo, escolha um modo e aguarde o resultado completo. Folhas de contato estão disponíveis no Mac, iPhone e iPad.",
       "Selecione os quadros que deseja incluir. Sem seleção, todos os quadros restantes são usados; excluir um quadro o remove do conjunto de resultados.",
       "Abra Exportar e escolha Folha de contato. A folha da página de resultados inclui números e tempos para localizar o mesmo momento no vídeo original.",
-      "Salve ou compartilhe o PNG. Exportar selecionados cria arquivos PNG separados; escolha essa opção quando precisar editar cada imagem individualmente."
+      "Escolha Exportar → Folha de contato para um resumo em PNG (até 40 quadros), ou Exportar → Folha de contato PDF para um PDF A4/Carta paginado com marcações de tempo (até 120 quadros)."
     ],
     "contactLimitTitle": "Folhas PNG: até 40 quadros",
     "contactLimit": "Uma folha PNG aceita até 40 quadros. Para uma visão maior para impressão, escolha PDF: até 120 quadros com paginação automática. O espaço do Mac também exporta folhas PNG e PDF.",
@@ -1228,7 +1228,7 @@
     "contactUse": "Em um vídeo de produto, compare as capas antes de exportar uma imagem. Em um tutorial, compartilhe a folha com um colaborador e depois exporte as etapas escolhidas separadamente. Salve o projeto explicitamente para rever e editar o mesmo conjunto; exportar uma folha não cria um registro no histórico.",
     "platformTitle": "O que muda entre Mac, iPhone e iPad?",
     "macBody": "O Mac acrescenta fila em lote, importação de pastas, predefinições, exportação automática PNG/JPEG e revisão de quadros próximos da fonte. Escolha uma pasta de saída antes de ativar a exportação automática.",
-    "iosBody": "No iPhone e iPad, escolha um vídeo em Fotos ou Arquivos, revise as imagens, exporte PNGs selecionados ou uma folha de contato e salve os resultados no Histórico.",
+    "iosBody": "Importe um vídeo local de Fotos ou Arquivos, escolha Equilibrado, Capa ou Etapas, compare dois quadros e exporte PNGs, capas PNG/JPEG recortadas, folhas de contato em PNG ou PDF A4/Carta, além de clipes MP4 e GIF.",
     "saveTitle": "Salve um conjunto de quadros para editar novamente",
     "saveBody": "Use Salvar para manter o conjunto completo de resultados atuais e os horários disponíveis no Histórico local. Reabra um projeto para revisar, excluir, exportar e salvar alterações no mesmo registro. O vídeo original não é armazenado; registros antigos apenas com metadados não podem recriar imagens ausentes.",
     "faq": [
@@ -1257,8 +1257,8 @@
         "Não. digit é uma ferramenta separada para Mac e ainda não tem download público. Consulte o suporte antes de usar os exemplos. A integração MCP não está disponível."
       ],
       [
-        "Why does it ask for Photos access?",
-        "Dig It uses Photos access only so you can choose source media and save exported results when you ask it to."
+        "Por que o app solicita acesso às Fotos?",
+        "O Dig It usa o acesso às Fotos apenas para escolher mídias de origem e salvar resultados exportados quando você pedir."
       ]
     ],
     "cliTitle": "Ferramentas opcionais de linha de comando para Mac",

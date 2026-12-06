@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-contact-sheet
 
 [المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 
-آخر تحديث: 2026-11-30
+آخر تحديث: 2026-12-06
 
 ## البدء
 
@@ -20,7 +20,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-contact-sheet
 
 3. افتح قائمة التصدير واختر ورقة الصور. تتضمن الورقة من صفحة النتائج أرقام الإطارات والطوابع الزمنية لتسهيل العثور على اللحظة المقابلة في المصدر.
 
-4. احفظ صورة PNG أو شاركها. ينشئ تصدير المحدد ملفات PNG منفصلة؛ استخدمه عندما تحتاج إلى تعديل كل صورة على حدة.
+4. اختر تصدير ← ورقة معاينة لصورة PNG شاملة (حتى 40 إطارًا)، أو تصدير ← ورقة معاينة PDF لملف PDF متعدد الصفحات بحجم A4 أو Letter مع الطوابع الزمنية (حتى 120 إطارًا).
 
 ## أوراق PNG: حتى 40 إطارًا
 
@@ -52,7 +52,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-contact-sheet
 
 ### iPhone / iPad
 
-على iPhone وiPad، اختر فيديو واحدًا من الصور أو الملفات وراجع الصور وصدّر PNG المحددة أو ورقة صور، ثم احفظ النتائج صراحةً في المحفوظات.
+استورد فيديو محليًا من الصور أو الملفات، واختر وضع متوازن أو غلاف أو خطوات، وقارن إطارين جنبًا إلى جنب، ثم صدّر صور PNG أو أغلفة PNG/JPEG مقصوصة أو أوراق معاينة PNG أو PDF (A4/Letter) أو مقاطع MP4 وGIF.
 
 ## احفظ مجموعة إطارات يمكنك تعديلها لاحقًا
 
@@ -60,13 +60,13 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-contact-sheet
 
 ## أدلة ذات صلة
 
-[استخراج إطارات الفيديو على Mac على دفعات أضف ملفات فيديو أو مجلدًا، واختر إعداد استخراج مسبقًا، ثم راجع النتائج أو صدّر صور PNG/JPEG تلقائيًا. تتم المعالجة على جهاز Mac محليًا. اقرأ الدليل →](https://digit-video.luopeike.com/ar-SA/batch-extract-video-frames-on-mac)
+[استخراج إطارات الفيديو على Mac على دفعات أضف ملفات فيديو أو مجلدًا، واختر إعداد استخراج مسبقًا، ثم راجع النتائج أو صدّر صور PNG/JPEG تلقائيًا. تتم المعالجة على جهاز Mac محليًا. اقرأ الدليل](https://digit-video.luopeike.com/ar-SA/batch-extract-video-frames-on-mac)
 
-[أنشئ غلاف PNG أو JPEG من الفيديو قارن صورتين للغلاف على iPhone أو iPad أو تصفّح الفيديو الأصلي على Mac. اختر إطارًا واحدًا واقتصّه ثم صدّر الغلاف بصيغة PNG أو JPEG. اقرأ الدليل →](https://digit-video.luopeike.com/ar-SA/video-cover-image-from-video)
+[أنشئ غلاف PNG أو JPEG من الفيديو قارن صورتين للغلاف على iPhone أو iPad أو تصفّح الفيديو الأصلي على Mac. اختر إطارًا واحدًا واقتصّه ثم صدّر الغلاف بصيغة PNG أو JPEG. اقرأ الدليل](https://digit-video.luopeike.com/ar-SA/video-cover-image-from-video)
 
-[حوّل الفيديو إلى صور لخطوات الشرح استخدم وضع الخطوات لالتقاط التغييرات من شرح أو تسجيل شاشة. راجع الصور وصدّر ما تختاره بصيغة PNG للملاحظات أو المستندات أو العروض، أو أنشئ ورقة PDF بطوابع زمنية لعرض شامل. اقرأ الدليل →](https://digit-video.luopeike.com/ar-SA/turn-video-into-step-images)
+[حوّل الفيديو إلى صور لخطوات الشرح استخدم وضع الخطوات لالتقاط التغييرات من شرح أو تسجيل شاشة. راجع الصور وصدّر ما تختاره بصيغة PNG للملاحظات أو المستندات أو العروض، أو أنشئ ورقة PDF بطوابع زمنية لعرض شامل. اقرأ الدليل](https://digit-video.luopeike.com/ar-SA/turn-video-into-step-images)
 
-[أنشئ GIF أو MP4 من إطارات الفيديو المحددة استخرج الإطارات واختر من 2 إلى 60 صورة ثابتة، ثم أنشئ فيديو قصيرًا صامتًا أو GIF متحركًا على Mac أو iPhone أو iPad. اقرأ الدليل →](https://digit-video.luopeike.com/ar-SA/video-frames-to-gif-and-mp4)
+[أنشئ GIF أو MP4 من إطارات الفيديو المحددة استخرج الإطارات واختر من 2 إلى 60 صورة ثابتة، ثم أنشئ فيديو قصيرًا صامتًا أو GIF متحركًا على Mac أو iPhone أو iPad. اقرأ الدليل](https://digit-video.luopeike.com/ar-SA/video-frames-to-gif-and-mp4)
 
 [المساعدة تعرّف على كيفية مقارنة إطارين ومراجعة الفيديو ذي معدل الإطارات المتغيّر على Mac والتراجع عن تعديل وتصدير الأغلفة وأوراق المعاينة وملفات GIF أو MP4 الصامتة.](https://digit-video.luopeike.com/ar-SA/help)
 

@@ -16,7 +16,7 @@ Mac adds a batch queue, folder import, extraction presets, automatic PNG/JPEG ex
 
 ### iPhone / iPad
 
-On iPhone and iPad, choose one video from Photos or Files, review the extracted images, export selected PNGs or a contact sheet, and explicitly save results to History.
+Import a local video from Photos or Files, choose Balanced, Cover, or Steps mode, compare two frames side by side, and export selected PNG stills, cropped PNG/JPEG covers, PNG or paginated A4/Letter PDF contact sheets, or silent MP4 and GIF clips.
 
 ## Getting started
 
@@ -38,15 +38,15 @@ On iPhone and iPad, choose one video from Photos or Files, review the extracted 
 
 ## Practical video-frame workflows
 
-[Batch extract video frames on Mac Queue video files or a folder, choose a reusable extraction preset, and review each result or export PNG/JPEG images automatically. Processing stays on your Mac. Read the guide →](https://digit-video.luopeike.com/batch-extract-video-frames-on-mac)
+[Batch extract video frames on Mac Queue video files or a folder, choose a reusable extraction preset, and review each result or export PNG/JPEG images automatically. Processing stays on your Mac. Read the guide](https://digit-video.luopeike.com/batch-extract-video-frames-on-mac)
 
-[Create a video contact sheet Arrange video stills with timestamps in a PNG overview or an automatically paginated PDF contact sheet. Compare cover candidates, share a scene summary or collect tutorial steps without sending the original video. Read the guide →](https://digit-video.luopeike.com/video-contact-sheet)
+[Create a video contact sheet Arrange video stills with timestamps in a PNG overview or an automatically paginated PDF contact sheet. Compare cover candidates, share a scene summary or collect tutorial steps without sending the original video. Read the guide](https://digit-video.luopeike.com/video-contact-sheet)
 
-[Create a PNG or JPEG cover from video Compare cover candidates on iPhone or iPad, or step through the original video on Mac. Choose one still, crop it and export a PNG or JPEG thumbnail. Read the guide →](https://digit-video.luopeike.com/video-cover-image-from-video)
+[Create a PNG or JPEG cover from video Compare cover candidates on iPhone or iPad, or step through the original video on Mac. Choose one still, crop it and export a PNG or JPEG thumbnail. Read the guide](https://digit-video.luopeike.com/video-cover-image-from-video)
 
-[Turn a video into tutorial step images Use Steps mode to collect useful changes from a tutorial or screen recording. Review and export selected PNG images for your notes, documentation or presentations; use a PDF contact sheet for a timestamped overview. Read the guide →](https://digit-video.luopeike.com/turn-video-into-step-images)
+[Turn a video into tutorial step images Use Steps mode to collect useful changes from a tutorial or screen recording. Review and export selected PNG images for your notes, documentation or presentations; use a PDF contact sheet for a timestamped overview. Read the guide](https://digit-video.luopeike.com/turn-video-into-step-images)
 
-[Make a GIF or MP4 from selected video frames Extract frames, choose 2–60 useful stills, then turn them into a silent short video or animated GIF on Mac, iPhone or iPad. Read the guide →](https://digit-video.luopeike.com/video-frames-to-gif-and-mp4)
+[Make a GIF or MP4 from selected video frames Extract frames, choose 2–60 useful stills, then turn them into a silent short video or animated GIF on Mac, iPhone or iPad. Read the guide](https://digit-video.luopeike.com/video-frames-to-gif-and-mp4)
 
 ## Sample video frames by interval or timestamp on Mac
 
@@ -72,7 +72,7 @@ Selected-frame MP4 and GIF export requires Dig It 1.4.5 or later on Mac, iPhone 
 
 Choose 0.1, 0.25, 0.5, 1 or 2 seconds per frame. MP4 maximum-edge options are 720, 1280 and 1920 pixels; GIF options are 320, 480 and 640. The export preserves aspect ratio, fits stills on a consistent canvas and never upscales them. Use 2–60 frames per export. This workflow is in the graphical app, not the separate CLI.
 
-No. It displays the selected still images for the chosen duration. MP4 is silent; GIF has no audio. Dig It does not restore the source video's continuous movement, interpolate frames or generate AI motion. Use the result to share key moments or a process, not as a full-motion video conversion.
+Does the GIF or MP4 keep the original motion and audio? No. It displays the selected still images for the chosen duration. MP4 is silent; GIF has no audio. Dig It does not restore the source video's continuous movement, interpolate frames or generate AI motion. Use the result to share key moments or a process, not as a full-motion video conversion.
 
 ## Which frame makes the better cover?
 

@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/video-frames-to-gif-and
 
 [帮助](https://digit-video.luopeike.com/zh-Hans/help)
 
-更新日期: 2026-11-30
+更新日期: 2026-12-06
 
 Mac、iPhone 与 iPad 上的选帧合成 MP4 / GIF 需要 Dig It 1.4.5 或更新版本。为此功能下载前，请先确认 App Store 中可下载的版本。
 
@@ -58,13 +58,13 @@ Mac 提供批量队列、文件夹导入、提取预设、自动 PNG/JPEG 导出
 
 ## 相关指南
 
-[在 Mac 上批量提取视频图片 添加多个视频或整个文件夹，选好提取预设，然后逐个查看结果或自动导出 PNG/JPEG 图片。处理过程在 Mac 本地完成。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/batch-extract-video-frames-on-mac)
+[在 Mac 上批量提取视频图片 添加多个视频或整个文件夹，选好提取预设，然后逐个查看结果或自动导出 PNG/JPEG 图片。处理过程在 Mac 本地完成。 查看指南](https://digit-video.luopeike.com/zh-Hans/batch-extract-video-frames-on-mac)
 
-[从视频制作缩略图索引图与 PDF 总览 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-contact-sheet)
+[从视频制作缩略图索引图与 PDF 总览 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-contact-sheet)
 
-[从视频制作 PNG 或 JPEG 封面 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-video)
+[从视频制作 PNG 或 JPEG 封面 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。 查看指南](https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-video)
 
-[把视频整理成教程步骤图片 使用步骤模式提取教程或录屏中的关键变化，查看并导出所选 PNG 图片，用于笔记、文档或演示文稿；也可制作带时间戳的 PDF 缩略图索引页，方便总览。 查看指南 →](https://digit-video.luopeike.com/zh-Hans/turn-video-into-step-images)
+[把视频整理成教程步骤图片 使用步骤模式提取教程或录屏中的关键变化，查看并导出所选 PNG 图片，用于笔记、文档或演示文稿；也可制作带时间戳的 PDF 缩略图索引页，方便总览。 查看指南](https://digit-video.luopeike.com/zh-Hans/turn-video-into-step-images)
 
 [帮助 了解如何对比两帧、在 Mac 上核对可变帧率原片、撤销编辑，并导出封面、联系表、GIF 或无声 MP4。](https://digit-video.luopeike.com/zh-Hans/help)
 

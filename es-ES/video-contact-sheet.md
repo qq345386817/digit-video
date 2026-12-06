@@ -10,7 +10,7 @@ Organiza imágenes del vídeo con marcas de tiempo en un resumen PNG o una hoja 
 
 [Ayuda](https://digit-video.luopeike.com/es-ES/help)
 
-Actualizado: 2026-11-30
+Actualizado: 2026-12-06
 
 ## Primeros pasos
 
@@ -20,7 +20,7 @@ Actualizado: 2026-11-30
 
 3. Abre Exportar y elige Hoja de contacto. La hoja de la página de resultados incluye números de fotograma y marcas de tiempo para localizar cada momento en el vídeo original.
 
-4. Guarda o comparte el PNG. Exportar seleccionados crea PNG independientes; elige esa opción si necesitas editar cada imagen por separado.
+4. Elige Exportar → Hoja de contacto para una vista general en PNG (hasta 40 fotogramas) o Exportar → Hoja de contacto PDF para un PDF A4/Carta paginado con marcas de tiempo (hasta 120 fotogramas).
 
 ## Hojas PNG: hasta 40 fotogramas
 
@@ -52,7 +52,7 @@ Mac añade una cola por lotes, importación de carpetas, ajustes de extracción,
 
 ### iPhone / iPad
 
-En iPhone y iPad, selecciona un vídeo de Fotos o Archivos, revisa las imágenes, exporta los PNG seleccionados o una hoja de contacto y guarda los resultados en el historial.
+Importa un vídeo local desde Fotos o Archivos, elige el modo Equilibrado, Portada o Pasos, compara dos fotogramas y exporta imágenes PNG, portadas PNG/JPEG recortadas, hojas de contacto PNG o PDF (A4/Letter) y clips MP4 o GIF.
 
 ## Guarda un conjunto que puedas seguir editando
 
@@ -60,13 +60,13 @@ Pulsa Guardar para conservar el conjunto completo de resultados y sus marcas de 
 
 ## Guías relacionadas
 
-[Extraer fotogramas de vídeo por lotes en Mac Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac. Leer la guía →](https://digit-video.luopeike.com/es-ES/batch-extract-video-frames-on-mac)
+[Extraer fotogramas de vídeo por lotes en Mac Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac. Leer la guía](https://digit-video.luopeike.com/es-ES/batch-extract-video-frames-on-mac)
 
-[Crea una portada PNG o JPEG desde un vídeo Compara dos posibles portadas en el iPhone o iPad, o recorre el vídeo original en el Mac. Elige un fotograma, recórtalo y exporta la miniatura en PNG o JPEG. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-cover-image-from-video)
+[Crea una portada PNG o JPEG desde un vídeo Compara dos posibles portadas en el iPhone o iPad, o recorre el vídeo original en el Mac. Elige un fotograma, recórtalo y exporta la miniatura en PNG o JPEG. Leer la guía](https://digit-video.luopeike.com/es-ES/video-cover-image-from-video)
 
-[Convierte un vídeo en imágenes de pasos Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto. Leer la guía →](https://digit-video.luopeike.com/es-ES/turn-video-into-step-images)
+[Convierte un vídeo en imágenes de pasos Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto. Leer la guía](https://digit-video.luopeike.com/es-ES/turn-video-into-step-images)
 
-[Crea un GIF o MP4 con fotogramas seleccionados Extrae fotogramas, elige entre 2 y 60 imágenes y crea un vídeo corto sin sonido o un GIF animado en Mac, iPhone o iPad. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-frames-to-gif-and-mp4)
+[Crea un GIF o MP4 con fotogramas seleccionados Extrae fotogramas, elige entre 2 y 60 imágenes y crea un vídeo corto sin sonido o un GIF animado en Mac, iPhone o iPad. Leer la guía](https://digit-video.luopeike.com/es-ES/video-frames-to-gif-and-mp4)
 
 [Ayuda Aprende a comparar fotogramas, revisar vídeos de frecuencia variable en el Mac, deshacer una edición y exportar portadas, hojas de contacto, GIF o MP4 sin sonido.](https://digit-video.luopeike.com/es-ES/help)
 

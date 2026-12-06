@@ -18,9 +18,9 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-im
 
 均衡：適合多數影片的中等數量乾淨結果。 封面：更少但更強的封面、縮圖和主視覺候選。 步驟：保留更多變化點，適合教學、流程和操作內容。
 
-## 支援
+## 儲存之後還能繼續編輯的結果集
 
-使用步驟模式擷取教學或螢幕錄影中的關鍵變化，檢視並匯出所選 PNG 圖片，用於筆記、文件或簡報；也可製作附時間戳記的 PDF 縮圖總覽。
+按下「儲存」，才會將目前完整結果集及可用的時間戳記存入本機歷史紀錄。重新開啟後可查看、刪除、匯出，再覆寫儲存至同一筆紀錄。歷史紀錄不儲存來源影片；較舊的僅中繼資料紀錄無法重建遺失的圖片。
 
 ## 把影片畫面，用在你的作品中
 
@@ -36,12 +36,12 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-im
 
 ## 相關指南
 
-[在 Mac 上批次擷取影片圖片 加入多個影片或整個資料夾，選好擷取預設，再逐一查看結果或自動匯出 PNG/JPEG 圖片。處理在 Mac 本機完成。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/batch-extract-video-frames-on-mac)
+[在 Mac 上批次擷取影片圖片 加入多個影片或整個資料夾，選好擷取預設，再逐一查看結果或自動匯出 PNG/JPEG 圖片。處理在 Mac 本機完成。 查看指南](https://digit-video.luopeike.com/zh-Hant/batch-extract-video-frames-on-mac)
 
-[從影片製作 PNG 與 PDF 縮圖總覽 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-contact-sheet)
+[從影片製作 PNG 與 PDF 縮圖總覽 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-contact-sheet)
 
-[從影片製作 PNG 或 JPEG 封面 在 iPhone 或 iPad 比對兩張封面候選圖，或在 Mac 上逐格查看原始影片。選定一格後裁切，輸出 PNG 或 JPEG 封面。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-cover-image-from-video)
+[從影片製作 PNG 或 JPEG 封面 在 iPhone 或 iPad 比對兩張封面候選圖，或在 Mac 上逐格查看原始影片。選定一格後裁切，輸出 PNG 或 JPEG 封面。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-cover-image-from-video)
 
-[將選取的影片影格製作成 GIF 或短片 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and-mp4)
+[將選取的影片影格製作成 GIF 或短片 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and-mp4)
 
 [幫助 瞭解如何比較兩個影格、在 Mac 查看可變影格率原片、復原編輯，以及匯出封面、聯絡表、GIF 或無聲 MP4。](https://digit-video.luopeike.com/zh-Hant/help)

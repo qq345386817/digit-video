@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ko/video-contact-sheet
 
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2026-11-30
+업데이트: 2026-12-06
 
 ## 시작하기
 
@@ -20,7 +20,7 @@ Canonical page: https://digit-video.luopeike.com/ko/video-contact-sheet
 
 3. 내보내기 메뉴에서 콘택트 시트를 선택하세요. 결과 페이지의 시트에는 프레임 번호와 타임스탬프가 있어 원본의 해당 순간을 찾기 쉽습니다.
 
-4. 만들어진 PNG를 저장하거나 공유하세요. 선택 항목 내보내기는 개별 PNG 파일을 만드므로 각각 편집해야 할 때 사용하세요.
+4. 내보내기 → 콘택트 시트로 PNG 요약본(최대 40장)을, 내보내기 → PDF 콘택트 시트로 타임스탬프가 포함된 A4/Letter 자동 페이지 분할 PDF(최대 120장)를 저장하세요.
 
 ## PNG 시트: 최대 40개 프레임
 
@@ -52,7 +52,7 @@ Mac에는 일괄 큐, 폴더 가져오기, 추출 프리셋, PNG/JPEG 자동 내
 
 ### iPhone / iPad
 
-iPhone·iPad에서는 사진이나 파일에서 하나의 동영상을 선택하고 이미지를 검토한 뒤 PNG 또는 콘택트 시트를 내보내고 결과를 기록에 직접 저장하세요.
+사진이나 파일에서 로컬 영상을 불러와 균형·커버·단계 모드를 선택하고, 두 프레임을 비교한 뒤 PNG 정지 이미지, 잘라낸 PNG/JPEG 커버, PNG 또는 A4/Letter PDF 콘택트 시트, GIF·무음 MP4를 내보낼 수 있습니다.
 
 ## 다시 편집할 수 있는 프레임 모음 저장
 
@@ -60,13 +60,13 @@ iPhone·iPad에서는 사진이나 파일에서 하나의 동영상을 선택하
 
 ## 관련 가이드
 
-[Mac에서 동영상 프레임 일괄 추출하기 동영상 파일이나 폴더를 추가하고 추출 프리셋을 선택한 뒤 결과를 검토하거나 PNG/JPEG를 자동으로 내보내세요. 처리는 Mac에서 이루어집니다. 가이드 읽기 →](https://digit-video.luopeike.com/ko/batch-extract-video-frames-on-mac)
+[Mac에서 동영상 프레임 일괄 추출하기 동영상 파일이나 폴더를 추가하고 추출 프리셋을 선택한 뒤 결과를 검토하거나 PNG/JPEG를 자동으로 내보내세요. 처리는 Mac에서 이루어집니다. 가이드 읽기](https://digit-video.luopeike.com/ko/batch-extract-video-frames-on-mac)
 
-[동영상에서 PNG 또는 JPEG 표지 만들기 iPhone이나 iPad에서 두 표지 후보를 비교하거나 Mac에서 원본 영상을 한 프레임씩 확인하세요. 한 장을 골라 자른 뒤 PNG 또는 JPEG 표지로 내보내세요. 가이드 읽기 →](https://digit-video.luopeike.com/ko/video-cover-image-from-video)
+[동영상에서 PNG 또는 JPEG 표지 만들기 iPhone이나 iPad에서 두 표지 후보를 비교하거나 Mac에서 원본 영상을 한 프레임씩 확인하세요. 한 장을 골라 자른 뒤 PNG 또는 JPEG 표지로 내보내세요. 가이드 읽기](https://digit-video.luopeike.com/ko/video-cover-image-from-video)
 
-[동영상을 튜토리얼 단계 이미지로 단계 모드로 튜토리얼이나 화면 녹화의 변화 지점을 추출하세요. 선택한 PNG 이미지를 노트, 문서 또는 발표에 쓰거나 시간 정보가 있는 PDF 콘택트 시트로 전체를 살펴볼 수 있습니다. 가이드 읽기 →](https://digit-video.luopeike.com/ko/turn-video-into-step-images)
+[동영상을 튜토리얼 단계 이미지로 단계 모드로 튜토리얼이나 화면 녹화의 변화 지점을 추출하세요. 선택한 PNG 이미지를 노트, 문서 또는 발표에 쓰거나 시간 정보가 있는 PDF 콘택트 시트로 전체를 살펴볼 수 있습니다. 가이드 읽기](https://digit-video.luopeike.com/ko/turn-video-into-step-images)
 
-[선택한 동영상 프레임으로 GIF와 MP4 만들기 추출한 프레임 중 2–60장의 정지 이미지를 선택해 Mac, iPhone, iPad에서 소리 없는 짧은 MP4나 움직이는 GIF를 만드세요. 가이드 읽기 →](https://digit-video.luopeike.com/ko/video-frames-to-gif-and-mp4)
+[선택한 동영상 프레임으로 GIF와 MP4 만들기 추출한 프레임 중 2–60장의 정지 이미지를 선택해 Mac, iPhone, iPad에서 소리 없는 짧은 MP4나 움직이는 GIF를 만드세요. 가이드 읽기](https://digit-video.luopeike.com/ko/video-frames-to-gif-and-mp4)
 
 [도움말 두 프레임 비교, Mac에서 가변 프레임률 영상 확인, 편집 취소, 표지·콘택트 시트·GIF·무음 MP4 내보내기 방법을 안내합니다.](https://digit-video.luopeike.com/ko/help)
 

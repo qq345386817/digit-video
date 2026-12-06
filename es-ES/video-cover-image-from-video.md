@@ -18,7 +18,7 @@ Usa Equilibrado, Portada o Pasos según necesites imágenes generales, miniatura
 
 Equilibrado: un conjunto limpio y mediano para la mayoría de videos. Portada: menos fotogramas, más fuertes, para miniaturas y portadas. Pasos: más puntos de cambio para tutoriales y flujos de trabajo.
 
-## Soporte
+## Comprueba el alcance antes de exportar
 
 Cierra la comparación y deja un solo fotograma seleccionado para recortar la portada en PNG o JPEG. Antes de exportar una hoja de contacto PDF, comprueba la cantidad y el intervalo: se usa la selección o, si está vacía, todos los resultados restantes (máximo 120 por PDF).
 
@@ -58,12 +58,12 @@ Las imágenes seleccionadas se exportan como archivos PNG independientes. Export
 
 ## Guías relacionadas
 
-[Extraer fotogramas de vídeo por lotes en Mac Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac. Leer la guía →](https://digit-video.luopeike.com/es-ES/batch-extract-video-frames-on-mac)
+[Extraer fotogramas de vídeo por lotes en Mac Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac. Leer la guía](https://digit-video.luopeike.com/es-ES/batch-extract-video-frames-on-mac)
 
-[Crear una hoja de contacto de vídeo Organiza imágenes del vídeo con marcas de tiempo en un resumen PNG o una hoja PDF con paginación automática. Compara portadas, comparte escenas o reúne pasos de un tutorial sin enviar el vídeo original. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-contact-sheet)
+[Crear una hoja de contacto de vídeo Organiza imágenes del vídeo con marcas de tiempo en un resumen PNG o una hoja PDF con paginación automática. Compara portadas, comparte escenas o reúne pasos de un tutorial sin enviar el vídeo original. Leer la guía](https://digit-video.luopeike.com/es-ES/video-contact-sheet)
 
-[Convierte un vídeo en imágenes de pasos Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto. Leer la guía →](https://digit-video.luopeike.com/es-ES/turn-video-into-step-images)
+[Convierte un vídeo en imágenes de pasos Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto. Leer la guía](https://digit-video.luopeike.com/es-ES/turn-video-into-step-images)
 
-[Crea un GIF o MP4 con fotogramas seleccionados Extrae fotogramas, elige entre 2 y 60 imágenes y crea un vídeo corto sin sonido o un GIF animado en Mac, iPhone o iPad. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-frames-to-gif-and-mp4)
+[Crea un GIF o MP4 con fotogramas seleccionados Extrae fotogramas, elige entre 2 y 60 imágenes y crea un vídeo corto sin sonido o un GIF animado en Mac, iPhone o iPad. Leer la guía](https://digit-video.luopeike.com/es-ES/video-frames-to-gif-and-mp4)
 
 [Ayuda Aprende a comparar fotogramas, revisar vídeos de frecuencia variable en el Mac, deshacer una edición y exportar portadas, hojas de contacto, GIF o MP4 sin sonido.](https://digit-video.luopeike.com/es-ES/help)

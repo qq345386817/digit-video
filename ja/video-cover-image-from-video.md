@@ -18,7 +18,7 @@ iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ
 
 バランス：多くの動画向けの扱いやすい中規模セット。 カバー：サムネイルやカバー向けの少数で強いフレーム。 手順：チュートリアルや作業手順向けに変化点を多めに保持。
 
-## サポート
+## 書き出し前に範囲を確認
 
 比較を閉じて1枚だけ選ぶと、トリミングしてPNGまたはJPEGの表紙に書き出せます。PDFコンタクトシートは枚数と時間範囲を確認してから書き出します。選択中の画像が対象で、未選択の場合のみ残りの全画像が対象です（1ファイル120枚まで）。
 
@@ -58,12 +58,12 @@ Mac、iPhone、iPad で結果を 1 枚選び、「書き出す → カバーを�
 
 ## 関連ガイド
 
-[Macで動画フレームを一括抽出する 動画ファイルやフォルダを追加し、抽出プリセットを選び、結果を確認するかPNG/JPEG画像を自動出力できます。処理はMac内で行われます。 ガイドを読む →](https://digit-video.luopeike.com/ja/batch-extract-video-frames-on-mac)
+[Macで動画フレームを一括抽出する 動画ファイルやフォルダを追加し、抽出プリセットを選び、結果を確認するかPNG/JPEG画像を自動出力できます。処理はMac内で行われます。 ガイドを読む](https://digit-video.luopeike.com/ja/batch-extract-video-frames-on-mac)
 
-[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-contact-sheet)
+[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む](https://digit-video.luopeike.com/ja/video-contact-sheet)
 
-[動画をチュートリアルの手順画像に 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。 ガイドを読む →](https://digit-video.luopeike.com/ja/turn-video-into-step-images)
+[動画をチュートリアルの手順画像に 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。 ガイドを読む](https://digit-video.luopeike.com/ja/turn-video-into-step-images)
 
-[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
+[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
 
 [ヘルプ 2枚のフレームの比較、Macでの可変フレームレート動画の確認、編集の取り消し、カバー・コンタクトシート・GIF・無音MP4の書き出し方法を紹介します。](https://digit-video.luopeike.com/ja/help)

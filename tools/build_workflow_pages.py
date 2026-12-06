@@ -95,7 +95,7 @@ def section(title, content, identifier=None):
     return f'<section class="section"{attr}><h2>{escape(title)}</h2>{content}</section>'
 
 
-def figure(content, filename, caption, width=1208, height=948):
+def figure(content, filename, caption, width=1208, height=903):
     return (
         '<figure class="workflow-figure">'
         f'<a href="/images/{filename}"><img src="/images/{filename}" '
@@ -106,6 +106,18 @@ def figure(content, filename, caption, width=1208, height=948):
         '<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>'
         '</span></figcaption></figure>'
     )
+
+
+def declarative_fact(text):
+    """Strip a leading yes/no FAQ reply token when reusing a fact outside Q&A."""
+    cleaned = re.sub(
+        r'^(?:No|Nein|Non|Não|Tidak|لا|いいえ|아니요|不会|不會)[\.,،。]\s*',
+        '',
+        text.strip(),
+    )
+    if cleaned and cleaned[0].islower():
+        cleaned = cleaned[0].upper() + cleaned[1:]
+    return cleaned or text
 
 
 def guide_cards(locale, content, exclude=None, featured=False):
@@ -125,7 +137,7 @@ def guide_cards(locale, content, exclude=None, featured=False):
         cards.append(
             f'<a class="feature feature-link" href="{url(locale, path)}">'
             f'<strong>{escape(content[title])}</strong>{paragraph(content[intro])}'
-            f'<span class="guide-action">{escape(content["readGuide"])} →</span></a>'
+            f'<span class="guide-action">{escape(content["readGuide"])}{icon("arrow", "directional")}</span></a>'
         )
     if exclude:
         cards.append(
@@ -256,7 +268,8 @@ def output_studio(locale, content, copy, sequence):
     panel(0, 'cover-crop', cover, content['coverTitle'],
           paragraph(content['coverIntro']) + '<div class="control-group js-only">'
           + control_buttons([demo['original'], '16:9', '9:16', '1:1', '4:3'], 'crop')
-          + '</div><p class="studio-spec">' + escape(demo['coverSpecs']) + '</p>')
+          + '</div><p class="studio-spec">' + escape(demo['coverSpecs']) + '</p>'
+          + f'<a href="{url(locale, COVER)}">{escape(content["readGuide"])}</a>')
 
     contact = figure(content, 'video-contact-sheet.webp', content['contactCaption'], 1550, 554)
     panel(1, 'contact-sheet', contact, copy['showcaseTitle'],
@@ -286,17 +299,17 @@ def output_studio(locale, content, copy, sequence):
           f'<button type="button" class="studio-button" data-play data-pause="{escape(demo["pause"], quote=True)}">'
           f'{escape(demo["play"])}</button>'
           f'<button type="button" class="studio-button" data-reverse aria-pressed="false">{escape(demo["reverse"])}</button>'
-          f'<label>{escape(demo["duration"])} <select data-duration>'
+          f'<label>{escape(demo["duration"])} <select data-duration dir="ltr">'
           '<option value="250" dir="ltr">0.25 s</option><option value="500" selected dir="ltr">0.5 s</option>'
           '<option value="1000" dir="ltr">1 s</option></select></label></div>'
-          + paragraph(content['animationMotionAnswer'])
+          + f'<p><strong>{escape(content["animationMotionQuestion"])}</strong> {escape(content["animationMotionAnswer"])}</p>'
           + f'<p class="studio-spec">{escape(content["animationAvailability"])}</p>'
           f'<a href="{url(locale, ANIMATION)}">{escape(content["readGuide"])}</a>')
 
     mac_examples = (
         '<div class="control-group js-only">' + control_buttons(demo['batchViews'], 'mac') + '</div>'
-        f'<div data-mac-detail="0">{figure(content, "mac-batch-workspace.webp", content["workspaceCaption"])}</div>'
-        f'<div data-mac-detail="1">{figure(content, "mac-frame-review.webp", content["reviewCaption"])}</div>'
+        f'<div data-mac-detail="0">{figure(content, "mac-batch-workspace.webp", content["workspaceCaption"], 1208, 903)}</div>'
+        f'<div data-mac-detail="1">{figure(content, "mac-frame-review.webp", content["reviewCaption"], 1208, 868)}</div>'
     )
     panel(3, 'mac-output', mac_examples, content['batchTitle'],
           paragraph(content['samplingBody']) + paragraph(content['faq'][4][1])
@@ -363,7 +376,7 @@ def home_main(locale, content, copy, media):
             ('import', content['batchTitle'], content['batchIntro']),
             ('frames', content['reviewTitle'], content['macReview']),
             ('sheet', content['contactTitle'], content['contactIntro']),
-            ('lock', demo['local'], content['faq'][0][1]),
+            ('lock', demo['local'], declarative_fact(content['faq'][0][1])),
             ('undo', content['undoQuestion'], content['undoAnswer']),
             ('history', content['saveTitle'], content['saveBody']),
         ))
@@ -396,7 +409,7 @@ def home_main(locale, content, copy, media):
         '<figure class="product-stage stage-workspace dark-surface">'
         f'<div class="stage-heading">{icon("frames")}'
         f'<span>{escape(demo["workspace"])}</span><span class="stage-device" dir="ltr">macOS</span></div>'
-        '<img class="hero-screenshot" src="/images/mac-batch-workspace.webp" width="1208" height="948" '
+        '<img class="hero-screenshot" src="/images/mac-batch-workspace.webp" width="1208" height="903" '
         f'alt="{escape(content["workspaceCaption"], quote=True)}" fetchpriority="high" decoding="async" loading="eager">'
         f'<figcaption>{escape(content["workspaceCaption"])}{image_credit(content)}'
         f'<a class="stage-jump js-only" href="#try-it">{escape(demo["openDemo"])}'
@@ -434,27 +447,100 @@ def home_main(locale, content, copy, media):
     )
 
 
+PRIMARY_NAV_LABELS = {
+    'en': 'Primary', 'zh-Hans': '主导航', 'zh-Hant': '主導覽', 'es-ES': 'Navegación principal',
+    'id': 'Navigasi utama', 'it': 'Navigazione principale', 'ar-SA': 'التنقل الرئيسي',
+    'ja': 'メインナビゲーション', 'ko': '주요 탐색', 'de-DE': 'Hauptnavigation',
+    'fr-FR': 'Navigation principale', 'pt-BR': 'Navegação principal',
+}
+HOME_ARIA_LABELS = {
+    'en': 'Dig It home', 'zh-Hans': 'Dig It 首页', 'zh-Hant': 'Dig It 首頁', 'es-ES': 'Inicio de Dig It',
+    'id': 'Beranda Dig It', 'it': 'Home di Dig It', 'ar-SA': 'الصفحة الرئيسية لـ Dig It',
+    'ja': 'Dig It ホーム', 'ko': 'Dig It 홈', 'de-DE': 'Dig It Startseite',
+    'fr-FR': 'Accueil Dig It', 'pt-BR': 'Início do Dig It',
+}
+COVER_SCOPE_HEADINGS = {
+    'en': 'Export selected covers', 'zh-Hans': '导出前核对封面与范围', 'zh-Hant': '匯出前核對封面與範圍',
+    'es-ES': 'Comprueba el alcance antes de exportar', 'id': 'Periksa cakupan sebelum mengekspor',
+    'it': 'Controlla l’ambito prima di esportare', 'ar-SA': 'راجع النطاق قبل التصدير',
+    'ja': '書き出し前に範囲を確認', 'ko': '내보내기 전에 범위 확인',
+    'de-DE': 'Auswahl vor dem Export prüfen', 'fr-FR': 'Vérifiez la portée avant d’exporter',
+    'pt-BR': 'Confira o escopo antes de exportar',
+}
+
+
 def site_shell(html, locale, landing):
     """Keep generated pages, old guides and localized navigation on one visual shell."""
+    if locale == 'zh-Hans':
+        html = re.sub(r'(<html\b[^>]*\blang=")zh-CN(")', r'\1zh-Hans\2', html, count=1)
+        html = html.replace('"inLanguage":"zh-CN"', '"inLanguage":"zh-Hans"')
+
     def remove_styles(match):
         tag = Tag()
         tag.feed(match[0])
-        if tag.attrs.get('rel') == 'stylesheet' and re.search(
+        rel = tag.attrs.get('rel', '')
+        if rel == 'stylesheet' and re.search(
             r'(?:^|/)style/(?:base|tokens)\.css(?:\?|$)', tag.attrs.get('href', '')
         ):
             return ''
+        if rel in ('icon', 'apple-touch-icon', 'manifest'):
+            return ''
         return match[0]
-    html = re.sub(r'<link\b[^>]*>', remove_styles, html)
+    html = re.sub(r'[ \t]*<link\b[^>]*>\n?', remove_styles, html)
     html = re.sub(r'\n[ \t]*\n+', '\n', html)
-    styles = ''
+    head_links = (
+        '  <link rel="icon" href="/favicon/favicon.ico">\n'
+        '  <link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">\n'
+        '  <link rel="manifest" href="/favicon/site.webmanifest">\n'
+    )
     for filename in ('tokens.css', 'base.css'):
         digest = hashlib.sha256((ROOT / 'style' / filename).read_bytes()).hexdigest()[:12]
-        styles += f'  <link rel="stylesheet" href="/style/{filename}?v={digest}">\n'
-    html = html.replace('</head>', styles + '</head>')
+        head_links += f'  <link rel="stylesheet" href="/style/{filename}?v={digest}">\n'
+    html = html.replace('</head>', head_links + '</head>')
     html = re.sub(r'<a class="skip-link"[^>]*>.*?</a>', '', html)
     html = re.sub(r'(<body[^>]*>)', lambda m: m[1] + '<a class="skip-link" href="#main-content">'
                   + escape(landing[locale]['skip']) + '</a>', html, count=1)
     html = html.replace('<main>', '<main id="main-content">')
+
+    # Localize header accessibility labels and normalize icon intrinsic dimensions / decorative alt text.
+    brand_label = escape(HOME_ARIA_LABELS[locale], quote=True)
+    nav_label = escape(PRIMARY_NAV_LABELS[locale], quote=True)
+    lang_match = re.search(r'<label class="language-switch"><span>(.*?)</span>', html)
+    lang_label = escape(unescape(lang_match[1]), quote=True) if lang_match else 'Language'
+
+    def update_header_tag(match):
+        raw = match[0]
+        tag = Tag()
+        tag.feed(raw)
+        attrs = dict(tag.attrs)
+        name = re.match(r'<(\w+)', raw)[1].lower()
+        if name == 'a' and 'brand' in attrs.get('class', '').split():
+            attrs['aria-label'] = unescape(brand_label)
+            return '<a ' + ' '.join(f'{k}="{escape(v, quote=True)}"' for k, v in attrs.items()) + '>'
+        if name == 'nav' and 'nav' in attrs.get('class', '').split():
+            attrs['aria-label'] = unescape(nav_label)
+            return '<nav ' + ' '.join(f'{k}="{escape(v, quote=True)}"' for k, v in attrs.items()) + '>'
+        if name == 'select' and 'aria-label' in attrs:
+            attrs['aria-label'] = unescape(lang_label)
+            return '<select ' + ' '.join(f'{k}="{escape(v, quote=True)}"' for k, v in attrs.items()) + '>'
+        if name == 'img':
+            src = attrs.get('src', '')
+            if src.endswith('app-icon.png') and 'download-icon' not in attrs.get('class', ''):
+                attrs['src'] = '/images/app-icon.png'
+                attrs['width'] = '40'
+                attrs['height'] = '40'
+                attrs['alt'] = ''
+                return '<img ' + ' '.join(f'{k}="{escape(v, quote=True)}"' for k, v in attrs.items()) + '>'
+            if 'store-icon' in attrs.get('class', '').split():
+                attrs['src'] = '/images/app-store-icon.svg'
+                attrs['width'] = '22'
+                attrs['height'] = '22'
+                attrs['alt'] = ''
+                return '<img ' + ' '.join(f'{k}="{escape(v, quote=True)}"' for k, v in attrs.items()) + '>'
+        return raw
+
+    html = re.sub(r'<(?:a|nav|select|img)\b[^>]*>', update_header_tag, html)
+
     # Give the current navigation item a visible and semantic active state.
     canonical = None
     for tag_text in re.findall(r'<link\b[^>]*>', html):
@@ -463,30 +549,28 @@ def site_shell(html, locale, landing):
         if tag.attrs.get('rel') == 'canonical':
             canonical = tag.attrs['href']
             break
-    if canonical is None:
-        raise ValueError('Cannot style a page without its canonical URL')
-    page_path = canonical.removeprefix(BASE)
 
     html = re.sub(r'<script src="/scripts/home\.js\?v=[a-f0-9]+" defer></script>\s*', '', html)
-    if canonical == url(locale):
-        digest = hashlib.sha256((ROOT / 'scripts/home.js').read_bytes()).hexdigest()[:12]
-        html = html.replace('</head>', f'  <script src="/scripts/home.js?v={digest}" defer></script>\n</head>')
-        html = re.sub(r'<a class="topbar-store"[^>]*>.*?</a>', '', html)
-        html = html.replace('<span class="topbar-sentinel" aria-hidden="true"></span>', '')
-        html = html.replace('<header class="topbar">', '<span class="topbar-sentinel" aria-hidden="true"></span>'
-                            '<header class="topbar">', 1)
-        label = escape(landing[locale]['download'], quote=True)
-        html = html.replace('</header>', f'<a class="topbar-store" href="{STORE}" aria-label="{label}">'
-                            '<img src="/images/app-store-icon.svg" width="18" height="18" alt="" loading="lazy">App Store</a></header>', 1)
+    if canonical is not None:
+        page_path = canonical.removeprefix(BASE)
+        if canonical == url(locale):
+            digest = hashlib.sha256((ROOT / 'scripts/home.js').read_bytes()).hexdigest()[:12]
+            html = html.replace('</head>', f'  <script src="/scripts/home.js?v={digest}" defer></script>\n</head>')
+            html = re.sub(r'<a class="topbar-store"[^>]*>.*?</a>', '', html)
+            html = html.replace('<span class="topbar-sentinel" aria-hidden="true"></span>', '')
+            html = html.replace('<header class="topbar">', '<span class="topbar-sentinel" aria-hidden="true"></span>'
+                                '<header class="topbar">', 1)
+            label = escape(landing[locale]['download'], quote=True)
+            html = html.replace('</header>', f'<a class="topbar-store" href="{STORE}" aria-label="{label}">'
+                                '<img src="/images/app-store-icon.svg" width="18" height="18" alt="" loading="lazy">App Store</a></header>', 1)
 
-    def navigation(match):
-        def active(link):
-            href = link.group(1)
-            target = urljoin(canonical, href).removeprefix(BASE)
-            return '<a href="' + href + '"' + (' aria-current="page"' if target == page_path else '') + '>'
-        nav = re.sub(r'<a href="([^"]+)"(?: aria-current="page")?>', active, match[0])
-        return nav
-    html = re.sub(r'<nav class="nav"[^>]*>.*?</nav>', navigation, html, flags=re.S)
+        def navigation(match):
+            def active(link):
+                href = link.group(1)
+                target = urljoin(canonical, href).removeprefix(BASE)
+                return '<a href="' + href + '"' + (' aria-current="page"' if target == page_path else '') + '>'
+            return re.sub(r'<a href="([^"]+)"(?: aria-current="page")?>', active, match[0])
+        html = re.sub(r'<nav\b[^>]*class="nav"[^>]*>.*?</nav>', navigation, html, flags=re.S)
     return re.sub(r'[ \t]+\n', '\n', html)
 
 
@@ -534,9 +618,9 @@ def help_main(locale, content, original):
         + section(content['animationTitle'], paragraph(content['animationIntro'])
                   + '<p class="availability-note">' + escape(content['animationAvailability']) + '</p>'
                   + '<ol class="workflow-steps">' + ''.join('<li>' + escape(step) + '</li>' for step in content['animationSteps']) + '</ol>'
-                  + paragraph(content['animationLimit']) + paragraph(content['animationMotionAnswer']), 'frame-animation')
-        + compare_frames(locale, content)
-        + paragraph(content["exportScope"])
+                  + paragraph(content['animationLimit'])
+                  + f'<p><strong>{escape(content["animationMotionQuestion"])}</strong> {escape(content["animationMotionAnswer"])}</p>', 'frame-animation')
+        + compare_frames(locale, content).replace('</section>', paragraph(content["exportScope"]) + '</section>', 1)
         + section(content["saveTitle"], paragraph(content["saveBody"]), "saved-projects")
         + section(content["contactLimitTitle"], paragraph(content["contactLimit"]), "contact-sheet-limit")
         + faq(content, faq_title) + cli
@@ -626,9 +710,13 @@ def guide_page(locale, content, kind, template, date):
         f'<p class="updated">{escape(content["updatedLabel"])}: <time datetime="{date}">{date}</time></p></section>'
     )
     if is_animation:
+        intro_section = intro_section.replace(
+            '</section>',
+            '<p class="availability-note">' + escape(content['animationAvailability']) + '</p></section>',
+            1,
+        )
         body = (
-            '<p class="availability-note">' + escape(content['animationAvailability']) + '</p>'
-            + section(content['startTitle'], steps, 'steps')
+            section(content['startTitle'], steps, 'steps')
             + section(content['animationLimitTitle'], paragraph(content['animationLimit'])
                       + figure(content, 'mac-frame-animation.webp', content['animationCaption'], 1208, 896), 'limits')
             + section(content['animationMotionQuestion'], paragraph(content['animationMotionAnswer']), 'motion-and-audio')
@@ -637,9 +725,9 @@ def guide_page(locale, content, kind, template, date):
         body = (
             section(content['startTitle'], steps, "steps")
             + section(content["batchOutputTitle"], paragraph(content["batchOutput"])
-                      + figure(content, "mac-batch-workspace.webp", content["workspaceCaption"]), "batch-exports")
+                      + figure(content, "mac-batch-workspace.webp", content["workspaceCaption"], 1208, 903), "batch-exports")
             + section(content["batchReviewTitle"], paragraph(content["macReview"])
-                      + figure(content, "mac-frame-review.webp", content["reviewCaption"]), "review")
+                      + figure(content, "mac-frame-review.webp", content["reviewCaption"], 1208, 868), "review")
         )
     else:
         body = (
@@ -668,7 +756,12 @@ def guide_page(locale, content, kind, template, date):
         return False
     html = edit_tags(html, 'link', update_link)
     html = edit_tags(html, 'meta', update_meta)
-    html = re.sub(r'<option value="[^"]+"([^>]*)>(.*?)</option>', lambda m: '<option value="' + url(next(key for key, (_, _, name) in LOCALES.items() if name == unescape(m[2])), kind) + '"' + m[1] + '>' + m[2] + '</option>', html)
+    def rewrite_option(match):
+        attrs_text, label = match[1], match[2]
+        selected = ' selected' if re.search(r'\bselected\b', attrs_text) else ''
+        target_key = next(key for key, (_, _, name) in LOCALES.items() if name == unescape(label))
+        return f'<option value="{url(target_key, kind)}"{selected}>{label}</option>'
+    html = re.sub(r'<option\b([^>]*)>(.*?)</option>', rewrite_option, html)
     def rewrite_schema(match):
         published = date
         existing_path = local_path(locale, kind)
@@ -704,10 +797,16 @@ def still_guide(locale, content, kind, original, date):
     article = re.search(r'<section class="section article-body">(.*?)</section>', html, re.S)
     if article is None:
         raise ValueError(f'Missing original guide body: {locale}/{kind}')
-    # The earlier cover guide only mentioned PNG; explain the current cover action.
-    body, replacements = re.subn(r'<p>[^<]*</p>\s*$', lambda _: paragraph(content['exportScope'] if kind == COVER else intro), article[1])
+    # Replace the final article heading + paragraph cleanly (avoids stale "Support" headings or duplicated lead copy).
+    final_heading = COVER_SCOPE_HEADINGS[locale] if kind == COVER else content['saveTitle']
+    final_body = content['exportScope'] if kind == COVER else content['saveBody']
+    body, replacements = re.subn(
+        r'<h2>[^<]*</h2>\s*<p>[^<]*</p>\s*$',
+        lambda _: f'<h2>{escape(final_heading)}</h2>{paragraph(final_body)}',
+        article[1],
+    )
     if replacements != 1:
-        raise ValueError(f'Unexpected final guide paragraph: {locale}/{kind}')
+        raise ValueError(f'Unexpected final guide block: {locale}/{kind}')
     html = html[:article.start(1)] + body + html[article.end(1):]
     related = (
         START + (compare_frames(locale, content, examples=True) if kind == COVER else '')
@@ -791,7 +890,7 @@ def build(date):
         home = home.replace('<body>', '<body class="home">')
         home = metadata(home, copy['homeTitle'], copy['homeDescription'])
         home = update_schema(home, copy, copy['homeTitle'], copy['homeDescription'], date)
-        OUTPUTS[home_path] = machine_links(home, locale)
+        OUTPUTS[home_path] = locale_navigation(machine_links(home, locale), locale, '')
 
         help_path = local_path(locale, 'help')
         help_html = help_path.read_text(encoding='utf-8')
@@ -816,9 +915,23 @@ def build(date):
                 OUTPUTS[path] = html
                 OUTPUTS[local_path(locale, name, '.md')] = Markdown().render(html, url(locale, name))
                 continue
+            html = re.sub(r'<p class="article-meta">.*?</p>', lambda _: '<p class="article-meta">' + escape(copy['guideLabel']) + '</p>', html, count=1, flags=re.S)
+            if locale != 'en':
+                h1_m = re.search(r'<h1>(.*?)</h1>', html, re.S)
+                lead_m = re.search(r'<p class="lead">(.*?)</p>', html, re.S)
+                art_m = re.search(r'<section class="section article-body">(.*?)</section>', html, re.S)
+                if h1_m and lead_m and art_m:
+                    art_body = art_m[1]
+                    dup_prefix = f'<h2>{h1_m[1]}</h2><p>{lead_m[1]}</p>'
+                    if art_body.startswith(dup_prefix):
+                        steps_html = f'<h2>{escape(copy["startTitle"])}</h2><ol class="workflow-steps">' + ''.join(
+                            '<li>' + escape(s) + '</li>' for s in copy['startSteps']
+                        ) + '</ol>'
+                        art_body = steps_html + art_body[len(dup_prefix):]
+                        html = html[:art_m.start(1)] + art_body + html[art_m.end(1):]
             related = START + section(copy['related'], guide_cards(locale, copy), 'related-workflows') + END
             html = BLOCK_RE.sub('', html).replace('</main>', related + '</main>')
-            OUTPUTS[path] = machine_links(update_schema(html, copy, date=date), locale)
+            OUTPUTS[path] = locale_navigation(machine_links(update_schema(html, copy, date=date), locale), locale, 'extract-keyframes-from-video')
 
     for path in ROOT.rglob('*.html'):
         if 'tools' in path.relative_to(ROOT).parts:
@@ -828,7 +941,12 @@ def build(date):
         locale = next((key for key, (prefix, _, _) in LOCALES.items() if prefix and path.parent.name == prefix), 'en')
         original = path.read_text(encoding='utf-8')
         if SCHEMA_RE.search(original):
-            OUTPUTS[path] = machine_links(update_schema(original, content[locale]), locale)
+            updated = machine_links(update_schema(original, content[locale]), locale)
+            if path.stem in ('support', 'privacy-policy'):
+                updated = locale_navigation(updated, locale, path.stem)
+            OUTPUTS[path] = updated
+        elif path.name == '404.html':
+            OUTPUTS[path] = original
 
     OUTPUTS[ROOT / 'structured-data.json'] = json.dumps(app_schema(content['en']), ensure_ascii=False, indent=2) + '\n'
     llms = [
@@ -846,9 +964,10 @@ def build(date):
         '### Motion and audio', content['en']['animationMotionAnswer'],
         '', '## Source resolution', content['en']['faq'][4][1],
         '', '## Saved projects', content['en']['saveBody'],
-        '', '## Local video processing', content['en']['faq'][0][1],
+        '', '## Local video processing', declarative_fact(content['en']['faq'][0][1]),
         '', '## Pricing and version requirements', content['en']['faq'][2][1], content['en']['availability'],
         '', '## Separate CLI and automation', content['en']['cliStatus'],
+        f'See {BASE}/help.md#cli for command examples.',
         'MCP integration is not provided.',
         '', '## Official documentation',
         f'- [Help and product facts]({BASE}/help.md): Platform differences, local processing, saved projects, limits and CLI availability.',
@@ -899,10 +1018,14 @@ def locale_for_path(path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--date', default='2026-10-11', help='Date of this content update')
+    parser.add_argument('--date', default=None, help='Date of this content update')
     parser.add_argument('--check', action='store_true', help='Check generated files without writing')
     args = parser.parse_args()
-    build(args.date)
+    date = args.date
+    if date is None:
+        m = re.search(r'<lastmod>([^<]+)</lastmod>', (ROOT / 'sitemap.xml').read_text(encoding='utf-8'))
+        date = m[1] if m else '2026-12-06'
+    build(date)
     differences = [str(path.relative_to(ROOT)) for path, value in OUTPUTS.items() if not path.exists() or path.read_text(encoding='utf-8') != value]
     if args.check:
         if differences:

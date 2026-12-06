@@ -16,7 +16,7 @@ Mac añade una cola por lotes, importación de carpetas, ajustes de extracción,
 
 ### iPhone / iPad
 
-En iPhone y iPad, selecciona un vídeo de Fotos o Archivos, revisa las imágenes, exporta los PNG seleccionados o una hoja de contacto y guarda los resultados en el historial.
+Importa un vídeo local desde Fotos o Archivos, elige el modo Equilibrado, Portada o Pasos, compara dos fotogramas y exporta imágenes PNG, portadas PNG/JPEG recortadas, hojas de contacto PNG o PDF (A4/Letter) y clips MP4 o GIF.
 
 ## Primeros pasos
 
@@ -38,15 +38,15 @@ En iPhone y iPad, selecciona un vídeo de Fotos o Archivos, revisa las imágenes
 
 ## Flujos prácticos con fotogramas de vídeo
 
-[Extraer fotogramas de vídeo por lotes en Mac Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac. Leer la guía →](https://digit-video.luopeike.com/es-ES/batch-extract-video-frames-on-mac)
+[Extraer fotogramas de vídeo por lotes en Mac Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac. Leer la guía](https://digit-video.luopeike.com/es-ES/batch-extract-video-frames-on-mac)
 
-[Crear una hoja de contacto de vídeo Organiza imágenes del vídeo con marcas de tiempo en un resumen PNG o una hoja PDF con paginación automática. Compara portadas, comparte escenas o reúne pasos de un tutorial sin enviar el vídeo original. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-contact-sheet)
+[Crear una hoja de contacto de vídeo Organiza imágenes del vídeo con marcas de tiempo en un resumen PNG o una hoja PDF con paginación automática. Compara portadas, comparte escenas o reúne pasos de un tutorial sin enviar el vídeo original. Leer la guía](https://digit-video.luopeike.com/es-ES/video-contact-sheet)
 
-[Crea una portada PNG o JPEG desde un vídeo Compara dos posibles portadas en el iPhone o iPad, o recorre el vídeo original en el Mac. Elige un fotograma, recórtalo y exporta la miniatura en PNG o JPEG. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-cover-image-from-video)
+[Crea una portada PNG o JPEG desde un vídeo Compara dos posibles portadas en el iPhone o iPad, o recorre el vídeo original en el Mac. Elige un fotograma, recórtalo y exporta la miniatura en PNG o JPEG. Leer la guía](https://digit-video.luopeike.com/es-ES/video-cover-image-from-video)
 
-[Convierte un vídeo en imágenes de pasos Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto. Leer la guía →](https://digit-video.luopeike.com/es-ES/turn-video-into-step-images)
+[Convierte un vídeo en imágenes de pasos Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto. Leer la guía](https://digit-video.luopeike.com/es-ES/turn-video-into-step-images)
 
-[Crea un GIF o MP4 con fotogramas seleccionados Extrae fotogramas, elige entre 2 y 60 imágenes y crea un vídeo corto sin sonido o un GIF animado en Mac, iPhone o iPad. Leer la guía →](https://digit-video.luopeike.com/es-ES/video-frames-to-gif-and-mp4)
+[Crea un GIF o MP4 con fotogramas seleccionados Extrae fotogramas, elige entre 2 y 60 imágenes y crea un vídeo corto sin sonido o un GIF animado en Mac, iPhone o iPad. Leer la guía](https://digit-video.luopeike.com/es-ES/video-frames-to-gif-and-mp4)
 
 ## Extrae fotogramas por intervalo o tiempo en Mac
 
@@ -72,7 +72,7 @@ La exportación de MP4 y GIF desde fotogramas requiere Dig It 1.4.5 o posterior 
 
 Elige 0,1, 0,25, 0,5, 1 o 2 segundos por imagen. El lado máximo del MP4 puede ser de 720, 1280 o 1920 píxeles; el del GIF, de 320, 480 o 640. Se conserva la proporción en un lienzo uniforme, sin ampliar las imágenes. Cada exportación admite entre 2 y 60 fotogramas. Esta función está en la interfaz de la app, no en la CLI independiente.
 
-No. Muestra las imágenes fijas durante el tiempo elegido. El MP4 es silencioso y el GIF no tiene audio. No recupera el movimiento continuo, interpola fotogramas ni genera animación con IA. Sirve para compartir momentos o resumir un proceso, no para convertir un vídeo completo en movimiento.
+¿El GIF o MP4 conserva el movimiento y el audio originales? No. Muestra las imágenes fijas durante el tiempo elegido. El MP4 es silencioso y el GIF no tiene audio. No recupera el movimiento continuo, interpola fotogramas ni genera animación con IA. Sirve para compartir momentos o resumir un proceso, no para convertir un vídeo completo en movimiento.
 
 ## ¿Qué fotograma queda mejor como portada?
 

@@ -50,6 +50,9 @@ class ProductContentTests(unittest.TestCase):
                     self.assertTrue(content[key].strip())
                     if locale != 'en':
                         self.assertNotEqual(content[key], self.content['en'][key])
+                if locale != 'en':
+                    for q, a in content['faq']:
+                        self.assertNotIn((q, a), [tuple(pair) for pair in self.content['en']['faq']])
                 for value in ('PNG', 'JPEG', 'PDF', '40', '120', 'Mac', 'JSON'):
                     self.assertIn(value, content['exportAnswer'])
                 self.assertIn('1.4.3', content['availability'])

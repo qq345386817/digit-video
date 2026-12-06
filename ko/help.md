@@ -16,7 +16,7 @@ Mac에는 일괄 큐, 폴더 가져오기, 추출 프리셋, PNG/JPEG 자동 내
 
 ### iPhone / iPad
 
-iPhone·iPad에서는 사진이나 파일에서 하나의 동영상을 선택하고 이미지를 검토한 뒤 PNG 또는 콘택트 시트를 내보내고 결과를 기록에 직접 저장하세요.
+사진이나 파일에서 로컬 영상을 불러와 균형·커버·단계 모드를 선택하고, 두 프레임을 비교한 뒤 PNG 정지 이미지, 잘라낸 PNG/JPEG 커버, PNG 또는 A4/Letter PDF 콘택트 시트, GIF·무음 MP4를 내보낼 수 있습니다.
 
 ## 시작하기
 
@@ -38,15 +38,15 @@ iPhone·iPad에서는 사진이나 파일에서 하나의 동영상을 선택하
 
 ## 실용적인 동영상 프레임 작업 흐름
 
-[Mac에서 동영상 프레임 일괄 추출하기 동영상 파일이나 폴더를 추가하고 추출 프리셋을 선택한 뒤 결과를 검토하거나 PNG/JPEG를 자동으로 내보내세요. 처리는 Mac에서 이루어집니다. 가이드 읽기 →](https://digit-video.luopeike.com/ko/batch-extract-video-frames-on-mac)
+[Mac에서 동영상 프레임 일괄 추출하기 동영상 파일이나 폴더를 추가하고 추출 프리셋을 선택한 뒤 결과를 검토하거나 PNG/JPEG를 자동으로 내보내세요. 처리는 Mac에서 이루어집니다. 가이드 읽기](https://digit-video.luopeike.com/ko/batch-extract-video-frames-on-mac)
 
-[동영상 콘택트 시트 만들기 시간 정보와 함께 동영상 이미지를 PNG 요약이나 자동 페이지 나누기 PDF 콘택트 시트로 정리하세요. 원본을 보내지 않고 표지를 비교하거나 장면과 튜토리얼 단계를 공유할 수 있습니다. 가이드 읽기 →](https://digit-video.luopeike.com/ko/video-contact-sheet)
+[동영상 콘택트 시트 만들기 시간 정보와 함께 동영상 이미지를 PNG 요약이나 자동 페이지 나누기 PDF 콘택트 시트로 정리하세요. 원본을 보내지 않고 표지를 비교하거나 장면과 튜토리얼 단계를 공유할 수 있습니다. 가이드 읽기](https://digit-video.luopeike.com/ko/video-contact-sheet)
 
-[동영상에서 PNG 또는 JPEG 표지 만들기 iPhone이나 iPad에서 두 표지 후보를 비교하거나 Mac에서 원본 영상을 한 프레임씩 확인하세요. 한 장을 골라 자른 뒤 PNG 또는 JPEG 표지로 내보내세요. 가이드 읽기 →](https://digit-video.luopeike.com/ko/video-cover-image-from-video)
+[동영상에서 PNG 또는 JPEG 표지 만들기 iPhone이나 iPad에서 두 표지 후보를 비교하거나 Mac에서 원본 영상을 한 프레임씩 확인하세요. 한 장을 골라 자른 뒤 PNG 또는 JPEG 표지로 내보내세요. 가이드 읽기](https://digit-video.luopeike.com/ko/video-cover-image-from-video)
 
-[동영상을 튜토리얼 단계 이미지로 단계 모드로 튜토리얼이나 화면 녹화의 변화 지점을 추출하세요. 선택한 PNG 이미지를 노트, 문서 또는 발표에 쓰거나 시간 정보가 있는 PDF 콘택트 시트로 전체를 살펴볼 수 있습니다. 가이드 읽기 →](https://digit-video.luopeike.com/ko/turn-video-into-step-images)
+[동영상을 튜토리얼 단계 이미지로 단계 모드로 튜토리얼이나 화면 녹화의 변화 지점을 추출하세요. 선택한 PNG 이미지를 노트, 문서 또는 발표에 쓰거나 시간 정보가 있는 PDF 콘택트 시트로 전체를 살펴볼 수 있습니다. 가이드 읽기](https://digit-video.luopeike.com/ko/turn-video-into-step-images)
 
-[선택한 동영상 프레임으로 GIF와 MP4 만들기 추출한 프레임 중 2–60장의 정지 이미지를 선택해 Mac, iPhone, iPad에서 소리 없는 짧은 MP4나 움직이는 GIF를 만드세요. 가이드 읽기 →](https://digit-video.luopeike.com/ko/video-frames-to-gif-and-mp4)
+[선택한 동영상 프레임으로 GIF와 MP4 만들기 추출한 프레임 중 2–60장의 정지 이미지를 선택해 Mac, iPhone, iPad에서 소리 없는 짧은 MP4나 움직이는 GIF를 만드세요. 가이드 읽기](https://digit-video.luopeike.com/ko/video-frames-to-gif-and-mp4)
 
 ## Mac에서 간격 또는 타임스탬프로 프레임 추출
 
@@ -72,7 +72,7 @@ Mac, iPhone 또는 iPad에서 결과 하나를 선택하고 내보내기 → 커
 
 프레임당 0.1, 0.25, 0.5, 1, 2초 중 선택하세요. MP4 최대 변은 720, 1280, 1920픽셀, GIF는 320, 480, 640픽셀입니다. 비율을 유지해 같은 캔버스에 배치하며 이미지를 확대하지 않습니다. 한 번에 2–60프레임을 사용합니다. 독립 CLI가 아닌 앱 화면에서 제공하는 기능입니다.
 
-아니요. 선택한 정지 이미지를 설정한 시간 동안 차례로 보여 줍니다. MP4는 무음이며 GIF에도 소리가 없습니다. 원본의 연속 움직임 복원, 프레임 보간, AI 움직임 생성은 하지 않습니다. 장면이나 과정을 요약하는 기능으로, 원본 움직임 전체를 변환하지 않습니다.
+GIF와 MP4에 원본 움직임과 소리가 유지되나요? 아니요. 선택한 정지 이미지를 설정한 시간 동안 차례로 보여 줍니다. MP4는 무음이며 GIF에도 소리가 없습니다. 원본의 연속 움직임 복원, 프레임 보간, AI 움직임 생성은 하지 않습니다. 장면이나 과정을 요약하는 기능으로, 원본 움직임 전체를 변환하지 않습니다.
 
 ## 어느 프레임이 표지에 어울릴까요?
 
@@ -120,9 +120,9 @@ PNG 시트는 최대 40개 프레임입니다. 더 큰 인쇄용 개요는 최�
 
 아니요. digit CLI는 별도 Mac 도구이며 현재 공개 다운로드가 없습니다. 명령 예제를 쓰기 전에 지원팀에 이용 방법을 문의하세요. MCP 통합은 제공되지 않습니다.
 
-### Why does it ask for Photos access?
+### 사진 접근 권한을 요청하는 이유는 무엇인가요?
 
-Dig It uses Photos access only so you can choose source media and save exported results when you ask it to.
+Dig It은 원본 미디어를 선택하거나 내보낸 결과를 저장하도록 요청할 때만 사진 접근 권한을 사용합니다.
 
 ### GIF와 MP4에 원본 움직임과 소리가 유지되나요?
 

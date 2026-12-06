@@ -16,7 +16,7 @@ Mac ergänzt Stapelaufträge, Ordnerimport, Extraktionsvorlagen, automatischen P
 
 ### iPhone / iPad
 
-Wähle auf iPhone und iPad ein Video aus Fotos oder Dateien, prüfe Bilder, exportiere ausgewählte PNGs oder einen Kontaktbogen und speichere Ergebnisse ausdrücklich im Verlauf.
+Importiere ein lokales Video aus Fotos oder Dateien, wähle Ausgewogen, Titelbild oder Schritte, vergleiche zwei Bilder und exportiere PNG-Einzelbilder, zugeschnittene PNG/JPEG-Cover, PNG- oder A4/US-Letter-PDF-Kontaktbögen sowie MP4- oder GIF-Clips.
 
 ## Erste Schritte
 
@@ -38,15 +38,15 @@ Wähle auf iPhone und iPad ein Video aus Fotos oder Dateien, prüfe Bilder, expo
 
 ## Praktische Workflows für Videobilder
 
-[Videobilder auf dem Mac im Stapel extrahieren Füge Videodateien oder einen Ordner hinzu, wähle eine Extraktionsvorlage und prüfe die Ergebnisse oder exportiere PNG/JPEG automatisch. Die Verarbeitung bleibt auf deinem Mac. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/batch-extract-video-frames-on-mac)
+[Videobilder auf dem Mac im Stapel extrahieren Füge Videodateien oder einen Ordner hinzu, wähle eine Extraktionsvorlage und prüfe die Ergebnisse oder exportiere PNG/JPEG automatisch. Die Verarbeitung bleibt auf deinem Mac. Anleitung lesen](https://digit-video.luopeike.com/de-DE/batch-extract-video-frames-on-mac)
 
-[Einen Kontaktbogen aus einem Video erstellen Ordne Videobilder mit Zeitangaben als PNG-Übersicht oder PDF-Kontaktabzug mit automatischen Seitenumbrüchen an. Vergleiche Cover, teile Szenen oder sammle Anleitungsschritte, ohne das Originalvideo zu versenden. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/video-contact-sheet)
+[Einen Kontaktbogen aus einem Video erstellen Ordne Videobilder mit Zeitangaben als PNG-Übersicht oder PDF-Kontaktabzug mit automatischen Seitenumbrüchen an. Vergleiche Cover, teile Szenen oder sammle Anleitungsschritte, ohne das Originalvideo zu versenden. Anleitung lesen](https://digit-video.luopeike.com/de-DE/video-contact-sheet)
 
-[Ein PNG- oder JPEG-Cover aus einem Video erstellen Vergleiche zwei Coverbilder auf dem iPhone oder iPad oder prüfe das Originalvideo auf dem Mac. Wähle ein Bild, schneide es zu und exportiere es als PNG oder JPEG. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/video-cover-image-from-video)
+[Ein PNG- oder JPEG-Cover aus einem Video erstellen Vergleiche zwei Coverbilder auf dem iPhone oder iPad oder prüfe das Originalvideo auf dem Mac. Wähle ein Bild, schneide es zu und exportiere es als PNG oder JPEG. Anleitung lesen](https://digit-video.luopeike.com/de-DE/video-cover-image-from-video)
 
-[Ein Video in Bilder für eine Anleitung umwandeln Nutze den Schritte-Modus für Änderungen in Tutorials oder Bildschirmaufnahmen. Prüfe und exportiere ausgewählte PNGs für Notizen, Dokumentation oder Präsentationen; ein PDF-Kontaktabzug mit Zeitangaben bietet die Übersicht. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/turn-video-into-step-images)
+[Ein Video in Bilder für eine Anleitung umwandeln Nutze den Schritte-Modus für Änderungen in Tutorials oder Bildschirmaufnahmen. Prüfe und exportiere ausgewählte PNGs für Notizen, Dokumentation oder Präsentationen; ein PDF-Kontaktabzug mit Zeitangaben bietet die Übersicht. Anleitung lesen](https://digit-video.luopeike.com/de-DE/turn-video-into-step-images)
 
-[GIF oder MP4 aus ausgewählten Videoframes erstellen Extrahiere Frames, wähle 2–60 Standbilder und erstelle auf Mac, iPhone oder iPad ein stummes Kurzvideo oder animiertes GIF. Anleitung lesen →](https://digit-video.luopeike.com/de-DE/video-frames-to-gif-and-mp4)
+[GIF oder MP4 aus ausgewählten Videoframes erstellen Extrahiere Frames, wähle 2–60 Standbilder und erstelle auf Mac, iPhone oder iPad ein stummes Kurzvideo oder animiertes GIF. Anleitung lesen](https://digit-video.luopeike.com/de-DE/video-frames-to-gif-and-mp4)
 
 ## Video-Frames auf dem Mac nach Intervall oder Zeitpunkt extrahieren
 
@@ -72,7 +72,7 @@ MP4- und GIF-Export aus ausgewählten Frames erfordert Dig It 1.4.5 oder neuer a
 
 Wähle 0,1, 0,25, 0,5, 1 oder 2 Sekunden pro Bild. Maximale Kantenlänge: MP4 mit 720, 1280 oder 1920 Pixeln, GIF mit 320, 480 oder 640. Das Seitenverhältnis bleibt auf einer einheitlichen Fläche erhalten; Bilder werden nicht hochskaliert. Pro Export sind 2–60 Frames möglich. Diese Funktion gehört zur App-Oberfläche, nicht zur separaten CLI.
 
-Nein. Die ausgewählten Standbilder werden für die eingestellte Dauer angezeigt. MP4 ist stumm und GIF enthält keinen Ton. Die App stellt keine durchgehende Bewegung wieder her, interpoliert keine Frames und erzeugt keine KI-Bewegung. Das Ergebnis fasst Momente oder Abläufe zusammen und ist keine vollständige Videokonvertierung.
+Bleiben die ursprüngliche Bewegung und der Ton erhalten? Nein. Die ausgewählten Standbilder werden für die eingestellte Dauer angezeigt. MP4 ist stumm und GIF enthält keinen Ton. Die App stellt keine durchgehende Bewegung wieder her, interpoliert keine Frames und erzeugt keine KI-Bewegung. Das Ergebnis fasst Momente oder Abläufe zusammen und ist keine vollständige Videokonvertierung.
 
 ## Welches Bild eignet sich als Cover?
 
@@ -120,9 +120,9 @@ Vorschauen passen in 720 × 720 Pixel. Quellauflösung auf dem Mac dekodiert das
 
 Nein. digit ist ein eigenständiges Mac-Werkzeug ohne derzeitigen öffentlichen Download. Frage den Support nach Zugang, bevor du die Beispiele nutzt. MCP-Integration wird nicht angeboten.
 
-### Why does it ask for Photos access?
+### Warum fragt die App nach Zugriff auf Fotos?
 
-Dig It uses Photos access only so you can choose source media and save exported results when you ask it to.
+Dig It nutzt den Fotozugriff nur, damit du Quellmedien auswählen und exportierte Ergebnisse auf Wunsch sichern kannst.
 
 ### Bleiben die ursprüngliche Bewegung und der Ton erhalten?
 

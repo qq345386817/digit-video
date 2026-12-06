@@ -18,9 +18,9 @@ Canonical page: https://digit-video.luopeike.com/ja/turn-video-into-step-images
 
 バランス：多くの動画向けの扱いやすい中規模セット。 カバー：サムネイルやカバー向けの少数で強いフレーム。 手順：チュートリアルや作業手順向けに変化点を多めに保持。
 
-## サポート
+## 後から編集できるフレームセットを保存
 
-手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。
+保存ボタンで現在の結果全体と利用可能な時刻をローカル履歴に保持します。再度開いて確認、削除、出力し、同じ記録に変更を保存できます。元動画は履歴に保存されません。メタデータのみの古い記録から失われた画像は再作成できません。
 
 ## 動画の一枚を、実際の作品に
 
@@ -36,12 +36,12 @@ Mac、iPhone、iPad で結果を 1 枚選び、「書き出す → カバーを�
 
 ## 関連ガイド
 
-[Macで動画フレームを一括抽出する 動画ファイルやフォルダを追加し、抽出プリセットを選び、結果を確認するかPNG/JPEG画像を自動出力できます。処理はMac内で行われます。 ガイドを読む →](https://digit-video.luopeike.com/ja/batch-extract-video-frames-on-mac)
+[Macで動画フレームを一括抽出する 動画ファイルやフォルダを追加し、抽出プリセットを選び、結果を確認するかPNG/JPEG画像を自動出力できます。処理はMac内で行われます。 ガイドを読む](https://digit-video.luopeike.com/ja/batch-extract-video-frames-on-mac)
 
-[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-contact-sheet)
+[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む](https://digit-video.luopeike.com/ja/video-contact-sheet)
 
-[動画から PNG・JPEG カバーを作る iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-cover-image-from-video)
+[動画から PNG・JPEG カバーを作る iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。 ガイドを読む](https://digit-video.luopeike.com/ja/video-cover-image-from-video)
 
-[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
+[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
 
 [ヘルプ 2枚のフレームの比較、Macでの可変フレームレート動画の確認、編集の取り消し、カバー・コンタクトシート・GIF・無音MP4の書き出し方法を紹介します。](https://digit-video.luopeike.com/ja/help)

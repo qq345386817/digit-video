@@ -18,7 +18,7 @@ Utilisez Équilibré, Couverture ou Étapes selon votre besoin.
 
 Équilibré : un ensemble moyen et propre pour la plupart des vidéos. Couverture : moins d’images, plus fortes, pour miniatures et couvertures. Étapes : plus de points de changement pour tutoriels et workflows.
 
-## Support
+## Vérifiez la portée avant d’exporter
 
 Fermez la comparaison et ne gardez qu’une image sélectionnée pour recadrer la couverture en PNG ou JPEG. Pour une planche-contact PDF, vérifiez le nombre d’images et la plage de temps : la sélection est utilisée ou, à défaut, tous les résultats restants (120 maximum par PDF).
 
@@ -58,12 +58,12 @@ Les images sélectionnées sont exportées en PNG séparés. Exporter la couvert
 
 ## Guides associés
 
-[Extraire des images vidéo par lots sur Mac Ajoutez des vidéos ou un dossier, choisissez un préréglage, puis examinez chaque résultat ou exportez des PNG/JPEG automatiquement. Le traitement reste sur votre Mac. Lire le guide →](https://digit-video.luopeike.com/fr-FR/batch-extract-video-frames-on-mac)
+[Extraire des images vidéo par lots sur Mac Ajoutez des vidéos ou un dossier, choisissez un préréglage, puis examinez chaque résultat ou exportez des PNG/JPEG automatiquement. Le traitement reste sur votre Mac. Lire le guide](https://digit-video.luopeike.com/fr-FR/batch-extract-video-frames-on-mac)
 
-[Créer une planche-contact à partir d'une vidéo Rassemblez les images vidéo avec leurs horodatages dans un aperçu PNG ou une planche PDF à pagination automatique. Comparez des couvertures, partagez des scènes ou réunissez les étapes d'un tutoriel sans envoyer la vidéo originale. Lire le guide →](https://digit-video.luopeike.com/fr-FR/video-contact-sheet)
+[Créer une planche-contact à partir d'une vidéo Rassemblez les images vidéo avec leurs horodatages dans un aperçu PNG ou une planche PDF à pagination automatique. Comparez des couvertures, partagez des scènes ou réunissez les étapes d'un tutoriel sans envoyer la vidéo originale. Lire le guide](https://digit-video.luopeike.com/fr-FR/video-contact-sheet)
 
-[Transformer une vidéo en images d'étapes Utilisez le mode Étapes pour extraire les changements d'un tutoriel ou d'une capture d'écran vidéo. Examinez et exportez des PNG pour vos notes, documents ou présentations, ou créez une planche PDF horodatée pour une vue d'ensemble. Lire le guide →](https://digit-video.luopeike.com/fr-FR/turn-video-into-step-images)
+[Transformer une vidéo en images d'étapes Utilisez le mode Étapes pour extraire les changements d'un tutoriel ou d'une capture d'écran vidéo. Examinez et exportez des PNG pour vos notes, documents ou présentations, ou créez une planche PDF horodatée pour une vue d'ensemble. Lire le guide](https://digit-video.luopeike.com/fr-FR/turn-video-into-step-images)
 
-[Créer un GIF ou MP4 avec les images sélectionnées Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son ou un GIF animé sur Mac, iPhone ou iPad. Lire le guide →](https://digit-video.luopeike.com/fr-FR/video-frames-to-gif-and-mp4)
+[Créer un GIF ou MP4 avec les images sélectionnées Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son ou un GIF animé sur Mac, iPhone ou iPad. Lire le guide](https://digit-video.luopeike.com/fr-FR/video-frames-to-gif-and-mp4)
 
 [Aide Comparez deux images, vérifiez une vidéo à fréquence variable sur Mac, annulez une modification et exportez couvertures, planches-contact, GIF ou MP4 muets.](https://digit-video.luopeike.com/fr-FR/help)

@@ -16,7 +16,7 @@ Mac aggiunge una coda batch, importazione di cartelle, preset, esportazione auto
 
 ### iPhone / iPad
 
-Su iPhone e iPad, scegli un video da Foto o File, rivedi le immagini, esporta PNG selezionati o un provino a contatto e salva esplicitamente i risultati nella cronologia.
+Importa un video locale da Foto o File, scegli la modalità Bilanciata, Copertina o Passaggi, confronta due fotogrammi ed esporta PNG, copertine PNG/JPEG ritagliate, provini PNG o PDF A4/Letter e clip MP4 o GIF.
 
 ## Per iniziare
 
@@ -38,15 +38,15 @@ Su iPhone e iPad, scegli un video da Foto o File, rivedi le immagini, esporta PN
 
 ## Flussi pratici per i fotogrammi video
 
-[Estrarre fotogrammi video in batch su Mac Aggiungi file video o una cartella, scegli un preset e rivedi ogni risultato o esporta immagini PNG/JPEG automaticamente. L'elaborazione rimane sul Mac. Leggi la guida →](https://digit-video.luopeike.com/it/batch-extract-video-frames-on-mac)
+[Estrarre fotogrammi video in batch su Mac Aggiungi file video o una cartella, scegli un preset e rivedi ogni risultato o esporta immagini PNG/JPEG automaticamente. L'elaborazione rimane sul Mac. Leggi la guida](https://digit-video.luopeike.com/it/batch-extract-video-frames-on-mac)
 
-[Creare un provino a contatto da un video Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pagine automatiche. Confronta copertine, condividi scene o raccogli passaggi di un tutorial senza inviare il video originale. Leggi la guida →](https://digit-video.luopeike.com/it/video-contact-sheet)
+[Creare un provino a contatto da un video Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pagine automatiche. Confronta copertine, condividi scene o raccogli passaggi di un tutorial senza inviare il video originale. Leggi la guida](https://digit-video.luopeike.com/it/video-contact-sheet)
 
-[Crea una copertina PNG o JPEG da un video Confronta due possibili copertine su iPhone o iPad o scorri il video originale su Mac. Scegli un fotogramma, ritaglialo ed esporta la miniatura in PNG o JPEG. Leggi la guida →](https://digit-video.luopeike.com/it/video-cover-image-from-video)
+[Crea una copertina PNG o JPEG da un video Confronta due possibili copertine su iPhone o iPad o scorri il video originale su Mac. Scegli un fotogramma, ritaglialo ed esporta la miniatura in PNG o JPEG. Leggi la guida](https://digit-video.luopeike.com/it/video-cover-image-from-video)
 
-[Trasforma un video in immagini dei passaggi Usa la modalità Passaggi per raccogliere i cambiamenti di un tutorial o di una registrazione dello schermo. Esamina ed esporta PNG per appunti, documenti o presentazioni; crea un provino PDF con tempi per una panoramica. Leggi la guida →](https://digit-video.luopeike.com/it/turn-video-into-step-images)
+[Trasforma un video in immagini dei passaggi Usa la modalità Passaggi per raccogliere i cambiamenti di un tutorial o di una registrazione dello schermo. Esamina ed esporta PNG per appunti, documenti o presentazioni; crea un provino PDF con tempi per una panoramica. Leggi la guida](https://digit-video.luopeike.com/it/turn-video-into-step-images)
 
-[Crea GIF o MP4 dai fotogrammi selezionati Estrai i fotogrammi, scegli da 2 a 60 immagini e crea un breve video senza audio o una GIF animata su Mac, iPhone o iPad. Leggi la guida →](https://digit-video.luopeike.com/it/video-frames-to-gif-and-mp4)
+[Crea GIF o MP4 dai fotogrammi selezionati Estrai i fotogrammi, scegli da 2 a 60 immagini e crea un breve video senza audio o una GIF animata su Mac, iPhone o iPad. Leggi la guida](https://digit-video.luopeike.com/it/video-frames-to-gif-and-mp4)
 
 ## Estrai fotogrammi per intervallo o tempo su Mac
 
@@ -72,7 +72,7 @@ L'esportazione MP4 e GIF dai fotogrammi richiede Dig It 1.4.5 o successivo su Ma
 
 Scegli 0,1, 0,25, 0,5, 1 o 2 secondi per immagine. Il lato massimo MP4 è 720, 1280 o 1920 pixel; per GIF è 320, 480 o 640. Le proporzioni sono conservate su una tela uniforme, senza ingrandire le immagini. Ogni esportazione usa 2–60 fotogrammi. La funzione è nell'interfaccia dell'app, non nella CLI separata.
 
-No. Mostrano le immagini fisse per la durata scelta. L'MP4 è senza audio e le GIF non contengono audio. L'app non ricrea il movimento continuo, interpola fotogrammi né genera animazioni con IA. È un riepilogo di momenti o processi, non una conversione del video completo in movimento.
+GIF e MP4 mantengono movimento e audio originali? No. Mostrano le immagini fisse per la durata scelta. L'MP4 è senza audio e le GIF non contengono audio. L'app non ricrea il movimento continuo, interpola fotogrammi né genera animazioni con IA. È un riepilogo di momenti o processi, non una conversione del video completo in movimento.
 
 ## Quale fotogramma scegliere per la copertina?
 

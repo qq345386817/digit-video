@@ -16,7 +16,7 @@ Macには一括キュー、フォルダ読み込み、抽出プリセット、�
 
 ### iPhone / iPad
 
-iPhone・iPadでは写真やファイルから動画を1本選び、結果を確認して選択PNGやコンタクトシートを出力し、必要な結果を履歴に保存します。
+写真やファイルからローカル動画を読み込み、バランス・カバー・手順モードから選択。2枚を比較し、PNG静止画、PNG/JPEGカバー、PNGまたはA4/レターのPDFコンタクトシート、GIF・無音MP4を書き出せます。
 
 ## はじめに
 
@@ -38,15 +38,15 @@ iPhone・iPadでは写真やファイルから動画を1本選び、結果を確
 
 ## 動画フレームの実用ワークフロー
 
-[Macで動画フレームを一括抽出する 動画ファイルやフォルダを追加し、抽出プリセットを選び、結果を確認するかPNG/JPEG画像を自動出力できます。処理はMac内で行われます。 ガイドを読む →](https://digit-video.luopeike.com/ja/batch-extract-video-frames-on-mac)
+[Macで動画フレームを一括抽出する 動画ファイルやフォルダを追加し、抽出プリセットを選び、結果を確認するかPNG/JPEG画像を自動出力できます。処理はMac内で行われます。 ガイドを読む](https://digit-video.luopeike.com/ja/batch-extract-video-frames-on-mac)
 
-[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-contact-sheet)
+[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む](https://digit-video.luopeike.com/ja/video-contact-sheet)
 
-[動画から PNG・JPEG カバーを作る iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-cover-image-from-video)
+[動画から PNG・JPEG カバーを作る iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。 ガイドを読む](https://digit-video.luopeike.com/ja/video-cover-image-from-video)
 
-[動画をチュートリアルの手順画像に 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。 ガイドを読む →](https://digit-video.luopeike.com/ja/turn-video-into-step-images)
+[動画をチュートリアルの手順画像に 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。 ガイドを読む](https://digit-video.luopeike.com/ja/turn-video-into-step-images)
 
-[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
+[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
 
 ## Mac で間隔や時刻を指定して動画フレームを抽出
 
@@ -72,7 +72,7 @@ Mac、iPhone、iPad で結果を 1 枚選び、「書き出す → カバーを�
 
 1枚の表示時間は0.1・0.25・0.5・1・2秒。最大辺はMP4で720・1280・1920ピクセル、GIFで320・480・640ピクセルです。縦横比を保って共通のキャンバスに配置し、画像を拡大しません。1回につき2〜60枚。独立したCLIではなく、アプリの画面で利用する機能です。
 
-いいえ。選択した静止画を指定した時間ずつ表示します。MP4は無音で、GIFにも音声はありません。元の連続した動きの復元、フレーム補間、AIによる動きの生成は行いません。見どころや手順の要約向けで、動画全体の動きを保つ変換ではありません。
+GIFやMP4に元動画の動きや音声は残りますか？ いいえ。選択した静止画を指定した時間ずつ表示します。MP4は無音で、GIFにも音声はありません。元の連続した動きの復元、フレーム補間、AIによる動きの生成は行いません。見どころや手順の要約向けで、動画全体の動きを保つ変換ではありません。
 
 ## 表紙にはどちらのフレームが合う？
 
@@ -120,9 +120,9 @@ PNG シートは最大 40 フレームです。より多くの画像を印刷す
 
 含まれません。digit CLIは独立したMacツールで、現在は公開ダウンロードがありません。例を使う前にサポートへ入手方法を確認してください。MCP連携は提供していません。
 
-### Why does it ask for Photos access?
+### 写真へのアクセス許可を求めるのはなぜですか？
 
-Dig It uses Photos access only so you can choose source media and save exported results when you ask it to.
+Dig It が写真ライブラリへアクセスするのは、元のメディアを選ぶときと、書き出した結果を保存すると指定したときだけです。
 
 ### GIFやMP4に元動画の動きや音声は残りますか？
 

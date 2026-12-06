@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ja/batch-extract-video-frames-o
 
 [ヘルプ](https://digit-video.luopeike.com/ja/help)
 
-更新日: 2026-11-30
+更新日: 2026-12-06
 
 ## はじめに
 
@@ -60,7 +60,7 @@ Macには一括キュー、フォルダ読み込み、抽出プリセット、�
 
 ### iPhone / iPad
 
-iPhone・iPadでは写真やファイルから動画を1本選び、結果を確認して選択PNGやコンタクトシートを出力し、必要な結果を履歴に保存します。
+写真やファイルからローカル動画を読み込み、バランス・カバー・手順モードから選択。2枚を比較し、PNG静止画、PNG/JPEGカバー、PNGまたはA4/レターのPDFコンタクトシート、GIF・無音MP4を書き出せます。
 
 ## 後から編集できるフレームセットを保存
 
@@ -68,13 +68,13 @@ iPhone・iPadでは写真やファイルから動画を1本選び、結果を確
 
 ## 関連ガイド
 
-[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-contact-sheet)
+[動画のコンタクトシートを作る 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。 ガイドを読む](https://digit-video.luopeike.com/ja/video-contact-sheet)
 
-[動画から PNG・JPEG カバーを作る iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-cover-image-from-video)
+[動画から PNG・JPEG カバーを作る iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。 ガイドを読む](https://digit-video.luopeike.com/ja/video-cover-image-from-video)
 
-[動画をチュートリアルの手順画像に 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。 ガイドを読む →](https://digit-video.luopeike.com/ja/turn-video-into-step-images)
+[動画をチュートリアルの手順画像に 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。 ガイドを読む](https://digit-video.luopeike.com/ja/turn-video-into-step-images)
 
-[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む →](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
+[選んだ動画フレームからGIF・MP4を作成 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。 ガイドを読む](https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4)
 
 [ヘルプ 2枚のフレームの比較、Macでの可変フレームレート動画の確認、編集の取り消し、カバー・コンタクトシート・GIF・無音MP4の書き出し方法を紹介します。](https://digit-video.luopeike.com/ja/help)
 

@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/batch-extract-video-fra
 
 [幫助](https://digit-video.luopeike.com/zh-Hant/help)
 
-更新日期: 2026-11-30
+更新日期: 2026-12-06
 
 ## 快速開始
 
@@ -68,13 +68,13 @@ Mac 提供批次佇列、資料夾匯入、擷取預設、自動 PNG/JPEG 匯出
 
 ## 相關指南
 
-[從影片製作 PNG 與 PDF 縮圖總覽 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-contact-sheet)
+[從影片製作 PNG 與 PDF 縮圖總覽 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-contact-sheet)
 
-[從影片製作 PNG 或 JPEG 封面 在 iPhone 或 iPad 比對兩張封面候選圖，或在 Mac 上逐格查看原始影片。選定一格後裁切，輸出 PNG 或 JPEG 封面。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-cover-image-from-video)
+[從影片製作 PNG 或 JPEG 封面 在 iPhone 或 iPad 比對兩張封面候選圖，或在 Mac 上逐格查看原始影片。選定一格後裁切，輸出 PNG 或 JPEG 封面。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-cover-image-from-video)
 
-[把影片整理成教學步驟圖片 使用步驟模式擷取教學或螢幕錄影中的關鍵變化，檢視並匯出所選 PNG 圖片，用於筆記、文件或簡報；也可製作附時間戳記的 PDF 縮圖總覽。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-images)
+[把影片整理成教學步驟圖片 使用步驟模式擷取教學或螢幕錄影中的關鍵變化，檢視並匯出所選 PNG 圖片，用於筆記、文件或簡報；也可製作附時間戳記的 PDF 縮圖總覽。 查看指南](https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-images)
 
-[將選取的影片影格製作成 GIF 或短片 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。 查看指南 →](https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and-mp4)
+[將選取的影片影格製作成 GIF 或短片 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。 查看指南](https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and-mp4)
 
 [幫助 瞭解如何比較兩個影格、在 Mac 查看可變影格率原片、復原編輯，以及匯出封面、聯絡表、GIF 或無聲 MP4。](https://digit-video.luopeike.com/zh-Hant/help)
 
