@@ -391,6 +391,51 @@ def home_main(locale, content, copy, media):
             ('iphone', 'iPhone / iPad', 'mobileReview', 'iosBody', 'mobileLabel', 396, 860, '00:50.375 / 00:51.125'),
         )
     )
+    reel = demo['videoShowcase']
+    video_band = (
+        '<section class="home-band" id="video-showcase"><div class="home-inner">'
+        '<div class="section-heading" data-reveal>'
+        f'<p class="kicker">{escape(reel["kicker"])}</p>'
+        f'<h2>{escape(reel["title"])}</h2>{paragraph(reel["intro"])}</div>'
+        '<figure class="showcase-video-stage dark-surface" data-reveal>'
+        '<div class="showcase-video-frame">'
+        '<video muted loop playsinline preload="none" width="1280" height="720" '
+        'poster="/images/demo/product-showcase-poster.webp" '
+        f'aria-label="{escape(reel["title"], quote=True)}">'
+        '<source src="/images/demo/product-showcase.webm" type="video/webm">'
+        '<source src="/images/demo/product-showcase.mp4" type="video/mp4">'
+        '</video></div>'
+        '<figcaption class="showcase-video-bar">'
+        f'<button type="button" class="studio-button js-only" data-reel-toggle aria-pressed="false" '
+        f'data-play="{escape(reel["play"], quote=True)}" data-pause="{escape(reel["pause"], quote=True)}">'
+        f'{escape(reel["play"])}</button>'
+        f'<span class="demo-caption"><bdi>{escape(reel["note"])}</bdi></span>'
+        '</figcaption></figure></div></section>'
+    )
+    sc = demo['showcaseStudio']
+    sc_presets = control_buttons(sc['presets'], 'sc-preset')
+    sc_chromes = control_buttons(sc['chromes'], 'sc-chrome')
+    sc_layouts = control_buttons(sc['layouts'], 'sc-layout')
+    sc_ratios = control_buttons(sc['ratios'], 'sc-ratio')
+    playground_band = (
+        '<section class="home-band tint-band" id="showcase-playground"><div class="home-inner">'
+        '<div class="section-heading" data-reveal>'
+        f'<p class="kicker">{escape(sc["kicker"])}</p>'
+        f'<h2>{escape(sc["title"])}</h2>{paragraph(sc["intro"])}</div>'
+        '<div class="sc-playground" data-reveal>'
+        '<figure class="sc-canvas-wrap">'
+        f'<canvas id="showcase-canvas" width="960" height="540" role="img" aria-label="{escape(sc["title"], quote=True)}"></canvas>'
+        f'<figcaption class="demo-caption">{escape(sc["caption"])}</figcaption></figure>'
+        '<div class="sc-controls js-only">'
+        f'<div class="control-group">{sc_presets}</div>'
+        f'<div class="control-group">{sc_chromes}</div>'
+        f'<div class="control-group">{sc_layouts}</div>'
+        f'<div class="control-group">{sc_ratios}</div>'
+        '<div class="control-group">'
+        f'<button type="button" class="studio-button" data-sc-badge aria-pressed="true">{escape(sc["badgeToggle"])}</button>'
+        f'<button type="button" class="studio-button" data-sc-redact aria-pressed="false">{escape(sc["redactToggle"])}</button>'
+        '</div></div></div></div></section>'
+    )
     return (
         '<section class="home-duo home-inner"><div class="hero-copy">'
         f'<p class="kicker">{escape(copy["eyebrow"])}</p>'
@@ -421,6 +466,8 @@ def home_main(locale, content, copy, media):
         f'<ol class="step-grid">{steps}</ol>'
         f'<p class="workflow-link"><a class="text-action" href="{url(locale, COVER)}#compare-frames">'
         f'{escape(content["compareTitle"])}{icon("arrow", "directional")}</a></p></div></section>'
+        + video_band
+        + playground_band
         + output_studio(locale, content, copy, media['sequence'])
         + '<div class="home-inner use-matrix home-band">'
         '<section id="use-cases"><div class="section-heading" data-reveal>'
