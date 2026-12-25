@@ -10,7 +10,7 @@ Rassemblez les images vidéo avec leurs horodatages dans un aperçu PNG ou une p
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 
-Mis à jour: 2026-12-06
+Mis à jour: 2026-12-25
 
 ## Premiers pas
 

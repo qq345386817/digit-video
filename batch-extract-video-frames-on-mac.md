@@ -10,7 +10,7 @@ Queue video files or a folder, choose a reusable extraction preset, and review e
 
 [Help](https://digit-video.luopeike.com/help)
 
-Updated: 2026-12-06
+Updated: 2026-12-25
 
 ## Getting started
 

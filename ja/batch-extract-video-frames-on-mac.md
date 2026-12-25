@@ -10,7 +10,7 @@ Canonical page: https://digit-video.luopeike.com/ja/batch-extract-video-frames-o
 
 [ヘルプ](https://digit-video.luopeike.com/ja/help)
 
-更新日: 2026-12-06
+更新日: 2026-12-25
 
 ## はじめに
 

@@ -10,7 +10,7 @@ Ordne Videobilder mit Zeitangaben als PNG-Übersicht oder PDF-Kontaktabzug mit a
 
 [Hilfe](https://digit-video.luopeike.com/de-DE/help)
 
-Aktualisiert: 2026-12-06
+Aktualisiert: 2026-12-25
 
 ## Erste Schritte
 

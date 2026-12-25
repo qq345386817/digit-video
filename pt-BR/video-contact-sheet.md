@@ -10,7 +10,7 @@ Organize imagens do vídeo com horários em um resumo PNG ou folha PDF com pagin
 
 [Ajuda](https://digit-video.luopeike.com/pt-BR/help)
 
-Atualizado: 2026-12-06
+Atualizado: 2026-12-25
 
 ## Primeiros passos
 

@@ -10,7 +10,7 @@ Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pa
 
 [Aiuto](https://digit-video.luopeike.com/it/help)
 
-Aggiornato: 2026-12-06
+Aggiornato: 2026-12-25
 
 ## Per iniziare
 
