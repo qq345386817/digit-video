@@ -9,4 +9,4 @@
 /en-US/index.html        /  301
 /en-US/index             /  301
 /en-US/*                 /:splat  301
-/download/android        https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk  302
+/download/android        https://dl.digit-video.luopeike.com/DigIt-latest.apk  302

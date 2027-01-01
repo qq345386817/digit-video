@@ -8,7 +8,7 @@ Extraia os quadros, escolha de 2 a 60 imagens e crie um vídeo curto sem som ou 
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
-[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+[Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Ajuda](https://digit-video.luopeike.com/pt-BR/help)
 

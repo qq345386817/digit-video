@@ -8,7 +8,7 @@ Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pa
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
-[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+[Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aiuto](https://digit-video.luopeike.com/it/help)
 

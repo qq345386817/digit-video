@@ -14,7 +14,7 @@
   "operatingSystem": "iOS, iPadOS, macOS, Android",
   "url": "https://digit-video.luopeike.com/",
   "downloadUrl": "https://apps.apple.com/app/id6508171056",
-  "installUrl": "https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk",
+  "installUrl": "https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk",
   "image": "https://digit-video.luopeike.com/images/app-icon.png",
   "offers": {
     "@type": "Offer",

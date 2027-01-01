@@ -8,7 +8,7 @@ Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son 
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
-[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+[Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 

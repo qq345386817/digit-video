@@ -57,7 +57,7 @@ MCP integration is not provided.
 - [Turn video into tutorial step images](https://digit-video.luopeike.com/turn-video-into-step-images.md): Review extracted moments and export PNGs for notes or presentations.
 - [Make GIF or MP4 from selected video frames](https://digit-video.luopeike.com/video-frames-to-gif-and-mp4.md): 2–60 stills, timing, reverse order, dimensions, looping and limitations. Requires 1.4.5 or later.
 - [App Store download](https://apps.apple.com/app/id6508171056): Official pricing and device compatibility.
-- [Android APK download](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk): Signed Android installer package (Android 8.0+, 1.4.8+).
+- [Android APK download](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk): Signed Android installer package (Android 8.0+, 1.4.8+).
 - [Support](https://digit-video.luopeike.com/support): Contact the developer, including questions about the separate CLI.
 - [Privacy policy](https://digit-video.luopeike.com/privacy-policy): The published privacy policy.
 

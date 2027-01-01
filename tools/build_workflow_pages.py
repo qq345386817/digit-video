@@ -15,7 +15,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://digit-video.luopeike.com"
 STORE = "https://apps.apple.com/app/id6508171056"
-ANDROID_APK = "https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk"
+ANDROID_APK = "https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk"
 LOCALES = {
     "en": ("", "en", "English"),
     "zh-Hans": ("zh-Hans", "zh-Hans", "简体中文"),
