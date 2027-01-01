@@ -6,13 +6,13 @@ Workflow guide
 
 Extract frames, choose 2–60 useful stills, then turn them into a silent short video or animated GIF on Mac, iPhone or iPad.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Help](https://digit-video.luopeike.com/help)
 
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 Selected-frame MP4 and GIF export requires Dig It 1.4.5 or later on Mac, iPhone or iPad. Check the version available in your App Store before downloading for this feature.
 

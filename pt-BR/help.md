@@ -6,7 +6,7 @@ Dig It
 
 Aprenda a comparar quadros, revisar vídeos com taxa de quadros variável no Mac, desfazer uma edição e exportar capas, folhas de contato, GIFs ou MP4 sem som.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=f3324ec6-932f-4714-bb14-b8435b89fe1d&pt=117873208&ct=web_help_offline)
 
 ## O que muda entre Mac, iPhone e iPad?
 

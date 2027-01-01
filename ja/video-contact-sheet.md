@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ja/video-contact-sheet
 
 動画の静止画と時刻を、PNG の一覧や自動改ページ付き PDF コンタクトシートに整理。カバー比較、場面の共有、チュートリアル手順の確認に活用でき、元動画を送る必要はありません。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_contact_sheet)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [ヘルプ](https://digit-video.luopeike.com/ja/help)
 
-更新日: 2027-01-01
+更新日: 2027-01-02
 
 ## はじめに
 

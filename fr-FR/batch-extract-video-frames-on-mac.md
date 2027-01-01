@@ -6,13 +6,13 @@ Guide de travail
 
 Ajoutez des vidéos ou un dossier, choisissez un préréglage, puis examinez chaque résultat ou exportez des PNG/JPEG automatiquement. Le traitement reste sur votre Mac.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 
-Mis à jour: 2027-01-01
+Mis à jour: 2027-01-02
 
 ## Premiers pas
 

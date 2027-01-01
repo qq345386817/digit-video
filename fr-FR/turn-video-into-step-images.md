@@ -6,7 +6,7 @@ Guide de travail
 
 Utilisez le mode Étapes pour extraire les changements d'un tutoriel ou d'une capture d'écran vidéo. Examinez et exportez des PNG pour vos notes, documents ou présentations, ou créez une planche PDF horodatée pour une vue d'ensemble.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [Lire l’aide](https://digit-video.luopeike.com/fr-FR/help)
 

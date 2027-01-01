@@ -6,13 +6,13 @@ Panduan alur kerja
 
 Tambahkan file video atau folder, pilih preset ekstraksi, lalu tinjau hasil atau ekspor gambar PNG/JPEG secara otomatis. Semua pemrosesan berlangsung di Mac Anda.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Bantuan](https://digit-video.luopeike.com/id/help)
 
-Diperbarui: 2027-01-01
+Diperbarui: 2027-01-02
 
 ## Mulai
 

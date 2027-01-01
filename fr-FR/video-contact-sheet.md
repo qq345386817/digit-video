@@ -6,13 +6,13 @@ Guide de travail
 
 Rassemblez les images vidéo avec leurs horodatages dans un aperçu PNG ou une planche PDF à pagination automatique. Comparez des couvertures, partagez des scènes ou réunissez les étapes d'un tutoriel sans envoyer la vidéo originale.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_contact_sheet)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 
-Mis à jour: 2027-01-01
+Mis à jour: 2027-01-02
 
 ## Premiers pas
 

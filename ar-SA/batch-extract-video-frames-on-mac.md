@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/batch-extract-video-frame
 
 أضف ملفات فيديو أو مجلدًا، واختر إعداد استخراج مسبقًا، ثم راجع النتائج أو صدّر صور PNG/JPEG تلقائيًا. تتم المعالجة على جهاز Mac محليًا.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 
-آخر تحديث: 2027-01-01
+آخر تحديث: 2027-01-02
 
 ## البدء
 

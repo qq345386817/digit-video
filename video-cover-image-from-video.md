@@ -6,7 +6,7 @@ Workflow guide
 
 Compare cover candidates on iPhone or iPad, or step through the original video on Mac. Choose one still, crop it and export a PNG or JPEG thumbnail.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [Read help](https://digit-video.luopeike.com/help)
 

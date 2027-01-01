@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-frames-to-gif-and-m
 
 استخرج الإطارات واختر من 2 إلى 60 صورة ثابتة، ثم أنشئ فيديو قصيرًا صامتًا أو GIF متحركًا على Mac أو iPhone أو iPad.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 
-آخر تحديث: 2027-01-01
+آخر تحديث: 2027-01-02
 
 يتطلب تصدير MP4 وGIF من الإطارات المحددة Dig It 1.4.5 أو أحدث على Mac أو iPhone أو iPad. تحقق من الإصدار المتاح في App Store قبل التنزيل لهذه الميزة.
 

@@ -6,13 +6,13 @@ Guía de trabajo
 
 Añade archivos o una carpeta, elige un ajuste de extracción y revisa cada resultado o exporta imágenes PNG/JPEG automáticamente. El procesamiento se realiza en tu Mac.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Ayuda](https://digit-video.luopeike.com/es-ES/help)
 
-Actualizado: 2027-01-01
+Actualizado: 2027-01-02
 
 ## Primeros pasos
 

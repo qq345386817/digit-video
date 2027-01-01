@@ -6,7 +6,7 @@ Dig It
 
 Comparez deux images, vérifiez une vidéo à fréquence variable sur Mac, annulez une modification et exportez couvertures, planches-contact, GIF ou MP4 muets.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=f3324ec6-932f-4714-bb14-b8435b89fe1d&pt=117873208&ct=web_help_offline)
 
 ## Quelles différences entre Mac, iPhone et iPad ?
 

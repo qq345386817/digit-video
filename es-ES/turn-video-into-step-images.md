@@ -6,7 +6,7 @@ Guía de trabajo
 
 Usa el modo Pasos para recoger cambios de un tutorial o una grabación de pantalla. Revisa y exporta imágenes PNG para notas, documentos o presentaciones; crea una hoja de contacto PDF con marcas de tiempo para ver el conjunto.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [Leer ayuda](https://digit-video.luopeike.com/es-ES/help)
 

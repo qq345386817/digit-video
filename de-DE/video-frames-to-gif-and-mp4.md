@@ -6,13 +6,13 @@ Workflow-Anleitung
 
 Extrahiere Frames, wähle 2–60 Standbilder und erstelle auf Mac, iPhone oder iPad ein stummes Kurzvideo oder animiertes GIF.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Hilfe](https://digit-video.luopeike.com/de-DE/help)
 
-Aktualisiert: 2027-01-01
+Aktualisiert: 2027-01-02
 
 MP4- und GIF-Export aus ausgewählten Frames erfordert Dig It 1.4.5 oder neuer auf Mac, iPhone oder iPad. Prüfe vor dem Download für diese Funktion die verfügbare App-Store-Version.
 

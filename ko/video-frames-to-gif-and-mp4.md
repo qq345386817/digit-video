@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ko/video-frames-to-gif-and-mp4
 
 추출한 프레임 중 2–60장의 정지 이미지를 선택해 Mac, iPhone, iPad에서 소리 없는 짧은 MP4나 움직이는 GIF를 만드세요.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2027-01-01
+업데이트: 2027-01-02
 
 선택 프레임 MP4 및 GIF 내보내기는 Mac, iPhone, iPad의 Dig It 1.4.5 이상이 필요합니다. 이 기능을 위해 다운로드하기 전에 App Store에서 제공되는 버전을 확인하세요.
 

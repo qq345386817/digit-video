@@ -10,3 +10,9 @@
 /en-US/index             /  301
 /en-US/*                 /:splat  301
 /download/android        https://dl.digit-video.luopeike.com/DigIt-latest.apk  302
+/download/ios/keyframes  https://apps.apple.com/app/id6508171056?ppid=b5a05704-4e66-4660-bdaf-f85adbbb1523&pt=117873208&ct=web_short_keyframes  302
+/download/ios/cover      https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_short_cover  302
+/download/ios/compare    https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_short_compare  302
+/download/ios/pdf        https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_short_pdf  302
+/download/ios/gif        https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_short_gif  302
+/download/ios/offline    https://apps.apple.com/app/id6508171056?ppid=f3324ec6-932f-4714-bb14-b8435b89fe1d&pt=117873208&ct=web_short_offline  302

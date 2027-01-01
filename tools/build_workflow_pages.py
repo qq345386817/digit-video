@@ -15,7 +15,16 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://digit-video.luopeike.com"
 STORE = "https://apps.apple.com/app/id6508171056"
+PROVIDER_TOKEN = "117873208"
 ANDROID_APK = "https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk"
+CPP_IDS = {
+    "keyframes": "b5a05704-4e66-4660-bdaf-f85adbbb1523",
+    "cover": "4860460a-7973-4d70-ac58-3c3ad136727b",
+    "compare": "dc893dec-1501-46f7-a577-d2e2b42b6525",
+    "pdf_sheet": "82fac8ef-26e9-477a-8f84-140c036e287d",
+    "gif_mp4": "85cb12e0-302a-459d-9e78-da6338005bc6",
+    "offline": "f3324ec6-932f-4714-bb14-b8435b89fe1d",
+}
 LOCALES = {
     "en": ("", "en", "English"),
     "zh-Hans": ("zh-Hans", "zh-Hans", "简体中文"),
@@ -35,6 +44,35 @@ CONTACT = "video-contact-sheet"
 COVER = "video-cover-image-from-video"
 STEPS = "turn-video-into-step-images"
 ANIMATION = "video-frames-to-gif-and-mp4"
+PAGE_CPP_ROUTING = {
+    "extract-keyframes-from-video": ("keyframes", "web_keyframes"),
+    COVER: ("cover", "web_cover"),
+    BATCH: ("compare", "web_batch_compare"),
+    CONTACT: ("pdf_sheet", "web_contact_sheet"),
+    STEPS: ("pdf_sheet", "web_step_images"),
+    ANIMATION: ("gif_mp4", "web_gif_mp4"),
+    "help": ("offline", "web_help_offline"),
+}
+
+
+def store_cpp_url(cpp_key, campaign):
+    return f"{STORE}?ppid={CPP_IDS[cpp_key]}&pt={PROVIDER_TOKEN}&ct={campaign}"
+
+
+def page_store_url(page_slug):
+    route = PAGE_CPP_ROUTING.get(page_slug)
+    if not route:
+        return STORE
+    return store_cpp_url(route[0], route[1])
+
+
+def rewrite_store_cta(html, page_slug):
+    target = escape(page_store_url(page_slug), quote=True)
+    return re.sub(
+        r'(<a class="button primary" href=")https://apps\.apple\.com/app/id6508171056(?:\?[^"]*)?(")',
+        lambda m: m.group(1) + target + m.group(2),
+        html,
+    )
 START = "<!-- digit-workflows:start -->"
 END = "<!-- digit-workflows:end -->"
 MAIN_RE = re.compile(r"<main(?:\s[^>]*)?>(.*?)</main>", re.S)
@@ -660,6 +698,7 @@ def faq(content, title):
 def help_main(locale, content, original):
     introduction = re.search(r'<section\b.*?</section>', MAIN_RE.search(original).group(1), re.S).group(0)
     introduction = re.sub(r'<p class="lead">.*?</p>', f'<p class="lead">{escape(content["helpDescription"])}</p>', introduction, count=1, flags=re.S)
+    introduction = rewrite_store_cta(introduction, "help")
     faq_title = {
         "en": "Frequently asked questions", "zh-Hans": "常见问题", "zh-Hant": "常見問題",
         "es-ES": "Preguntas frecuentes", "id": "Pertanyaan umum", "it": "Domande frequenti",
@@ -777,7 +816,7 @@ def guide_page(locale, content, kind, template, date):
     title, intro = content[prefix + "Title"], content[prefix + "Intro"]
     steps = '<ol class="workflow-steps">' + ''.join('<li>' + escape(step) + '</li>' for step in content[prefix + "Steps"]) + '</ol>'
     action = (
-        f'<div class="actions"><a class="button primary" href="{STORE}">'
+        f'<div class="actions"><a class="button primary" href="{escape(page_store_url(kind), quote=True)}">'
         '<img class="store-icon" src="/images/app-store-icon.svg" alt="">App Store</a>'
         f'<a class="button android-dl" href="{ANDROID_APK}">{android_icon()}Android APK</a>'
         f'<a class="button" href="{url(locale, "help")}">{escape(content["helpLabel"])}</a></div>'
@@ -872,6 +911,7 @@ def still_guide(locale, content, kind, original, date):
                   + escape(content['guideLabel']) + '</p>', html, count=1, flags=re.S)
     html = re.sub(r'<h1>.*?</h1>', lambda _: '<h1>' + escape(title) + '</h1>', html, count=1, flags=re.S)
     html = re.sub(r'<p class="lead">.*?</p>', lambda _: '<p class="lead">' + escape(intro) + '</p>', html, count=1, flags=re.S)
+    html = rewrite_store_cta(html, kind)
     article = re.search(r'<section class="section article-body">(.*?)</section>', html, re.S)
     if article is None:
         raise ValueError(f'Missing original guide body: {locale}/{kind}')
@@ -994,6 +1034,7 @@ def build(date):
                 OUTPUTS[local_path(locale, name, '.md')] = Markdown().render(html, url(locale, name))
                 continue
             html = re.sub(r'<p class="article-meta">.*?</p>', lambda _: '<p class="article-meta">' + escape(copy['guideLabel']) + '</p>', html, count=1, flags=re.S)
+            html = rewrite_store_cta(html, 'extract-keyframes-from-video')
             if locale != 'en':
                 h1_m = re.search(r'<h1>(.*?)</h1>', html, re.S)
                 lead_m = re.search(r'<p class="lead">(.*?)</p>', html, re.S)

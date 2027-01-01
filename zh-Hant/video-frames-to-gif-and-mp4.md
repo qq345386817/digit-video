@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/video-frames-to-gif-and
 
 從影片擷取畫面，再挑選 2–60 張靜態圖，在 Mac、iPhone 或 iPad 上製作無聲 MP4 或 GIF 動圖。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [幫助](https://digit-video.luopeike.com/zh-Hant/help)
 
-更新日期: 2027-01-01
+更新日期: 2027-01-02
 
 Mac、iPhone 與 iPad 的選格製作 MP4 / GIF 需要 Dig It 1.4.5 或更新版本。為此功能下載前，請先確認 App Store 中可下載的版本。
 

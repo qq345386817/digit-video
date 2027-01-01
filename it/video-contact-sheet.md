@@ -6,13 +6,13 @@ Guida al flusso di lavoro
 
 Disponi immagini video con i tempi in una panoramica PNG o un provino PDF con pagine automatiche. Confronta copertine, condividi scene o raccogli passaggi di un tutorial senza inviare il video originale.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_contact_sheet)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aiuto](https://digit-video.luopeike.com/it/help)
 
-Aggiornato: 2027-01-01
+Aggiornato: 2027-01-02
 
 ## Per iniziare
 

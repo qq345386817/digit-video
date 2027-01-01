@@ -123,6 +123,18 @@ class WebsiteDesignTests(unittest.TestCase):
         self.assertLess(total + qr.stat().st_size, 390_000)
         self.assertLess(len(gzip.compress((pages.ROOT / 'scripts/home.js').read_bytes())), 6000)
 
+    def test_custom_product_page_routing_across_locales(self):
+        for locale in pages.LOCALES:
+            seen_ppids = set()
+            for slug, (cpp_key, campaign) in pages.PAGE_CPP_ROUTING.items():
+                ppid = pages.CPP_IDS[cpp_key]
+                seen_ppids.add(ppid)
+                expected = f'href="https://apps.apple.com/app/id6508171056?ppid={ppid}&amp;pt={pages.PROVIDER_TOKEN}&amp;ct={campaign}"'
+                html = pages.local_path(locale, slug).read_text(encoding='utf-8')
+                with self.subTest(locale=locale, slug=slug):
+                    self.assertIn(expected, html)
+            self.assertEqual(seen_ppids, set(pages.CPP_IDS.values()))
+
 
 if __name__ == '__main__':
     unittest.main()

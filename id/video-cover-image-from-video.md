@@ -6,7 +6,7 @@ Panduan alur kerja
 
 Bandingkan dua calon sampul di iPhone atau iPad, atau telusuri video asli di Mac. Pilih satu bingkai, potong, lalu ekspor sampul PNG atau JPEG.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [Baca bantuan](https://digit-video.luopeike.com/id/help)
 

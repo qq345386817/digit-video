@@ -6,7 +6,7 @@ Dig It
 
 了解如何对比两帧、在 Mac 上核对可变帧率原片、撤销编辑，并导出封面、联系表、GIF 或无声 MP4。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=f3324ec6-932f-4714-bb14-b8435b89fe1d&pt=117873208&ct=web_help_offline)
 
 ## Mac、iPhone 和 iPad 有什么区别？
 

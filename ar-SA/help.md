@@ -6,7 +6,7 @@ Dig It
 
 تعرّف على كيفية مقارنة إطارين ومراجعة الفيديو ذي معدل الإطارات المتغيّر على Mac والتراجع عن تعديل وتصدير الأغلفة وأوراق المعاينة وملفات GIF أو MP4 الصامتة.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=f3324ec6-932f-4714-bb14-b8435b89fe1d&pt=117873208&ct=web_help_offline)
 
 ## ما الفرق بين Mac وiPhone وiPad؟
 

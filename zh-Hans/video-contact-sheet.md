@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/video-contact-sheet
 
 把多张视频静帧整理成带时间戳的 PNG 缩略图索引图或自动分页的 PDF 缩略图索引页，用来比较封面、分享场景摘要和整理教程步骤，无需发送原视频。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_contact_sheet)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [帮助](https://digit-video.luopeike.com/zh-Hans/help)
 
-更新日期: 2027-01-01
+更新日期: 2027-01-02
 
 ## 快速开始
 

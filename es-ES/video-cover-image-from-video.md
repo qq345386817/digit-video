@@ -6,7 +6,7 @@ Guía de trabajo
 
 Compara dos posibles portadas en el iPhone o iPad, o recorre el vídeo original en el Mac. Elige un fotograma, recórtalo y exporta la miniatura en PNG o JPEG.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [Leer ayuda](https://digit-video.luopeike.com/es-ES/help)
 

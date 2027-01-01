@@ -6,7 +6,7 @@ Guia de fluxo de trabalho
 
 Use o modo Etapas para capturar mudanças de um tutorial ou gravação de tela. Revise e exporte PNGs para notas, documentos ou apresentações; use uma folha de contato PDF com horários para ver o conjunto.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [Ler ajuda](https://digit-video.luopeike.com/pt-BR/help)
 

@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ko/video-contact-sheet
 
 시간 정보와 함께 동영상 이미지를 PNG 요약이나 자동 페이지 나누기 PDF 콘택트 시트로 정리하세요. 원본을 보내지 않고 표지를 비교하거나 장면과 튜토리얼 단계를 공유할 수 있습니다.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_contact_sheet)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2027-01-01
+업데이트: 2027-01-02
 
 ## 시작하기
 

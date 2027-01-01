@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ko/batch-extract-video-frames-o
 
 동영상 파일이나 폴더를 추가하고 추출 프리셋을 선택한 뒤 결과를 검토하거나 PNG/JPEG를 자동으로 내보내세요. 처리는 Mac에서 이루어집니다.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2027-01-01
+업데이트: 2027-01-02
 
 ## 시작하기
 

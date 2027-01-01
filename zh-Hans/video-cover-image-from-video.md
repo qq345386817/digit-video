@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/video-cover-image-from-
 
 在 iPhone 或 iPad 上对比两张封面候选图，或在 Mac 上逐帧查看原视频。选定一帧后裁切，导出 PNG 或 JPEG 视频封面。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [查看帮助](https://digit-video.luopeike.com/zh-Hans/help)
 

@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/ko/turn-video-into-step-images
 
 단계 모드로 튜토리얼이나 화면 녹화의 변화 지점을 추출하세요. 선택한 PNG 이미지를 노트, 문서 또는 발표에 쓰거나 시간 정보가 있는 PDF 콘택트 시트로 전체를 살펴볼 수 있습니다.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [도움말 보기](https://digit-video.luopeike.com/ko/help)
 

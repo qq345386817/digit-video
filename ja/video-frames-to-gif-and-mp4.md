@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/ja/video-frames-to-gif-and-mp4
 
 動画から抽出した静止画を2〜60枚選び、Mac・iPhone・iPadで無音の短いMP4やアニメーションGIFを作成できます。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [ヘルプ](https://digit-video.luopeike.com/ja/help)
 
-更新日: 2027-01-01
+更新日: 2027-01-02
 
 選択フレームからのMP4・GIF作成には、Mac・iPhone・iPad版Dig It 1.4.5以降が必要です。この機能を目的にダウンロードする前に、App Storeで利用可能なバージョンをご確認ください。
 

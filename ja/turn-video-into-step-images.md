@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/ja/turn-video-into-step-images
 
 手順モードで解説動画や画面収録の変化点を抽出。確認して選んだ PNG をノート、文書、プレゼンに活用できます。時刻付き PDF コンタクトシートで全体を確認することもできます。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [ヘルプを読む](https://digit-video.luopeike.com/ja/help)
 

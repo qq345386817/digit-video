@@ -6,13 +6,13 @@ Workflow guide
 
 Queue video files or a folder, choose a reusable extraction preset, and review each result or export PNG/JPEG images automatically. Processing stays on your Mac.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Help](https://digit-video.luopeike.com/help)
 
-Updated: 2027-01-01
+Updated: 2027-01-02
 
 ## Getting started
 

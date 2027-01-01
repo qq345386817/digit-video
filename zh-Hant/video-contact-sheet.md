@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/video-contact-sheet
 
 將多張影片影格整理成附時間戳記的 PNG 縮圖總覽圖或自動分頁的 PDF 縮圖總覽，用來比較封面、分享場景摘要及整理教學步驟，不必傳送原影片。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_contact_sheet)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [幫助](https://digit-video.luopeike.com/zh-Hant/help)
 
-更新日期: 2027-01-01
+更新日期: 2027-01-02
 
 ## 快速開始
 

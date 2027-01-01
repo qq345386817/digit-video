@@ -6,13 +6,13 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/batch-extract-video-fra
 
 加入多個影片或整個資料夾，選好擷取預設，再逐一查看結果或自動匯出 PNG/JPEG 圖片。處理在 Mac 本機完成。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [幫助](https://digit-video.luopeike.com/zh-Hant/help)
 
-更新日期: 2027-01-01
+更新日期: 2027-01-02
 
 ## 快速開始
 

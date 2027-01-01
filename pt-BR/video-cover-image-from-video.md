@@ -6,7 +6,7 @@ Guia de fluxo de trabalho
 
 Compare duas opções de capa no iPhone ou iPad ou percorra o vídeo original no Mac. Escolha um quadro, recorte e exporte a miniatura em PNG ou JPEG.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [Ler ajuda](https://digit-video.luopeike.com/pt-BR/help)
 

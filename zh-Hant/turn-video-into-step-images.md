@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/zh-Hant/turn-video-into-step-im
 
 使用步驟模式擷取教學或螢幕錄影中的關鍵變化，檢視並匯出所選 PNG 圖片，用於筆記、文件或簡報；也可製作附時間戳記的 PDF 縮圖總覽。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [查看幫助](https://digit-video.luopeike.com/zh-Hant/help)
 

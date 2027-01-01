@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/turn-video-into-step-imag
 
 استخدم وضع الخطوات لالتقاط التغييرات من شرح أو تسجيل شاشة. راجع الصور وصدّر ما تختاره بصيغة PNG للملاحظات أو المستندات أو العروض، أو أنشئ ورقة PDF بطوابع زمنية لعرض شامل.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=82fac8ef-26e9-477a-8f84-140c036e287d&pt=117873208&ct=web_step_images)
 
 [اقرأ المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 

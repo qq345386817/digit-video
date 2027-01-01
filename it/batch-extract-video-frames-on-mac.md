@@ -6,13 +6,13 @@ Guida al flusso di lavoro
 
 Aggiungi file video o una cartella, scegli un preset e rivedi ogni risultato o esporta immagini PNG/JPEG automaticamente. L'elaborazione rimane sul Mac.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=dc893dec-1501-46f7-a577-d2e2b42b6525&pt=117873208&ct=web_batch_compare)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aiuto](https://digit-video.luopeike.com/it/help)
 
-Aggiornato: 2027-01-01
+Aggiornato: 2027-01-02
 
 ## Per iniziare
 

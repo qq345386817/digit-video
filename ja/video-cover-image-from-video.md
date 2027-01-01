@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/ja/video-cover-image-from-video
 
 iPhone・iPadでカバー候補を2枚比較するか、Macで元動画をコマ送り。選んだ1枚をトリミングし、PNGまたはJPEGのサムネイルを書き出します。
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [ヘルプを読む](https://digit-video.luopeike.com/ja/help)
 

@@ -6,7 +6,7 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/video-cover-image-from-vi
 
 قارن صورتين للغلاف على iPhone أو iPad أو تصفّح الفيديو الأصلي على Mac. اختر إطارًا واحدًا واقتصّه ثم صدّر الغلاف بصيغة PNG أو JPEG.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=4860460a-7973-4d70-ac58-3c3ad136727b&pt=117873208&ct=web_cover)
 
 [اقرأ المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 

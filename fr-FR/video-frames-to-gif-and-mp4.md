@@ -6,13 +6,13 @@ Guide de travail
 
 Extrayez les images, choisissez-en 2 à 60 et créez une courte vidéo sans son ou un GIF animé sur Mac, iPhone ou iPad.
 
-[App Store](https://apps.apple.com/app/id6508171056)
+[App Store](https://apps.apple.com/app/id6508171056?ppid=85cb12e0-302a-459d-9e78-da6338005bc6&pt=117873208&ct=web_gif_mp4)
 
 [Android APK](https://dl.digit-video.luopeike.com/DigIt-1.4.8.apk)
 
 [Aide](https://digit-video.luopeike.com/fr-FR/help)
 
-Mis à jour: 2027-01-01
+Mis à jour: 2027-01-02
 
 L'export MP4 et GIF depuis les images sélectionnées nécessite Dig It 1.4.5 ou ultérieur sur Mac, iPhone ou iPad. Vérifiez la version disponible sur votre App Store avant de télécharger pour cette fonction.
 
