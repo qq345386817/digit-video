@@ -8,9 +8,11 @@ Extraia os quadros, escolha de 2 a 60 imagens e crie um vídeo curto sem som ou 
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [Ajuda](https://digit-video.luopeike.com/pt-BR/help)
 
-Atualizado: 2026-12-25
+Atualizado: 2027-01-01
 
 A exportação de MP4 e GIF de quadros selecionados requer Dig It 1.4.5 ou posterior no Mac, iPhone ou iPad. Confira a versão disponível na App Store antes de baixar por esta função.
 

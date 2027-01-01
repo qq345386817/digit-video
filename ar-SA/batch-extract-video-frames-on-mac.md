@@ -8,9 +8,11 @@ Canonical page: https://digit-video.luopeike.com/ar-SA/batch-extract-video-frame
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [المساعدة](https://digit-video.luopeike.com/ar-SA/help)
 
-آخر تحديث: 2026-12-25
+آخر تحديث: 2027-01-01
 
 ## البدء
 

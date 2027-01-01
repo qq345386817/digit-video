@@ -11,9 +11,10 @@
   ],
   "description": "Extract stills locally. Compare two frames on iPhone or iPad, or step through the original video on Mac. Export a cropped cover, PDF contact sheet, GIF or silent MP4.",
   "applicationCategory": "MultimediaApplication",
-  "operatingSystem": "iOS, iPadOS, macOS",
+  "operatingSystem": "iOS, iPadOS, macOS, Android",
   "url": "https://digit-video.luopeike.com/",
   "downloadUrl": "https://apps.apple.com/app/id6508171056",
+  "installUrl": "https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk",
   "image": "https://digit-video.luopeike.com/images/app-icon.png",
   "offers": {
     "@type": "Offer",

@@ -8,9 +8,11 @@ Canonical page: https://digit-video.luopeike.com/zh-Hans/video-frames-to-gif-and
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [帮助](https://digit-video.luopeike.com/zh-Hans/help)
 
-更新日期: 2026-12-25
+更新日期: 2027-01-01
 
 Mac、iPhone 与 iPad 上的选帧合成 MP4 / GIF 需要 Dig It 1.4.5 或更新版本。为此功能下载前，请先确认 App Store 中可下载的版本。
 

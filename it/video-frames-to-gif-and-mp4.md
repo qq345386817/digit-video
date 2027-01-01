@@ -8,9 +8,11 @@ Estrai i fotogrammi, scegli da 2 a 60 immagini e crea un breve video senza audio
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [Aiuto](https://digit-video.luopeike.com/it/help)
 
-Aggiornato: 2026-12-25
+Aggiornato: 2027-01-01
 
 L'esportazione MP4 e GIF dai fotogrammi richiede Dig It 1.4.5 o successivo su Mac, iPhone o iPad. Controlla la versione disponibile nell'App Store prima di scaricare per questa funzione.
 

@@ -8,9 +8,11 @@ Canonical page: https://digit-video.luopeike.com/ko/video-frames-to-gif-and-mp4
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2026-12-25
+업데이트: 2027-01-01
 
 선택 프레임 MP4 및 GIF 내보내기는 Mac, iPhone, iPad의 Dig It 1.4.5 이상이 필요합니다. 이 기능을 위해 다운로드하기 전에 App Store에서 제공되는 버전을 확인하세요.
 

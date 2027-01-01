@@ -123,7 +123,8 @@
     "faqTitle": "Good questions.",
     "ctaTitle": "Your next still is already in your video.",
     "ctaBody": "Get Dig It: Video Keyframes and put it to work.",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "androidDownload": "Download Android APK"
   },
   "zh-Hans": {
     "demo": {
@@ -249,7 +250,8 @@
     "faqTitle": "你可能想知道。",
     "ctaTitle": "下一张好图片，已经在你的视频里。",
     "ctaBody": "下载 Dig It: Video Keyframes，让视频素材发挥更多价值。",
-    "skip": "跳转到正文"
+    "skip": "跳转到正文",
+    "androidDownload": "下载 Android 安装包"
   },
   "zh-Hant": {
     "demo": {
@@ -375,7 +377,8 @@
     "faqTitle": "你可能想知道。",
     "ctaTitle": "下一張好圖片，已經在你的影片裡。",
     "ctaBody": "下載 Dig It: Video Keyframes，讓影片素材發揮更多價值。",
-    "skip": "跳至正文"
+    "skip": "跳至正文",
+    "androidDownload": "下載 Android 安裝檔"
   },
   "es-ES": {
     "demo": {
@@ -501,7 +504,8 @@
     "faqTitle": "Buenas preguntas.",
     "ctaTitle": "Tu próxima imagen ya está en tu vídeo.",
     "ctaBody": "Descarga Dig It: Video Keyframes y aprovecha tus clips.",
-    "skip": "Ir al contenido"
+    "skip": "Ir al contenido",
+    "androidDownload": "Descargar APK para Android"
   },
   "id": {
     "demo": {
@@ -627,7 +631,8 @@
     "faqTitle": "Pertanyaan yang sering muncul.",
     "ctaTitle": "Gambar Anda berikutnya sudah ada di video.",
     "ctaBody": "Unduh Dig It: Video Keyframes dan manfaatkan klip Anda.",
-    "skip": "Lewati ke konten"
+    "skip": "Lewati ke konten",
+    "androidDownload": "Unduh APK Android"
   },
   "it": {
     "demo": {
@@ -753,7 +758,8 @@
     "faqTitle": "Domande utili.",
     "ctaTitle": "La prossima immagine è già nel tuo video.",
     "ctaBody": "Scarica Dig It: Video Keyframes e sfrutta i tuoi video.",
-    "skip": "Vai al contenuto"
+    "skip": "Vai al contenuto",
+    "androidDownload": "Scarica APK Android"
   },
   "ar-SA": {
     "demo": {
@@ -879,7 +885,8 @@
     "faqTitle": "أسئلة مهمة.",
     "ctaTitle": "صورتك التالية موجودة بالفعل في الفيديو.",
     "ctaBody": "نزّل Dig It: Video Keyframes واستفد من مقاطعك.",
-    "skip": "انتقل إلى المحتوى"
+    "skip": "انتقل إلى المحتوى",
+    "androidDownload": "تنزيل APK لنظام Android"
   },
   "ja": {
     "demo": {
@@ -1005,7 +1012,8 @@
     "faqTitle": "よくある質問。",
     "ctaTitle": "次の一枚は、もう動画の中に。",
     "ctaBody": "Dig It: Video Keyframes で動画をもっと活用しましょう。",
-    "skip": "本文へ移動"
+    "skip": "本文へ移動",
+    "androidDownload": "Android APK をダウンロード"
   },
   "ko": {
     "demo": {
@@ -1131,7 +1139,8 @@
     "faqTitle": "자주 묻는 질문.",
     "ctaTitle": "다음 이미지는 이미 동영상 속에 있습니다.",
     "ctaBody": "Dig It: Video Keyframes로 동영상을 더 다양하게 활용하세요.",
-    "skip": "본문으로 이동"
+    "skip": "본문으로 이동",
+    "androidDownload": "Android APK 다운로드"
   },
   "de-DE": {
     "demo": {
@@ -1257,7 +1266,8 @@
     "faqTitle": "Gute Fragen.",
     "ctaTitle": "Dein nächstes Bild steckt schon im Video.",
     "ctaBody": "Lade Dig It: Video Keyframes und mache mehr aus deinen Clips.",
-    "skip": "Zum Inhalt springen"
+    "skip": "Zum Inhalt springen",
+    "androidDownload": "Android-APK herunterladen"
   },
   "fr-FR": {
     "demo": {
@@ -1383,7 +1393,8 @@
     "faqTitle": "Les bonnes questions.",
     "ctaTitle": "Votre prochaine image est déjà dans votre vidéo.",
     "ctaBody": "Téléchargez Dig It: Video Keyframes et exploitez vos clips.",
-    "skip": "Aller au contenu"
+    "skip": "Aller au contenu",
+    "androidDownload": "Télécharger l’APK Android"
   },
   "pt-BR": {
     "demo": {
@@ -1509,6 +1520,7 @@
     "faqTitle": "Boas perguntas.",
     "ctaTitle": "Sua próxima imagem já está no seu vídeo.",
     "ctaBody": "Baixe Dig It: Video Keyframes e aproveite seus clipes.",
-    "skip": "Pular para o conteúdo"
+    "skip": "Pular para o conteúdo",
+    "androidDownload": "Baixar APK para Android"
   }
 }

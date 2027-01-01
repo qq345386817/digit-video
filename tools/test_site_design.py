@@ -25,7 +25,7 @@ class WebsiteDesignTests(unittest.TestCase):
                                   'sheetDetails': 2, 'batchViews': 2, 'scenes': 3}.items():
                     self.assertEqual(len(demo[key]), size)
                 if locale != 'en':
-                    for key in ('title', 'intro', 'download', 'skip'):
+                    for key in ('title', 'intro', 'download', 'androidDownload', 'skip'):
                         self.assertNotEqual(content[key], copy['en'][key])
                     for key in ('tryTitle', 'tryIntro', 'openDemo', 'previous', 'next', 'studioIntro', 'scan'):
                         self.assertNotEqual(demo[key], copy['en']['demo'][key])
@@ -93,6 +93,7 @@ class WebsiteDesignTests(unittest.TestCase):
             self.assertNotIn('class="still-grid"', home)
             self.assertIn('https://creativecommons.org/licenses/by/3.0/', home)
             self.assertIn('href="https://apps.apple.com/app/id6508171056"', home)
+            self.assertIn(f'href="{pages.ANDROID_APK}"', home)
             for anchor in ('try-it', 'workflow', 'output-studio', 'use-cases', 'mac-workflow', 'platforms',
                            'frame-sampling', 'frame-delivery', 'workflow-guides', 'faq', 'frame-animation'):
                 self.assertEqual(home.count(f'id="{anchor}"'), 1)

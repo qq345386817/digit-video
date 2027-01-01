@@ -8,9 +8,11 @@ Canonical page: https://digit-video.luopeike.com/ja/video-contact-sheet
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [ヘルプ](https://digit-video.luopeike.com/ja/help)
 
-更新日: 2026-12-25
+更新日: 2027-01-01
 
 ## はじめに
 

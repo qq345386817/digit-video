@@ -15,6 +15,7 @@ from urllib.parse import urljoin
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://digit-video.luopeike.com"
 STORE = "https://apps.apple.com/app/id6508171056"
+ANDROID_APK = "https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk"
 LOCALES = {
     "en": ("", "en", "English"),
     "zh-Hans": ("zh-Hans", "zh-Hans", "简体中文"),
@@ -167,11 +168,25 @@ def delivery_workflows(content, sampling=True):
     return blocks
 
 
+def android_icon():
+    return (
+        '<svg class="store-icon android-mark" width="20" height="20" viewBox="0 0 24 24" '
+        'fill="currentColor" aria-hidden="true">'
+        '<path d="M17.6 9.48l1.84-3.18a.45.45 0 00-.16-.61.45.45 0 00-.61.16l-1.86 3.22'
+        'A11.43 11.43 0 0012 8.1c-1.76 0-3.42.36-4.81.97L5.33 5.85a.45.45 0 00-.61-.16'
+        '.45.45 0 00-.16.61L6.4 9.48C3.3 11.25 1.28 14.44 1 18h22c-.28-3.56-2.3-6.75-5.4-8.52z'
+        'M7 15.25a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm10 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/>'
+        '</svg>'
+    )
+
+
 def download_action(copy):
     return (
         f'<a class="button primary" href="{STORE}">'
         '<img class="store-icon" src="/images/app-store-icon.svg" width="22" height="22" alt="">'
         + escape(copy['download']) + '</a>'
+        f'<a class="button android-dl" href="{ANDROID_APK}">'
+        + android_icon() + escape(copy['androidDownload']) + '</a>'
     )
 
 
@@ -353,7 +368,7 @@ def home_main(locale, content, copy, media):
     underline = ('<svg class="title-mark" viewBox="0 0 320 12" preserveAspectRatio="none" aria-hidden="true">'
                  '<path d="M3 9Q153-3 310 6M146 9Q221 4 282 9" pathLength="1"/></svg>')
     trust = ''.join(f'<li>{icon(symbol)}<span>{escape(label)}</span></li>' for symbol, label in (
-        ('devices', 'Mac · iPhone · iPad'), ('lock', demo['local']), ('check', demo['free'])
+        ('devices', 'Mac · iPhone · iPad · Android'), ('lock', demo['local']), ('check', demo['free'])
     ))
     try_steps = ''.join(
         f'<li data-try-step="{index}"><span class="try-number" aria-hidden="true">0{index + 1}</span>'
@@ -488,7 +503,7 @@ def home_main(locale, content, copy, media):
         '<div class="home-inner home-band closing-band"><section class="download-section dark-surface">'
         '<div class="download-copy"><img class="download-icon" src="/images/app-icon.png" width="72" height="72" alt="" loading="lazy">'
         f'<h2>{escape(copy["ctaTitle"])}</h2>{paragraph(copy["ctaBody"])}'
-        + download_action(copy) + '</div>'
+        '<div class="download-actions">' + download_action(copy) + '</div></div>'
         f'<figure class="store-qr"><img src="/images/app-store-qr.svg" width="132" height="132" alt="" loading="lazy">'
         f'<figcaption>{escape(demo["scan"])}</figcaption></figure></section></div>'
     )
@@ -545,7 +560,17 @@ def site_shell(html, locale, landing):
         head_links += f'  <link rel="stylesheet" href="/style/{filename}?v={digest}">\n'
     html = html.replace('</head>', head_links + '</head>')
     html = re.sub(r'<a class="skip-link"[^>]*>.*?</a>', '', html)
-    html = re.sub(r'(<body[^>]*>)', lambda m: m[1] + '<a class="skip-link" href="#main-content">'
+    html = re.sub(r'<svg class="liquid-defs"[^>]*>.*?</svg>', '', html)
+    liquid_svg = (
+        '<svg class="liquid-defs" aria-hidden="true" width="0" height="0" focusable="false">'
+        '<defs><filter id="digit-liquid-glass" x="-5%" y="-15%" width="110%" height="130%" '
+        'color-interpolation-filters="sRGB">'
+        '<feTurbulence type="fractalNoise" baseFrequency="0.015 0.04" numOctaves="2" seed="7" result="n"/>'
+        '<feGaussianBlur in="n" stdDeviation="1.8" result="b"/>'
+        '<feDisplacementMap in="SourceGraphic" in2="b" scale="6" xChannelSelector="R" yChannelSelector="G"/>'
+        '</filter></defs></svg>'
+    )
+    html = re.sub(r'(<body[^>]*>)', lambda m: m[1] + liquid_svg + '<a class="skip-link" href="#main-content">'
                   + escape(landing[locale]['skip']) + '</a>', html, count=1)
     html = html.replace('<main>', '<main id="main-content">')
 
@@ -694,7 +719,8 @@ def app_schema(content):
         "@context": "https://schema.org", "@type": "SoftwareApplication", "@id": BASE + "/#app",
         "name": "Dig It: Video Keyframes", "alternateName": ["Dig It", "DigIt", "DigIt Video", "DigIt keyframes"],
         "description": content["homeDescription"], "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "iOS, iPadOS, macOS", "url": BASE + "/", "downloadUrl": STORE,
+        "operatingSystem": "iOS, iPadOS, macOS, Android", "url": BASE + "/", "downloadUrl": STORE,
+        "installUrl": ANDROID_APK,
         "image": BASE + "/images/app-icon.png", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
         "featureList": [content['mobileLabel'] + ' (iPhone / iPad)', content['macLabel'] + ' (Mac)']
                        + [content[key] for key in ('batchTitle', 'coverTitle', 'contactTitle', 'animationTitle')],
@@ -750,7 +776,12 @@ def guide_page(locale, content, kind, template, date):
     prefix = "batch" if is_batch else "animation" if is_animation else "contact"
     title, intro = content[prefix + "Title"], content[prefix + "Intro"]
     steps = '<ol class="workflow-steps">' + ''.join('<li>' + escape(step) + '</li>' for step in content[prefix + "Steps"]) + '</ol>'
-    action = f'<div class="actions"><a class="button primary" href="{STORE}"><img class="store-icon" src="/images/app-store-icon.svg" alt="">App Store</a><a class="button" href="{url(locale, "help")}">{escape(content["helpLabel"])}</a></div>'
+    action = (
+        f'<div class="actions"><a class="button primary" href="{STORE}">'
+        '<img class="store-icon" src="/images/app-store-icon.svg" alt="">App Store</a>'
+        f'<a class="button android-dl" href="{ANDROID_APK}">{android_icon()}Android APK</a>'
+        f'<a class="button" href="{url(locale, "help")}">{escape(content["helpLabel"])}</a></div>'
+    )
     intro_section = (
         '<section class="section"><p class="article-meta">' + escape(content["guideLabel"]) + '</p>'
         f'<h1>{escape(title)}</h1><p class="lead">{escape(intro)}</p>{action}'
@@ -1024,6 +1055,7 @@ def build(date):
         f'- [Turn video into tutorial step images]({BASE}/{STEPS}.md): Review extracted moments and export PNGs for notes or presentations.',
         f'- [Make GIF or MP4 from selected video frames]({BASE}/{ANIMATION}.md): 2–60 stills, timing, reverse order, dimensions, looping and limitations. Requires 1.4.5 or later.',
         f'- [App Store download]({STORE}): Official pricing and device compatibility.',
+        f'- [Android APK download]({ANDROID_APK}): Signed Android installer package (Android 8.0+, 1.4.8+).',
         f'- [Support]({BASE}/support): Contact the developer, including questions about the separate CLI.',
         f'- [Privacy policy]({BASE}/privacy-policy): The published privacy policy.',
         '', '## Localized documentation',

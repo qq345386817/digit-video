@@ -8,9 +8,11 @@ Canonical page: https://digit-video.luopeike.com/ko/batch-extract-video-frames-o
 
 [App Store](https://apps.apple.com/app/id6508171056)
 
+[Android APK](https://github.com/qq345386817/digit-video/releases/download/v1.4.8/DigIt-1.4.8.apk)
+
 [도움말](https://digit-video.luopeike.com/ko/help)
 
-업데이트: 2026-12-25
+업데이트: 2027-01-01
 
 ## 시작하기
 
